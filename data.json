@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-11-30T14:52:04Z",
- "updatedLabel": "Mon 30 Nov, 19:20 Dubai",
+ "updatedAt": "2026-11-30T15:51:44Z",
+ "updatedLabel": "Mon 30 Nov, 19:35 Dubai",
  "regime": {
   "score": 45,
   "label": "Relief rally, still nervous",
   "summary": "S&P 500 closed 7,297 Fri (+5.6% week). Futures about +0.2-0.4% Mon. VIX about 23.8 Fri (official close not confirmed). OPEC+ kept quotas and pushed 2027 levels to June. ISM Tue, jobs report Fri Dec 4, Fed Dec 9 with a hike widely expected."
  },
- "brief": "US futures are slightly up after the best week in more than a year, but VIX is still near 24 and a Fed hike is expected Dec 9. Nothing to buy today: the red team rejected every new trade, so hold Nvidia, keep the $78.50 SPYM limit and record the Cerebras sale.",
+ "brief": "US stocks open slightly higher, led by chips, while Nvidia slips about 1-2.5% before former CEO Huang meets House committees Tue. Nothing to buy today: hold Nvidia, keep the $78.50 SPYM limit and record the Cerebras sale.",
  "pulse": [
   {
    "name": "S&P 500",
    "value": "7,297",
-   "change": 1.6
+   "change": 0.4
   },
   {
    "name": "Stoxx 600",
@@ -26,24 +26,24 @@
   },
   {
    "name": "Gold",
-   "value": "$3,665",
+   "value": "$3,650",
    "change": null
   },
   {
    "name": "Brent oil",
-   "value": "$92.2",
+   "value": "$91.8",
    "change": 1.5
   },
   {
    "name": "US 10y",
-   "value": "4.95%",
+   "value": "4.98%",
    "change": null,
    "invert": true
   }
  ],
  "todo": {
   "date": "2026-11-30",
-  "focus": "Nothing to buy: red team rejected every new trade. Hold Nvidia, keep the $78.50 SPYM limit, record the Cerebras sale.",
+  "focus": "Nothing to buy: red team rejected every new trade. Hold Nvidia, keep the $78.50 SPYM limit, record Cerebras.",
   "items": [
    {
     "id": "mo1",
@@ -203,20 +203,20 @@
    "story": "Kept its 2030 targets unchanged, so no margin growth for four years. The 2026 new-engine growth guide was cut in Q3."
   },
   {
+   "ticker": "MCHP",
+   "call": "watch",
+   "why": "mixed",
+   "name": "Microchip Technology",
+   "trigger": "WATCH. No buy, no lab trade: the guide midpoint rose only about 1% and the spin-off takes 12-18 months. Reconsider only on a pullback to $60.37 or lower.",
+   "story": "Plans a data center spin-off and lifted only the low end of its sales guide: a small upgrade in a big headline. Says analog demand is holding."
+  },
+  {
    "ticker": "ROCK B",
    "call": "avoid",
    "why": "business",
    "name": "Rockwool · Copenhagen",
    "trigger": "AVOID. No buy on this dip. Reconsider only after full-year results if the EBIT margin is back above 13%.",
    "story": "Fell 15.6% after a Q3 miss and a guidance cut on energy costs and soft Europe. Goldman cut it to Sell."
-  },
-  {
-   "ticker": "VTY",
-   "call": "avoid",
-   "why": "business",
-   "name": "Vistry and UK housebuilders",
-   "trigger": "AVOID. No buy on this crash, nor on Barratt Redrow or Persimmon. Reconsider only after Vistry's full-year results if sales rates stop slowing.",
-   "story": "Fell about 61% on a GBP 500m share sale plan, a bigger 2026 loss and slower sales expected into 2027."
   }
  ],
  "agenda": [
@@ -234,7 +234,7 @@
   },
   {
    "date": "Thu 3",
-   "event": "Senate Banking hearing with Huang; Dollar General, Kroger, Lululemon results"
+   "event": "Senate Banking hearing with Huang; Dollar General, Kroger, Veeva, Lululemon results"
   },
   {
    "date": "Fri 4",
