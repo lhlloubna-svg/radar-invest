@@ -1,49 +1,49 @@
 {
- "updatedAt": "2026-12-01T18:51:17Z",
- "updatedLabel": "Tue 1 Dec, 22:35 Dubai",
+ "updatedAt": "2026-12-01T19:51:37Z",
+ "updatedLabel": "Tue 1 Dec, 23:20 Dubai",
  "regime": {
   "score": 48,
   "label": "Relief bounce, still nervous",
-  "summary": "S&P 500 lost 3.1% in November; up about 0.8% at midday Tue. ISM 55.4 and JOLTS 7.74M came in firm, the 10-year is about 5.05%. VIX about 19.8. Fed Dec 9 hike nearly fully priced, jobs report Fri Dec 4."
+  "summary": "S&P 500 lost 3.1% in November; up about 0.8% Tue afternoon. ISM 55.4 and JOLTS 7.7M came in firm, the 10-year is about 5.06%. VIX about 19.5. Traders now price a Fed hike Dec 9, jobs report Fri Dec 4."
  },
- "brief": "US stocks are up about 0.8% after a bad November, but the 10-year rate is above 5% and a Fed hike is expected Dec 9. Cerebras is still about +18-25% today: if still held, sell now. Keep the HOOD $71 limit and hold Nvidia.",
+ "brief": "US stocks are up about 0.8% after a bad November, but the 10-year rate is about 5.06% and a Fed hike is expected Dec 9. Cerebras: if still held, sell now (about +18% today, off its $128 high). The HOOD $71 limit has not filled (low $72), keep it till Wed close, and hold Nvidia.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,401",
+   "value": "7,406",
    "change": 0.8
   },
   {
    "name": "Stoxx 600",
-   "value": "650",
+   "value": "648",
    "change": 0.8
   },
   {
    "name": "VIX (fear)",
-   "value": "19.8",
-   "change": -9.8,
+   "value": "19.5",
+   "change": -11.4,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,625",
-   "change": -1.1
+   "value": "$3,609",
+   "change": -0.5
   },
   {
    "name": "Brent oil",
-   "value": "$94.2",
-   "change": 4.2
+   "value": "$94.7",
+   "change": 4.7
   },
   {
    "name": "US 10y",
-   "value": "5.05%",
+   "value": "5.06%",
    "change": null,
    "invert": true
   }
  ],
  "todo": {
   "date": "2026-12-01",
-  "focus": "Sell Cerebras if still held. One lab limit (HOOD $71), no rocket. Hold Nvidia.",
+  "focus": "Sell Cerebras if still held (about $117, +18%). One lab limit (HOOD $71), no rocket. Hold Nvidia.",
   "items": [
    {
     "id": "go1",
@@ -111,7 +111,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Eaton",
-   "trigger": "WAIT. No order. Today about $347 (+5%), +8.8% in 5 sessions. If Tue closes above $330, red team Wed; no BUY while the 5-session gain is above 10%.",
+   "trigger": "WAIT. No order. Today about $350 (+6%), close to +10% in 5 sessions. If Tue closes above $330, red team Wed; no BUY while the 5-session gain is above 10%.",
    "story": "Sales +28% (organic +19%), full-year guide raised. About 29% below its high at about 22x next year's profit."
   },
   {
