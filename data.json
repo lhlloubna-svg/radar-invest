@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-01T19:51:37Z",
- "updatedLabel": "Tue 1 Dec, 23:20 Dubai",
+ "updatedAt": "2026-12-01T20:51:30Z",
+ "updatedLabel": "Wed 2 Dec, 00:30 Dubai",
  "regime": {
   "score": 48,
   "label": "Relief bounce, still nervous",
@@ -10,7 +10,7 @@
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,406",
+   "value": "7,407",
    "change": 0.8
   },
   {
@@ -20,19 +20,19 @@
   },
   {
    "name": "VIX (fear)",
-   "value": "19.5",
+   "value": "19.3",
    "change": -11.4,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,609",
-   "change": -0.5
+   "value": "$3,617",
+   "change": -0.3
   },
   {
    "name": "Brent oil",
-   "value": "$94.7",
-   "change": 4.7
+   "value": "$94.5",
+   "change": 4.5
   },
   {
    "name": "US 10y",
