@@ -1,42 +1,42 @@
 {
- "updatedAt": "2026-12-01T16:51:14Z",
- "updatedLabel": "Tue 1 Dec, 20:45 Dubai",
+ "updatedAt": "2026-12-01T17:50:59Z",
+ "updatedLabel": "Tue 1 Dec, 21:30 Dubai",
  "regime": {
-  "score": 45,
+  "score": 48,
   "label": "Relief bounce, still nervous",
-  "summary": "S&P 500 lost 3.1% in November; up about 0.3-0.6% after today's open. ISM 55.4 and JOLTS 7.74M both came in firm, the 10-year touched 5%. VIX about 21. Fed Dec 9 hike nearly fully priced, jobs report Fri Dec 4."
+  "summary": "S&P 500 lost 3.1% in November; up about 0.8% at midday Tue. ISM 55.4 and JOLTS 7.74M came in firm, the 10-year is about 5.05%. VIX about 19.8. Fed Dec 9 hike nearly fully priced, jobs report Fri Dec 4."
  },
- "brief": "US stocks are slightly higher after firm ISM and job openings data, with the 10-year near 5%. Cerebras is up about 25%: if still held, sell now. Keep the HOOD $71 limit and hold Nvidia.",
+ "brief": "US stocks are up about 0.8% at midday and VIX is back under 20, but the 10-year rate is above 5%. Cerebras is up about 25% today: if still held, sell now. Keep the HOOD $71 limit and hold Nvidia.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,372",
-   "change": 0.4
+   "value": "7,401",
+   "change": 0.8
   },
   {
    "name": "Stoxx 600",
-   "value": "647",
-   "change": 0.5
+   "value": "650",
+   "change": 0.8
   },
   {
    "name": "VIX (fear)",
-   "value": "21.0",
-   "change": -0.5,
+   "value": "19.8",
+   "change": -9.8,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,656",
-   "change": 0.9
+   "value": "$3,625",
+   "change": -1.1
   },
   {
    "name": "Brent oil",
-   "value": "$91.9",
-   "change": 2.0
+   "value": "$94.2",
+   "change": 4.2
   },
   {
    "name": "US 10y",
-   "value": "5.00%",
+   "value": "5.05%",
    "change": null,
    "invert": true
   }
@@ -96,7 +96,7 @@
    "why": "core",
    "name": "S&P 500 ETF (SPYM)",
    "trigger": "WAIT. Keep the limit BUY 6 SPYM at $78.50, good till Wed Dec 9. Do not raise it before the Fed. If not filled, a new limit on Dec 10.",
-   "story": "The 500 biggest US companies for 0.02% a year. About 6% below its high after a -3% month."
+   "story": "The 500 biggest US companies for 0.02% a year. About 3.5% below its high after a -3% month."
   },
   {
    "ticker": "CFR",
@@ -127,7 +127,7 @@
    "call": "wait",
    "why": "lab",
    "name": "Robinhood",
-   "trigger": "WAIT. Limit BUY 10 HOOD at $71.00 (only if above $69.31). Stop $67.10 right after the fill. Cancel at Wed Dec 2 close if not filled.",
+   "trigger": "WAIT. Limit BUY 10 HOOD at $71.00 (only if above $69.31), stop $67.10 after the fill. Cancel at Wed Dec 2 close. If already filled, place the stop now.",
    "story": "Weekend trading was announced on Sep 29; only the January date is new. Buying the gap is risky; $71 is a better entry."
   },
   {
