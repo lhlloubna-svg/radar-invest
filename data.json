@@ -1,42 +1,42 @@
 {
- "updatedAt": "2026-12-02T17:51:07Z",
- "updatedLabel": "Wed 2 Dec, 21:25 Dubai",
+ "updatedAt": "2026-12-02T21:52:00Z",
+ "updatedLabel": "Thu 3 Dec, 01:50 Dubai",
  "regime": {
   "score": 38,
   "label": "Cautious",
-  "summary": "S&P flat, Dow and small caps up, but chips weak, 10-year above 5%, Fed hike priced, Brent near $95."
+  "summary": "S&P 500 flat, Nasdaq 100 -0.6% on chips, VIX 18.4, 10-year 5.08%, Fed hike about 88% priced for Dec 9, Brent near $96."
  },
- "brief": "Stocks are flat at midday while chips stay weak on the Nvidia China probe stories; a Fed hike is priced for Dec 9. Today: limit BUY 1 Eaton at $335 (good till Dec 8, not filled, low $347.66), sell Cerebras if still held (about $121), hold Nvidia, no new lab trade.",
+ "brief": "Stocks closed flat: the Dow rose while chips and software fell on the Nvidia China probe, and Salesforce dropped about 10% after hours on a weak Q4 guide. Tomorrow: sell Cerebras if still held, keep the Eaton $335 limit, hold Nvidia through the Senate hearing at 19:00 Dubai.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,403",
-   "change": 0
+   "value": "7,398",
+   "change": 0.1
   },
   {
    "name": "Stoxx 600",
-   "value": "649",
-   "change": 0.7
+   "value": "656",
+   "change": 1.1
   },
   {
    "name": "VIX (fear)",
-   "value": "18.7",
-   "change": -2,
+   "value": "18.4",
+   "change": null,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,642",
-   "change": 1.0
+   "value": "$3,661",
+   "change": 1.5
   },
   {
    "name": "Brent oil",
-   "value": "$95.0",
-   "change": 0.2
+   "value": "$95.8",
+   "change": 0.9
   },
   {
    "name": "US 10y",
-   "value": "5.07%",
+   "value": "5.08%",
    "change": null,
    "invert": true
   }
@@ -48,7 +48,7 @@
    {
     "id": "cb2",
     "time": "18:30",
-    "text": "Cerebras: if still held, sell now (about $121, limit $120). Then mark it sold",
+    "text": "Cerebras: if still held, sell after 18:30 Dubai (closed $122.22, limit $120). Then mark it sold",
     "done": false
    },
    {
@@ -70,15 +70,9 @@
     "done": false
    },
    {
-    "id": "hd2",
-    "time": "19:00",
-    "text": "Lab: HOOD $71 limit still open (now about $75.3, low $72.36). If filled, stop $67.10 at once",
-    "done": false
-   },
-   {
     "id": "nv2",
     "time": null,
-    "text": "Nvidia: HOLD. Senate hearing expected Thu Dec 3. Do not sell on subpoena headlines",
+    "text": "Nvidia: HOLD. Senate hearing Thu Dec 3, 10:00 ET (19:00 Dubai). Do not sell on subpoena headlines",
     "done": false
    },
    {
@@ -89,8 +83,8 @@
    },
    {
     "id": "hd3",
-    "time": "00:55",
-    "text": "Lab: cancel the HOOD $71 limit if it has not filled",
+    "time": null,
+    "text": "Lab: HOOD $71 limit did not fill (low $72.57). If it is still open, cancel it",
     "done": false
    }
   ]
@@ -127,14 +121,6 @@
    "name": "Alphabet",
    "trigger": "WAIT. The $288 limit filled. No new order on a second slice until the 2027 capex figure (early Feb) and search growth of at least 12% with no further slowdown.",
    "story": "Cloud sales doubled (+103% to $30.7B) and search still grew 12%. The Oct 29 profit miss was partly an $8.7B one-off investment loss."
-  },
-  {
-   "ticker": "HOOD",
-   "call": "wait",
-   "why": "lab",
-   "name": "Robinhood",
-   "trigger": "WAIT. Limit BUY 10 HOOD at $71.00 (only if still above $69.31). Stop $67.10 right after the fill. Cancel at Wed Dec 2 close if not filled.",
-   "story": "Weekend trading was announced on Sep 29; only the January date is new. Buying the gap is risky; $71 is a better entry."
   },
   {
    "ticker": "IFX",
@@ -185,36 +171,44 @@
    "story": "Strong business (Q3 sales EUR 11.66bn, 57.5% gross margin, no guide cut). But a US rule could limit China sales, about 20% of 2026 sales."
   },
   {
-   "ticker": "UBER",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Uber",
-   "trigger": "WATCH. No buy now. Reconsider after Q4 results (early Feb 2027) only if Mobility revenue grows again; then a limit at or below $66, red team first.",
-   "story": "Bookings +20% and trips +16%, but revenue grew only 10% and Mobility revenue fell 2%. Cheap at about 16x forward profit."
-  },
-  {
    "ticker": "CRM",
    "call": "watch",
    "why": "mixed",
    "name": "Salesforce",
-   "trigger": "WATCH. No buy before results (Wed Dec 2, after close). Reconsider from Fri Dec 4 only if cRPO growth holds at 14% or more and no guide is cut.",
-   "story": "Revenue +11% and cRPO +14% last report, guide raised. But without the Informatica purchase growth is only about 6%."
+   "trigger": "WATCH. No buy. Reconsider after the Q4 report (late Feb 2027) only if cRPO growth is back at 11% or more and free cash flow stops falling.",
+   "story": "Q3 beat and the full-year guide rose, but Q4 cRPO growth is guided at about 9% and free cash flow fell 33%. About -10% after hours."
   },
   {
-   "ticker": "MRVL",
+   "ticker": "MDB",
    "call": "watch",
    "why": "mixed",
-   "name": "Marvell",
-   "trigger": "WATCH. No trade. Opened about -6% Wed on a soft outlook and Lumentum dilution. Reconsider from Fri Dec 4 only if it closes above $145.",
-   "story": "The business is speeding up, but the stock jumped 17% in a week into the report. The Lumentum all-stock deal still dilutes."
+   "name": "MongoDB",
+   "trigger": "WATCH. No buy. Reconsider after the Q4 report (early March 2027) only if Atlas growth holds at 26% or more and new customer adds recover.",
+   "story": "Opened about -15% despite a beat and raise. Atlas still grows 29%, but growth is slowing and the CEO seat is open."
   },
   {
-   "ticker": "ORCL",
+   "ticker": "SNDK",
    "call": "watch",
    "why": "mixed",
-   "name": "Oracle",
-   "trigger": "WATCH. No buy before results (about Dec 9-14, not announced). Reconsider 2 sessions after, only if free cash flow improves and backlog grows.",
-   "story": "Sales still grow about 30%, but free cash flow was about -$5B last quarter and capex about $28B. The risk is real money, not only mood."
+   "name": "SanDisk",
+   "trigger": "WATCH. No order. Reconsider only if management keeps its outlook at the UBS conference this week and the stock holds above $85.",
+   "story": "Sales still booming (revenue +378%), but the -6% drop is about lower 2027 NAND prices and lost share. Up 13% the week before."
+  },
+  {
+   "ticker": "VRTX",
+   "call": "watch",
+   "why": "mixed",
+   "name": "Vertex",
+   "trigger": "WATCH. No buy. Reconsider only after the FDA decision (by Feb 28, 2027) if povetacicept is approved with no IgG monitoring on the label.",
+   "story": "The FDA delayed its kidney drug by 3 months. Sales +12% and guide raised, but cystic fibrosis grows only about 8%."
+  },
+  {
+   "ticker": "GRF",
+   "call": "watch",
+   "why": "mixed",
+   "name": "Grifols · Madrid",
+   "trigger": "WATCH. No buy. Reconsider after FY2026 results (late Feb 2027) only if free cash flow is at least EUR 500m, leverage is 3.8x or lower and a new CEO is named.",
+   "story": "Down about 14% in two days after a sudden CEO exit. Q3 sales +8.4%, but albumin is down 13.9% and net leverage is 3.98x."
   },
   {
    "ticker": "BKG",
@@ -232,7 +226,7 @@
   },
   {
    "date": "Thu 3",
-   "event": "Senate Banking hearing with Huang; Dollar General, Kroger, Veeva results"
+   "event": "Senate Banking hearing with Huang (19:00 Dubai); Dollar General, Veeva results"
   },
   {
    "date": "Fri 4",
@@ -240,7 +234,7 @@
   },
   {
    "date": "Tue 8",
-   "event": "SpaceX lock-up expiry (up to 798M shares)"
+   "event": "SpaceX lock-up expiry (up to 798M shares); Lululemon results"
   },
   {
    "date": "8-9 Dec",
