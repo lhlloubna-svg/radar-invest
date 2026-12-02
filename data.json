@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-02T05:51:46Z",
- "updatedLabel": "Wed 2 Dec, 01:55 Dubai",
+ "updatedAt": "2026-12-02T14:52:33Z",
+ "updatedLabel": "Wed 2 Dec, 19:15 Dubai",
  "regime": {
-  "score": 48,
-  "label": "Relief bounce, still nervous",
-  "summary": "S&P 500 +0.8% Tue after its worst November since 2008. Firm ISM and JOLTS pushed the 10-year to about 5.05%; Brent +4.8% on Gulf tanker attacks. VIX 19.3. A Fed hike is priced for Dec 9; jobs report Fri Dec 4."
+  "score": 35,
+  "label": "Cautious",
+  "summary": "S&P holding, but chips weak, 10-year above 5%, Fed hike priced, Brent near $96."
  },
- "brief": "US stocks closed up 0.8% led by chips, but the 10-year rate is about 5.05% and oil jumped almost 5%. Cerebras: if still held, sell at Wed's open. Keep the HOOD $71 limit till Wed close, hold Nvidia, and no buy on Marvell after its report.",
+ "brief": "Stocks are flat and AI names slip as lawmakers say Huang admitted chips reached China, with a Fed hike priced for Dec 9. Today: place a limit BUY 1 Eaton at $335 (good till Dec 8), sell Cerebras if still held, hold Nvidia, no lab trade or rocket.",
  "pulse": [
   {
    "name": "S&P 500",
@@ -16,80 +16,94 @@
   {
    "name": "Stoxx 600",
    "value": "649",
-   "change": 0.75
+   "change": null
   },
   {
    "name": "VIX (fear)",
-   "value": "19.3",
-   "change": -11.9,
+   "value": "19.7",
+   "change": 2.4,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,608",
-   "change": -0.5
+   "value": "$3,650",
+   "change": 1.1
   },
   {
    "name": "Brent oil",
-   "value": "$94.8",
-   "change": 4.8
+   "value": "$95.8",
+   "change": 1.0
   },
   {
    "name": "US 10y",
-   "value": "5.05%",
+   "value": "5.08%",
    "change": null,
    "invert": true
   }
  ],
  "todo": {
-  "date": "2026-12-01",
-  "focus": "Sell Cerebras if still held (about $117, +18%). One lab limit (HOOD $71), no rocket. Hold Nvidia.",
+  "date": "2026-12-02",
+  "focus": "Sell Cerebras if still held. Place Eaton limit $335. Hold Nvidia. No new lab trade today.",
   "items": [
    {
-    "id": "go1",
+    "id": "cb2",
     "time": "18:30",
-    "text": "Alphabet: the $288 limit order filled. Record the fill",
+    "text": "Cerebras: if still held, sell now (about $116, limit $115). Then mark it sold",
     "done": false
    },
    {
-    "id": "fx1",
+    "id": "go2",
     "time": "18:30",
-    "text": "Check the broker for old fills: FTNT $125, ETN $335, SPYM $86.22 or $84.26. Record any",
+    "text": "Alphabet: the $288 limit filled. Record the fill",
     "done": false
    },
    {
-    "id": "fx2",
+    "id": "fx3",
     "time": "18:30",
-    "text": "Check the broker for old fills: SU EUR 235, CFR CHF 170, IFX EUR 48.50. Cancel any open GPN $86 order",
+    "text": "Check the broker for old fills: FTNT $125, SPYM, SU EUR 235, CFR CHF 170, IFX EUR 48.50. Record any",
     "done": false
    },
    {
-    "id": "cb1",
-    "time": "18:30",
-    "text": "Cerebras closed $116.76 (+17%). If still held, SELL at Wed open. Then mark it sold",
+    "id": "et1",
+    "time": "19:00",
+    "text": "BUY 1 ETN: limit $335 till Tue Dec 8 close (skip if an old $335 order is open). Cancel if close < $320",
     "done": false
    },
    {
-    "id": "lab1",
-    "time": "19:15",
-    "text": "Lab: $71 HOOD limit not filled Tue (low $72). Keep it, stop $67.10 if filled. Cancel at Wed close",
+    "id": "hd2",
+    "time": "19:00",
+    "text": "Lab: HOOD $71 limit still open (now about $73). If filled, stop $67.10 at once",
     "done": false
    },
    {
-    "id": "nv1",
+    "id": "nv2",
     "time": null,
-    "text": "Nvidia: HOLD through Huang's hearings (today and Thu). Do not sell on headlines",
+    "text": "Nvidia: HOLD. Senate hearing Thu Dec 3. Do not sell on headlines",
     "done": false
    },
    {
-    "id": "sp1",
+    "id": "sp2",
     "time": null,
     "text": "SPYM: keep the limit BUY 6 at $78.50, good till Wed Dec 9. Do not raise it",
+    "done": false
+   },
+   {
+    "id": "hd3",
+    "time": "00:55",
+    "text": "Lab: cancel the HOOD $71 limit if it has not filled",
     "done": false
    }
   ]
  },
  "cards": [
+  {
+   "ticker": "ETN",
+   "call": "buy",
+   "why": "mixed",
+   "name": "Eaton",
+   "trigger": "BUY 1 with a limit at $335 (about 4% under Tuesday's close), good till Tue Dec 8 close, before the Fed. Cancel if ETN closes below $320.",
+   "story": "Sales +28% (organic +19%), full-year guide raised. About 29% below its high at about 22x next year's profit, under its 5-year average."
+  },
   {
    "ticker": "SPYM",
    "call": "wait",
@@ -107,14 +121,6 @@
    "story": "Net profit +39% while luxury peers grow 1-2%. Q2 slowed to +13%; analyst average target about CHF 210."
   },
   {
-   "ticker": "ETN",
-   "call": "wait",
-   "why": "mixed",
-   "name": "Eaton",
-   "trigger": "WAIT. No order. The 2 closes above $330 are in ($330.46 Mon, $351.36 Tue): red team Wed. Up 10% from Nov 24, so any BUY would be a limit near $335, not a chase.",
-   "story": "Sales +28% (organic +19%), full-year guide raised. About 29% below its high at about 22x next year's profit."
-  },
-  {
    "ticker": "GOOGL",
    "call": "wait",
    "why": "mixed",
@@ -127,7 +133,7 @@
    "call": "wait",
    "why": "lab",
    "name": "Robinhood",
-   "trigger": "WAIT. Limit BUY 10 HOOD at $71.00 (only if above $69.31), not filled Tue (low $72). Stop $67.10 right after a fill. Cancel at Wed Dec 2 close.",
+   "trigger": "WAIT. Limit BUY 10 HOOD at $71.00 (only if still above $69.31). Stop $67.10 right after the fill. Cancel at Wed Dec 2 close if not filled.",
    "story": "Weekend trading was announced on Sep 29; only the January date is new. Buying the gap is risky; $71 is a better entry."
   },
   {
@@ -135,8 +141,8 @@
    "call": "wait",
    "why": "mixed",
    "name": "Infineon · Xetra",
-   "trigger": "WAIT. No order. Gains are a market-wide rebound, not company news. Reconsider only after 3 closes in a row above EUR 48.50 and no new US chip export rule.",
-   "story": "Guides next year +22% on data-center power chips, but the cash flow guide is about 10% below hopes. The drop is chip-sector mood."
+   "trigger": "WAIT. No order. Up 11% in 5 sessions: no chase. Reconsider only after 3 closes in a row above EUR 48.50 and no new US chip export rule hits Europe.",
+   "story": "Guides next year +22% on data-center power chips, but the cash flow guide is about 10% below hopes. The drop was chip-sector mood."
   },
   {
    "ticker": "MSFT",
@@ -171,12 +177,20 @@
    "story": "Revenue +22%, procedures about +15%, operating margin about 42%. About 28% below its high."
   },
   {
-   "ticker": "MRVL",
+   "ticker": "ASML",
    "call": "watch",
    "why": "mixed",
-   "name": "Marvell",
-   "trigger": "WATCH. No trade. Solid report but about -3.7% after hours, and no rocket pattern fits. Reconsider from Fri Dec 4 only if it holds above $145.",
-   "story": "Q3 revenue +52% in line, Q4 guide $3.90B vs about $3.73B expected. But the stock jumped 17% into the report and the Lumentum deal dilutes."
+   "name": "ASML",
+   "trigger": "WATCH. No buy now. Reconsider only if the final US defense bill (NDAA, negotiated in December) drops the MATCH Act chip-tool ban; then red team first.",
+   "story": "Strong business (Q3 sales EUR 11.66bn, 57.5% gross margin, no guide cut). But a US rule could limit China sales, about 20% of 2026 sales."
+  },
+  {
+   "ticker": "UBER",
+   "call": "watch",
+   "why": "mixed",
+   "name": "Uber",
+   "trigger": "WATCH. No buy now. Reconsider after Q4 results (early Feb 2027) only if Mobility revenue grows again; then a limit at or below $66, red team first.",
+   "story": "Bookings +20% and trips +16%, but revenue grew only 10% and Mobility revenue fell 2%. Cheap at about 16x forward profit."
   },
   {
    "ticker": "CRM",
@@ -187,28 +201,12 @@
    "story": "Revenue +11% and cRPO +14% last report, guide raised. But without the Informatica purchase growth is only about 6%."
   },
   {
-   "ticker": "NOW",
+   "ticker": "MRVL",
    "call": "watch",
    "why": "mixed",
-   "name": "Software: ServiceNow, Salesforce, Adobe",
-   "trigger": "WATCH. No buy. Reconsider only after Q4 results (late Jan 2027) if cRPO growth holds at 18.5% or better. Red team first.",
-   "story": "ServiceNow revenue +20.5% and guide raised, but future bookings growth is slowing and the AI threat to software seats is open."
-  },
-  {
-   "ticker": "AIXA",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Aixtron · Xetra",
-   "trigger": "WATCH. No buy. Reconsider after full-year results (date not found) only if Q4 delivers the EUR 560m sales guide.",
-   "story": "Q3 orders +122% and guide kept, but more than half of full-year profit must come in Q4 and banks cut targets. Adds AI-chip exposure."
-  },
-  {
-   "ticker": "DKS",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Dick's Sporting Goods",
-   "trigger": "WATCH. No buy. Reconsider only after Q4 results (March 2027) if core DICK'S comps grow 4% or more.",
-   "story": "Sales +23.2% came mostly from buying Foot Locker. The core grew only 3.1% and comps slowed to +2.6% from +5.7%."
+   "name": "Marvell",
+   "trigger": "WATCH. No trade. Opened about -6% Wed on a soft outlook and Lumentum dilution. Reconsider from Fri Dec 4 only if it closes above $145.",
+   "story": "The business is speeding up, but the stock jumped 17% in a week into the report. The Lumentum all-stock deal still dilutes."
   },
   {
    "ticker": "ORCL",
@@ -217,20 +215,24 @@
    "name": "Oracle",
    "trigger": "WATCH. No buy before results (about Dec 9-14, not announced). Reconsider 2 sessions after, only if free cash flow improves and backlog grows.",
    "story": "Sales still grow about 30%, but free cash flow was about -$5B last quarter and capex about $28B. The risk is real money, not only mood."
+  },
+  {
+   "ticker": "BKG",
+   "call": "avoid",
+   "why": "business",
+   "name": "UK housebuilders (Berkeley, Vistry)",
+   "trigger": "AVOID. No buy on Berkeley, Vistry, Barratt Redrow or Persimmon on this drop. Reconsider only after sector updates in early 2027 if reservations stop falling.",
+   "story": "A real slowdown in UK housing, not mood: two big builders cut targets in three days, with falling sales and lower prices."
   }
  ],
  "agenda": [
   {
-   "date": "Tue 1",
-   "event": "US ISM and JOLTS (19:00 Dubai); Huang House interview; Marvell, Credo, Okta, MongoDB, NetApp (after close)"
-  },
-  {
    "date": "Wed 2",
-   "event": "Salesforce, Snowflake (after close); Inditex (date not confirmed)"
+   "event": "Salesforce, Snowflake, Zscaler (after close); Nvidia's lawyer meets House panels"
   },
   {
    "date": "Thu 3",
-   "event": "Senate Banking hearing with Huang; Dollar General, Kroger, Veeva, Lululemon results"
+   "event": "Senate Banking hearing with Huang; Dollar General, Kroger, Veeva results"
   },
   {
    "date": "Fri 4",
@@ -238,7 +240,7 @@
   },
   {
    "date": "Tue 8",
-   "event": "SpaceX lock-up expiry (342M shares)"
+   "event": "SpaceX lock-up expiry (up to 798M shares)"
   },
   {
    "date": "8-9 Dec",
@@ -246,7 +248,7 @@
   },
   {
    "date": "5 Jan",
-   "event": "Comment deadline on the US Section 301 tariff plan"
+   "event": "Comment deadline on the US Section 301 tariff plan (hearings from Jan 25)"
   }
  ]
 }
