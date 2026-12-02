@@ -1,38 +1,38 @@
 {
- "updatedAt": "2026-12-02T16:51:31Z",
- "updatedLabel": "Wed 2 Dec, 20:45 Dubai",
+ "updatedAt": "2026-12-02T17:51:07Z",
+ "updatedLabel": "Wed 2 Dec, 21:25 Dubai",
  "regime": {
-  "score": 35,
+  "score": 38,
   "label": "Cautious",
-  "summary": "S&P holding, but chips weak, 10-year above 5%, Fed hike priced, Brent near $96."
+  "summary": "S&P flat, Dow and small caps up, but chips weak, 10-year above 5%, Fed hike priced, Brent near $95."
  },
- "brief": "Stocks are flat at midday while chip names slip on the Huang China story and reported DOJ subpoenas; a Fed hike is priced for Dec 9. Today: limit BUY 1 Eaton at $335 (good till Dec 8), sell Cerebras if still held (about $119), hold Nvidia, no new lab trade.",
+ "brief": "Stocks are flat at midday while chips stay weak on the Nvidia China probe stories; a Fed hike is priced for Dec 9. Today: limit BUY 1 Eaton at $335 (good till Dec 8, not filled, low $347.66), sell Cerebras if still held (about $121), hold Nvidia, no new lab trade.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,404",
+   "value": "7,403",
    "change": 0
   },
   {
    "name": "Stoxx 600",
-   "value": "650",
-   "change": 0.2
+   "value": "649",
+   "change": 0.7
   },
   {
    "name": "VIX (fear)",
-   "value": "18.9",
+   "value": "18.7",
    "change": -2,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,650",
-   "change": 1.2
+   "value": "$3,642",
+   "change": 1.0
   },
   {
    "name": "Brent oil",
-   "value": "$95.6",
-   "change": 0.9
+   "value": "$95.0",
+   "change": 0.2
   },
   {
    "name": "US 10y",
@@ -48,7 +48,7 @@
    {
     "id": "cb2",
     "time": "18:30",
-    "text": "Cerebras: if still held, sell now (about $119, limit $118). Then mark it sold",
+    "text": "Cerebras: if still held, sell now (about $121, limit $120). Then mark it sold",
     "done": false
    },
    {
@@ -72,7 +72,7 @@
    {
     "id": "hd2",
     "time": "19:00",
-    "text": "Lab: HOOD $71 limit still open (now about $75.5, low $72.36). If filled, stop $67.10 at once",
+    "text": "Lab: HOOD $71 limit still open (now about $75.3, low $72.36). If filled, stop $67.10 at once",
     "done": false
    },
    {
