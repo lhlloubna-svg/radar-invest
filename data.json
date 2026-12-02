@@ -1,42 +1,42 @@
 {
- "updatedAt": "2026-12-01T20:51:30Z",
- "updatedLabel": "Wed 2 Dec, 00:30 Dubai",
+ "updatedAt": "2026-12-02T05:51:46Z",
+ "updatedLabel": "Wed 2 Dec, 01:55 Dubai",
  "regime": {
   "score": 48,
   "label": "Relief bounce, still nervous",
-  "summary": "S&P 500 lost 3.1% in November; up about 0.8% Tue afternoon. ISM 55.4 and JOLTS 7.7M came in firm, the 10-year is about 5.06%. VIX about 19.5. Traders now price a Fed hike Dec 9, jobs report Fri Dec 4."
+  "summary": "S&P 500 +0.8% Tue after its worst November since 2008. Firm ISM and JOLTS pushed the 10-year to about 5.05%; Brent +4.8% on Gulf tanker attacks. VIX 19.3. A Fed hike is priced for Dec 9; jobs report Fri Dec 4."
  },
- "brief": "US stocks are up about 0.8% after a bad November, but the 10-year rate is about 5.06% and a Fed hike is expected Dec 9. Cerebras: if still held, sell now (about +18% today, off its $128 high). The HOOD $71 limit has not filled (low $72), keep it till Wed close, and hold Nvidia.",
+ "brief": "US stocks closed up 0.8% led by chips, but the 10-year rate is about 5.05% and oil jumped almost 5%. Cerebras: if still held, sell at Wed's open. Keep the HOOD $71 limit till Wed close, hold Nvidia, and no buy on Marvell after its report.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,407",
-   "change": 0.8
+   "value": "7,404",
+   "change": 0.81
   },
   {
    "name": "Stoxx 600",
-   "value": "648",
-   "change": 0.8
+   "value": "649",
+   "change": 0.75
   },
   {
    "name": "VIX (fear)",
    "value": "19.3",
-   "change": -11.4,
+   "change": -11.9,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,617",
-   "change": -0.3
+   "value": "$3,608",
+   "change": -0.5
   },
   {
    "name": "Brent oil",
-   "value": "$94.5",
-   "change": 4.5
+   "value": "$94.8",
+   "change": 4.8
   },
   {
    "name": "US 10y",
-   "value": "5.06%",
+   "value": "5.05%",
    "change": null,
    "invert": true
   }
@@ -65,14 +65,14 @@
    },
    {
     "id": "cb1",
-    "time": "19:00",
-    "text": "Cerebras up about 18-25% today: if still held, SELL now at market. Then mark it sold",
+    "time": "18:30",
+    "text": "Cerebras closed $116.76 (+17%). If still held, SELL at Wed open. Then mark it sold",
     "done": false
    },
    {
     "id": "lab1",
     "time": "19:15",
-    "text": "Lab: limit BUY 10 HOOD at $71 if above $69.31, stop $67.10, target $79. Cancel Wed close",
+    "text": "Lab: $71 HOOD limit not filled Tue (low $72). Keep it, stop $67.10 if filled. Cancel at Wed close",
     "done": false
    },
    {
@@ -111,7 +111,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Eaton",
-   "trigger": "WAIT. No order. Today about $350 (+6%), close to +10% in 5 sessions. If Tue closes above $330, red team Wed; no BUY while the 5-session gain is above 10%.",
+   "trigger": "WAIT. No order. The 2 closes above $330 are in ($330.46 Mon, $351.36 Tue): red team Wed. Up 10% from Nov 24, so any BUY would be a limit near $335, not a chase.",
    "story": "Sales +28% (organic +19%), full-year guide raised. About 29% below its high at about 22x next year's profit."
   },
   {
@@ -120,14 +120,14 @@
    "why": "mixed",
    "name": "Alphabet",
    "trigger": "WAIT. The $288 limit filled. No new order on a second slice until the 2027 capex figure (early Feb) and search growth of at least 12% with no further slowdown.",
-   "story": "Cloud sales doubled (+103%) and search still grew 12%. The Oct 29 profit miss was partly an $8.7B one-off investment loss."
+   "story": "Cloud sales doubled (+103% to $30.7B) and search still grew 12%. The Oct 29 profit miss was partly an $8.7B one-off investment loss."
   },
   {
    "ticker": "HOOD",
    "call": "wait",
    "why": "lab",
    "name": "Robinhood",
-   "trigger": "WAIT. Limit BUY 10 HOOD at $71.00 (only if above $69.31), stop $67.10 after the fill. Cancel at Wed Dec 2 close. If already filled, place the stop now.",
+   "trigger": "WAIT. Limit BUY 10 HOOD at $71.00 (only if above $69.31), not filled Tue (low $72). Stop $67.10 right after a fill. Cancel at Wed Dec 2 close.",
    "story": "Weekend trading was announced on Sep 29; only the January date is new. Buying the gap is risky; $71 is a better entry."
   },
   {
@@ -144,7 +144,7 @@
    "why": "mixed",
    "name": "Microsoft",
    "trigger": "WAIT. No order now. After the Fed decision (Wed Dec 9): BUY 1 with a limit at $460, only if VIX is below 25 and MSFT has not closed below $440.",
-   "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower."
+   "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower, near the 200-day average."
   },
   {
    "ticker": "SU",
@@ -175,8 +175,8 @@
    "call": "watch",
    "why": "mixed",
    "name": "Marvell",
-   "trigger": "WATCH. No buy before results (Tue Dec 1, after close). Recheck Wed Dec 2 after 19:00 Dubai: rocket only if it holds above $145.",
-   "story": "About 60% below its high. Holding through a binary report could gap far below a stop: it moved -14% on Nov 20 and +18% on Nov 23."
+   "trigger": "WATCH. No trade. Solid report but about -3.7% after hours, and no rocket pattern fits. Reconsider from Fri Dec 4 only if it holds above $145.",
+   "story": "Q3 revenue +52% in line, Q4 guide $3.90B vs about $3.73B expected. But the stock jumped 17% into the report and the Lumentum deal dilutes."
   },
   {
    "ticker": "CRM",
@@ -184,7 +184,7 @@
    "why": "mixed",
    "name": "Salesforce",
    "trigger": "WATCH. No buy before results (Wed Dec 2, after close). Reconsider from Fri Dec 4 only if cRPO growth holds at 14% or more and no guide is cut.",
-   "story": "Revenue +11% and cRPO +14% last report, but growth without the Informatica purchase is only about 6%."
+   "story": "Revenue +11% and cRPO +14% last report, guide raised. But without the Informatica purchase growth is only about 6%."
   },
   {
    "ticker": "NOW",
