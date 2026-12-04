@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-04T19:51:46Z",
- "updatedLabel": "Fri 4 Dec, 23:50 Dubai",
+ "updatedAt": "2026-12-04T20:52:00Z",
+ "updatedLabel": "Sat 5 Dec, 00:20 Dubai",
  "regime": {
   "score": 30,
   "label": "Cautious",
@@ -222,7 +222,7 @@
  "agenda": [
   {
    "date": "Fri 4",
-   "event": "Jobs -6K done; Nvidia 10-Q due, not filed yet"
+   "event": "Nvidia 10-Q due, not filed; expected to miss the deadline"
   },
   {
    "date": "Tue 8",
