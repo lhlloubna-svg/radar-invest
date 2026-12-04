@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-04T14:51:40Z",
- "updatedLabel": "Fri 4 Dec, 18:32 Dubai",
+ "updatedAt": "2026-12-04T19:51:46Z",
+ "updatedLabel": "Fri 4 Dec, 23:50 Dubai",
  "regime": {
-  "score": 35,
+  "score": 30,
   "label": "Cautious",
-  "summary": "S&P 500 flat Thu (7,406), futures about -0.5% Fri, Nasdaq 100 futures about -1.4%; VIX 18.5 Thu close; 10-year 5.08%; Fed hike Dec 9 about 90%+ priced."
+  "summary": "S&P 500 about -1.5% and Nasdaq-100 about -2.6% on AI stocks; VIX back above 20; 10-year 5.02% after weak jobs. Fed hike Dec 9 still expected."
  },
- "brief": "US jobs fell by 6,000 in November and AI stocks drop premarket after a WSJ report that OpenAI missed its revenue plan; Nvidia's 10-Q, due today, may be late. Hold Nvidia, sell Cerebras if still held, keep the Eaton $335 and SPYM $78.50 limits; no lab trade and no rocket today.",
+ "brief": "AI chip stocks fall further: Nvidia -7.6% with its 10-Q still not filed, Broadcom -8%, Arm -11%. Hold Nvidia, sell Cerebras if still held, keep the Eaton $335 and SPYM $78.50 limits; no lab trade, no rocket.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,406",
-   "change": 0.06
+   "value": "7,296",
+   "change": -1.5
   },
   {
    "name": "Stoxx 600",
@@ -20,41 +20,41 @@
   },
   {
    "name": "VIX (fear)",
-   "value": "18.5",
-   "change": null,
+   "value": "20.9",
+   "change": 13,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,680",
-   "change": null
+   "value": "$3,780",
+   "change": 0.3
   },
   {
    "name": "Brent oil",
-   "value": "$89.5",
-   "change": -3.7
+   "value": "$91.0",
+   "change": -2
   },
   {
    "name": "US 10y",
-   "value": "5.08%",
+   "value": "5.02%",
    "change": null,
    "invert": true
   }
  ],
  "todo": {
   "date": "2026-12-04",
-  "focus": "Sell Cerebras if still held. Hold Nvidia (10-Q due today). Keep Eaton and SPYM limits. No lab trade, no rocket.",
+  "focus": "Sell Cerebras now if still held. Hold Nvidia through the -8% day. Keep Eaton and SPYM limits. No lab trade, no rocket.",
   "items": [
    {
     "id": "cb3",
-    "time": "19:00",
-    "text": "Cerebras: if still held, sell at market after 19:00 Dubai (Thu close $128.03). Then mark it sold",
+    "time": "21:30",
+    "text": "Cerebras: if still held, sell at market now (about $108, -16% today). Then mark it sold",
     "done": false
    },
    {
     "id": "nv3",
     "time": null,
-    "text": "Nvidia: HOLD, do not sell on today's drop. Its 10-Q is due today; the Radar checks it Monday",
+    "text": "Nvidia: HOLD, do not sell on today's -8%. 10-Q not filed yet; a late notice is OK, the Radar checks it",
     "done": false
    },
    {
@@ -127,8 +127,8 @@
    "call": "wait",
    "why": "mixed",
    "name": "Infineon · Xetra",
-   "trigger": "WAIT. No order. Up 11% in 5 sessions: no chase. Reconsider only after 3 closes in a row above EUR 48.50 and no new US chip export rule hits Europe.",
-   "story": "Guides next year +22% on data-center power chips, but the cash flow guide is about 10% below hopes. The drop was chip-sector mood."
+   "trigger": "WAIT. No order. Reconsider only after 3 closes in a row above EUR 48.50 and no new US chip export rule hits Europe; then a limit at least 3% under the last close.",
+   "story": "Guides next year +22% on data-center power chips, but the cash flow guide is about 10% below hopes. Fell about 3% Friday with chips."
   },
   {
    "ticker": "MSFT",
@@ -155,6 +155,14 @@
    "story": "October sales +59.7%, Jan-Oct +43.3%. The drop is chip-sector mood, not TSMC news."
   },
   {
+   "ticker": "ANT",
+   "call": "wait",
+   "why": "mixed",
+   "name": "Anthropic",
+   "trigger": "WAIT. No chase after +48% from its Nov 25 low. After the Dec 15 lock-up: if ANT closes 2 days in a row at or below $100, red team, then BUY up to 5.",
+   "story": "Joins the Nasdaq-100 on Dec 21; that index buying is known and partly priced in. The Dec 15 lock-up frees about 21% more shares."
+  },
+  {
    "ticker": "ISRG",
    "call": "watch",
    "why": "mixed",
@@ -163,20 +171,28 @@
    "story": "Revenue +22%, procedures about +15%, operating margin about 42%. About 28% below its high."
   },
   {
-   "ticker": "ASML",
+   "ticker": "AVGO",
    "call": "watch",
    "why": "mixed",
-   "name": "ASML",
-   "trigger": "WATCH. No buy now. Reconsider only if the final US defense bill (NDAA, expected before the Dec 18 recess) drops the MATCH Act chip-tool ban; then red team first.",
-   "story": "Strong business (Q3 sales EUR 11.66bn, 57.5% gross margin, no guide cut). But a US rule could limit China sales, about 20% of 2026 sales."
+   "name": "Broadcom",
+   "trigger": "WATCH. No buy before results Wed Dec 9. Reconsider only after 2 sessions if the AI chip guide holds near $21.7B and Google orders are not cut.",
+   "story": "Down 8% on the OpenAI report, 36% below its high. Revenue +86%, but non-AI chips grow slowly and a big TPU client reportedly cut orders."
   },
   {
-   "ticker": "NVDA",
+   "ticker": "GEV",
    "call": "watch",
    "why": "mixed",
-   "name": "AI stocks (OpenAI report)",
-   "trigger": "WATCH. No new AI buy today. Nvidia: HOLD; review only if the 10-Q is missed or numbers are restated.",
-   "story": "Fear that the biggest AI buyer spends money it does not earn. Oracle is most exposed; Nvidia's 10-Q delay is a governance risk."
+   "name": "GE Vernova",
+   "trigger": "WATCH. No buy. Reconsider only after Q4 results (late Jan 2027) if gas turbine orders and prices hold up. Red team first.",
+   "story": "Orders +96% and backlog $197B, but a downgrade on gas turbine oversupply sent it down about 6%. Wind losses got worse."
+  },
+  {
+   "ticker": "LRCX",
+   "call": "watch",
+   "why": "mixed",
+   "name": "Lam Research",
+   "trigger": "WATCH. No buy. Reconsider only if LRCX holds above $183 and the late-January report shows service revenue growing again and China down no more than guided.",
+   "story": "Last quarter revenue +54%, but the December guide is only +4.6%, service revenue was flat and China is guided lower. Down about 6%."
   },
   {
    "ticker": "DXCM",
@@ -187,42 +203,26 @@
    "story": "The current business is fine, but a Medicare coverage draft shrinks a growth market the price counted on. Down about 16%."
   },
   {
+   "ticker": "NVDA",
+   "call": "watch",
+   "why": "mixed",
+   "name": "AI stocks (OpenAI report)",
+   "trigger": "WATCH. No new AI buy before the Fed on Dec 9. Nvidia: HOLD; review only if the 10-Q is missed or numbers are restated.",
+   "story": "Fear that the biggest AI buyer spends money it does not earn. Oracle is most exposed; Nvidia's 10-Q delay is a governance risk."
+  },
+  {
    "ticker": "CRM",
    "call": "watch",
    "why": "mixed",
    "name": "Salesforce",
    "trigger": "WATCH. No buy: momentum is weak and 6+ target cuts. Reconsider after Q4 results (late Feb) if bookings (cRPO) growth is back above 10%.",
    "story": "The headline beat, but the core is slowing. Forward P/E about 14, cheap for a reason until bookings speed up."
-  },
-  {
-   "ticker": "SOI",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Soitec · Paris",
-   "trigger": "WATCH. No buy: not a well-known name and growth rides the AI cycle. Reconsider only if Q3 sales keep the +40% year guide.",
-   "story": "Down 7% on the OpenAI report. Growth comes almost all from one AI segment and margins are squeezed."
-  },
-  {
-   "ticker": "SNDK",
-   "call": "watch",
-   "why": "mixed",
-   "name": "SanDisk",
-   "trigger": "WATCH. No order: up 12% in one day, no chase, and it adds to chip concentration. Reconsider only on a pullback that holds above $90 for a week.",
-   "story": "Sales still booming (revenue +378%), but the -6% drop is about lower 2027 NAND prices and lost share. Up 13% the week before."
-  },
-  {
-   "ticker": "SREN",
-   "call": "avoid",
-   "why": "business",
-   "name": "Swiss Re · Zurich",
-   "trigger": "AVOID. No buy on this drop. Reconsider after full-year results (Fri Feb 26, 2027) if Jan 1 renewals show price falls easing and the 2027 target is not cut again.",
-   "story": "A real profit cut, not mood: it lowered its 2027 target because reinsurance prices are falling. Down 5.6%."
   }
  ],
  "agenda": [
   {
    "date": "Fri 4",
-   "event": "Jobs report -6K; UMich sentiment (19:00 Dubai); Nvidia 10-Q deadline"
+   "event": "Jobs -6K done; Nvidia 10-Q due, not filed yet"
   },
   {
    "date": "Tue 8",
@@ -238,15 +238,19 @@
   },
   {
    "date": "Mon 14",
-   "event": "Oracle results (expected)"
+   "event": "Oracle results (expected); Anthropic joins Russell indexes"
+  },
+  {
+   "date": "Tue 15",
+   "event": "Anthropic first lock-up (up to 303M shares)"
   },
   {
    "date": "Thu 17",
    "event": "ECB decision (17:15 Dubai); Micron, Nike, Accenture results"
   },
   {
-   "date": "5 Jan",
-   "event": "Comment deadline on the US Section 301 tariff plan"
+   "date": "Mon 21",
+   "event": "Anthropic enters the Nasdaq-100"
   }
  ]
 }
