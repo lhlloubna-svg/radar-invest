@@ -1,38 +1,38 @@
 {
- "updatedAt": "2026-12-02T21:52:00Z",
- "updatedLabel": "Thu 3 Dec, 01:50 Dubai",
+ "updatedAt": "2026-12-04T14:51:40Z",
+ "updatedLabel": "Fri 4 Dec, 18:32 Dubai",
  "regime": {
-  "score": 38,
+  "score": 35,
   "label": "Cautious",
-  "summary": "S&P 500 flat, Nasdaq 100 -0.6% on chips, VIX 18.4, 10-year 5.08%, Fed hike about 88% priced for Dec 9, Brent near $96."
+  "summary": "S&P 500 flat Thu (7,406), futures about -0.5% Fri, Nasdaq 100 futures about -1.4%; VIX 18.5 Thu close; 10-year 5.08%; Fed hike Dec 9 about 90%+ priced."
  },
- "brief": "Stocks closed flat: the Dow rose while chips and software fell on the Nvidia China probe, and Salesforce dropped about 10% after hours on a weak Q4 guide. Tomorrow: sell Cerebras if still held, keep the Eaton $335 limit, hold Nvidia through the Senate hearing at 19:00 Dubai.",
+ "brief": "US jobs fell by 6,000 in November and AI stocks drop premarket after a WSJ report that OpenAI missed its revenue plan; Nvidia's 10-Q, due today, may be late. Hold Nvidia, sell Cerebras if still held, keep the Eaton $335 and SPYM $78.50 limits; no lab trade and no rocket today.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,398",
-   "change": 0.1
+   "value": "7,406",
+   "change": 0.06
   },
   {
    "name": "Stoxx 600",
    "value": "656",
-   "change": 1.1
+   "change": 0
   },
   {
    "name": "VIX (fear)",
-   "value": "18.4",
+   "value": "18.5",
    "change": null,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,661",
-   "change": 1.5
+   "value": "$3,680",
+   "change": null
   },
   {
    "name": "Brent oil",
-   "value": "$95.8",
-   "change": 0.9
+   "value": "$89.5",
+   "change": -3.7
   },
   {
    "name": "US 10y",
@@ -42,49 +42,49 @@
   }
  ],
  "todo": {
-  "date": "2026-12-02",
-  "focus": "Sell Cerebras if still held. Place Eaton limit $335. Hold Nvidia. No new lab trade today.",
+  "date": "2026-12-04",
+  "focus": "Sell Cerebras if still held. Hold Nvidia (10-Q due today). Keep Eaton and SPYM limits. No lab trade, no rocket.",
   "items": [
    {
-    "id": "cb2",
-    "time": "18:30",
-    "text": "Cerebras: if still held, sell after 18:30 Dubai (closed $122.22, limit $120). Then mark it sold",
-    "done": false
-   },
-   {
-    "id": "go2",
-    "time": "18:30",
-    "text": "Alphabet: the $288 limit filled. Record the fill",
-    "done": false
-   },
-   {
-    "id": "fx3",
-    "time": "18:30",
-    "text": "Check the broker for old fills: FTNT $125, SPYM, SU EUR 235, CFR CHF 170, IFX EUR 48.50. Record any",
-    "done": false
-   },
-   {
-    "id": "et1",
+    "id": "cb3",
     "time": "19:00",
-    "text": "BUY 1 ETN: limit $335 till Tue Dec 8 close (skip if an old $335 order is open). Cancel if close < $320",
+    "text": "Cerebras: if still held, sell at market after 19:00 Dubai (Thu close $128.03). Then mark it sold",
     "done": false
    },
    {
-    "id": "nv2",
+    "id": "nv3",
     "time": null,
-    "text": "Nvidia: HOLD. Senate hearing Thu Dec 3, 10:00 ET (19:00 Dubai). Do not sell on subpoena headlines",
+    "text": "Nvidia: HOLD, do not sell on today's drop. Its 10-Q is due today; the Radar checks it Monday",
     "done": false
    },
    {
-    "id": "sp2",
+    "id": "et2",
+    "time": null,
+    "text": "Eaton: keep the limit BUY 1 at $335 till Tue Dec 8 close. Cancel it if ETN closes below $320",
+    "done": false
+   },
+   {
+    "id": "sp3",
     "time": null,
     "text": "SPYM: keep the limit BUY 6 at $78.50, good till Wed Dec 9. Do not raise it",
     "done": false
    },
    {
-    "id": "hd3",
+    "id": "go3",
     "time": null,
-    "text": "Lab: HOOD $71 limit did not fill (low $72.57). If it is still open, cancel it",
+    "text": "Alphabet: the $288 limit filled. Record the fill",
+    "done": false
+   },
+   {
+    "id": "fx4",
+    "time": null,
+    "text": "Check the broker for old fills: FTNT $125, SPYM, SU EUR 235, CFR CHF 170, IFX EUR 48.50. Record any",
+    "done": false
+   },
+   {
+    "id": "lb1",
+    "time": null,
+    "text": "Lab: no trade and no rocket today. If an old HOOD $71 order is still open, cancel it",
     "done": false
    }
   ]
@@ -111,7 +111,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Richemont (Cartier) · Zurich",
-   "trigger": "WAIT. No order. BUY only if the final US text keeps Swiss duty at or below 15%, Hermes makes no new low under EUR 1,213, and CFR closes at or below CHF 170.",
+   "trigger": "WAIT. No order. BUY only if the final US text keeps Swiss duty at or below 15%, Hermes makes no close under EUR 1,225.50, and CFR closes at or below CHF 170.",
    "story": "Net profit +39% while luxury peers grow 1-2%. Q2 slowed to +13%; analyst average target about CHF 210."
   },
   {
@@ -167,82 +167,86 @@
    "call": "watch",
    "why": "mixed",
    "name": "ASML",
-   "trigger": "WATCH. No buy now. Reconsider only if the final US defense bill (NDAA, negotiated in December) drops the MATCH Act chip-tool ban; then red team first.",
+   "trigger": "WATCH. No buy now. Reconsider only if the final US defense bill (NDAA, expected before the Dec 18 recess) drops the MATCH Act chip-tool ban; then red team first.",
    "story": "Strong business (Q3 sales EUR 11.66bn, 57.5% gross margin, no guide cut). But a US rule could limit China sales, about 20% of 2026 sales."
+  },
+  {
+   "ticker": "NVDA",
+   "call": "watch",
+   "why": "mixed",
+   "name": "AI stocks (OpenAI report)",
+   "trigger": "WATCH. No new AI buy today. Nvidia: HOLD; review only if the 10-Q is missed or numbers are restated.",
+   "story": "Fear that the biggest AI buyer spends money it does not earn. Oracle is most exposed; Nvidia's 10-Q delay is a governance risk."
+  },
+  {
+   "ticker": "DXCM",
+   "call": "watch",
+   "why": "mixed",
+   "name": "DexCom",
+   "trigger": "WATCH. No buy. Reconsider only after the Q4 report if the 2027 revenue guide is still near +10%. Red team first.",
+   "story": "The current business is fine, but a Medicare coverage draft shrinks a growth market the price counted on. Down about 16%."
   },
   {
    "ticker": "CRM",
    "call": "watch",
    "why": "mixed",
    "name": "Salesforce",
-   "trigger": "WATCH. No buy. Reconsider after the Q4 report (late Feb 2027) only if cRPO growth is back at 11% or more and free cash flow stops falling.",
-   "story": "Q3 beat and the full-year guide rose, but Q4 cRPO growth is guided at about 9% and free cash flow fell 33%. About -10% after hours."
+   "trigger": "WATCH. No buy: momentum is weak and 6+ target cuts. Reconsider after Q4 results (late Feb) if bookings (cRPO) growth is back above 10%.",
+   "story": "The headline beat, but the core is slowing. Forward P/E about 14, cheap for a reason until bookings speed up."
   },
   {
-   "ticker": "MDB",
+   "ticker": "SOI",
    "call": "watch",
    "why": "mixed",
-   "name": "MongoDB",
-   "trigger": "WATCH. No buy. Reconsider after the Q4 report (early March 2027) only if Atlas growth holds at 26% or more and new customer adds recover.",
-   "story": "Opened about -15% despite a beat and raise. Atlas still grows 29%, but growth is slowing and the CEO seat is open."
+   "name": "Soitec · Paris",
+   "trigger": "WATCH. No buy: not a well-known name and growth rides the AI cycle. Reconsider only if Q3 sales keep the +40% year guide.",
+   "story": "Down 7% on the OpenAI report. Growth comes almost all from one AI segment and margins are squeezed."
   },
   {
    "ticker": "SNDK",
    "call": "watch",
    "why": "mixed",
    "name": "SanDisk",
-   "trigger": "WATCH. No order. Reconsider only if management keeps its outlook at the UBS conference this week and the stock holds above $85.",
+   "trigger": "WATCH. No order: up 12% in one day, no chase, and it adds to chip concentration. Reconsider only on a pullback that holds above $90 for a week.",
    "story": "Sales still booming (revenue +378%), but the -6% drop is about lower 2027 NAND prices and lost share. Up 13% the week before."
   },
   {
-   "ticker": "VRTX",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Vertex",
-   "trigger": "WATCH. No buy. Reconsider only after the FDA decision (by Feb 28, 2027) if povetacicept is approved with no IgG monitoring on the label.",
-   "story": "The FDA delayed its kidney drug by 3 months. Sales +12% and guide raised, but cystic fibrosis grows only about 8%."
-  },
-  {
-   "ticker": "GRF",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Grifols · Madrid",
-   "trigger": "WATCH. No buy. Reconsider after FY2026 results (late Feb 2027) only if free cash flow is at least EUR 500m, leverage is 3.8x or lower and a new CEO is named.",
-   "story": "Down about 14% in two days after a sudden CEO exit. Q3 sales +8.4%, but albumin is down 13.9% and net leverage is 3.98x."
-  },
-  {
-   "ticker": "BKG",
+   "ticker": "SREN",
    "call": "avoid",
    "why": "business",
-   "name": "UK housebuilders (Berkeley, Vistry)",
-   "trigger": "AVOID. No buy on Berkeley, Vistry, Barratt Redrow or Persimmon on this drop. Reconsider only after sector updates in early 2027 if reservations stop falling.",
-   "story": "A real slowdown in UK housing, not mood: two big builders cut targets in three days, with falling sales and lower prices."
+   "name": "Swiss Re · Zurich",
+   "trigger": "AVOID. No buy on this drop. Reconsider after full-year results (Fri Feb 26, 2027) if Jan 1 renewals show price falls easing and the 2027 target is not cut again.",
+   "story": "A real profit cut, not mood: it lowered its 2027 target because reinsurance prices are falling. Down 5.6%."
   }
  ],
  "agenda": [
   {
-   "date": "Wed 2",
-   "event": "ADP +76K; Salesforce, Snowflake, Zscaler (after close); Nvidia's lawyer meets House panels"
-  },
-  {
-   "date": "Thu 3",
-   "event": "Senate Banking hearing with Huang (19:00 Dubai); Dollar General, Veeva results"
-  },
-  {
    "date": "Fri 4",
-   "event": "US jobs report for November (17:30 Dubai)"
+   "event": "Jobs report -6K; UMich sentiment (19:00 Dubai); Nvidia 10-Q deadline"
   },
   {
    "date": "Tue 8",
    "event": "SpaceX lock-up expiry (up to 798M shares); Lululemon results"
   },
   {
-   "date": "8-9 Dec",
-   "event": "Fed rate decision (23:00 Dubai Dec 9); Broadcom results Dec 9; Adobe Dec 9 (estimate)"
+   "date": "Wed 9",
+   "event": "Fed decision (23:00 Dubai); Broadcom and Adobe results"
+  },
+  {
+   "date": "Thu 10",
+   "event": "US CPI; Costco results"
+  },
+  {
+   "date": "Mon 14",
+   "event": "Oracle results (expected)"
+  },
+  {
+   "date": "Thu 17",
+   "event": "ECB decision (17:15 Dubai); Micron, Nike, Accenture results"
   },
   {
    "date": "5 Jan",
-   "event": "Comment deadline on the US Section 301 tariff plan (hearings from Jan 25)"
+   "event": "Comment deadline on the US Section 301 tariff plan"
   }
  ]
 }
