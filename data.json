@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-07T14:51:46Z",
- "updatedLabel": "Mon 7 Dec, 18:23 Dubai",
+ "updatedAt": "2026-12-07T17:51:16Z",
+ "updatedLabel": "Mon 7 Dec, 19:25 Dubai",
  "regime": {
   "score": 30,
   "label": "Cautious",
-  "summary": "S&P 500 closed Fri at 7,297 (-1.5%) and futures were about -0.3% Mon, Nasdaq futures weaker. VIX about 22.6, 10-year about 5.02%. Fed hike Wed Dec 9 expected."
+  "summary": "S&P 500 closed Fri at 7,297 (-1.5%) and futures were about -0.3% Mon morning, Nasdaq futures weaker. VIX about 22.6, 10-year about 5.02%, Fed hike Wed Dec 9 expected."
  },
- "brief": "Risk-off Monday: Nvidia filed a late notice with control weaknesses (down about 4-6% premarket) and Tesla fell about 8% after its SpaceX deal talks ended. No lab trade, no rocket and no new buy before the Fed on Wed: hold Nvidia, sell Cerebras if still held, keep the $78.50 SPYM limit.",
+ "brief": "Risk-off Monday after the open: chips fall again (Nvidia about -6%, Micron and Marvell nearly -10%) and Tesla about -11% after its SpaceX deal talks ended. No lab trade, no rocket and no new buy before the Fed on Wed: hold Nvidia, sell Cerebras if still held, keep the $78.50 SPYM limit.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,297",
-   "change": -1.47
+   "value": "7,248",
+   "change": -0.67
   },
   {
    "name": "Stoxx 600",
@@ -20,19 +20,19 @@
   },
   {
    "name": "VIX (fear)",
-   "value": "22.6",
-   "change": 4.5,
+   "value": "22.9",
+   "change": 5.5,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,769",
-   "change": -0.7
+   "value": "$3,782",
+   "change": -0.4
   },
   {
    "name": "Brent oil",
-   "value": "$93.0",
-   "change": 1.4
+   "value": "$92.0",
+   "change": 0.4
   },
   {
    "name": "US 10y",
@@ -104,7 +104,7 @@
    "why": "mixed",
    "name": "Eaton",
    "trigger": "WAIT. Cancel the $335 limit if placed. After the Texas PUCT meeting Thu Dec 17: if no new data-center grid limit and ETN closes above $320, red team, then BUY 1.",
-   "story": "Sales +28% (organic +19%), full-year guide raised. About 28% below its high at about 22x next year's profit, under its 5-year average."
+   "story": "Sales +28% (organic +19%), full-year guide raised. About 29% below its high at about 22x next year's profit, under its 5-year average."
   },
   {
    "ticker": "SPYM",
@@ -112,7 +112,7 @@
    "why": "core",
    "name": "S&P 500 ETF (SPYM)",
    "trigger": "WAIT. Keep the limit BUY 6 SPYM at $78.50, good till Wed Dec 9. Do not raise it before the Fed. If not filled, the Radar sets a new limit on Dec 10.",
-   "story": "The 500 biggest US companies for 0.02% a year. About 6.8% below its high."
+   "story": "The 500 biggest US companies for 0.02% a year. About 3.5% below its high after a -3% month."
   },
   {
    "ticker": "CFR",
@@ -184,7 +184,7 @@
    "why": "mixed",
    "name": "Intuitive Surgical (da Vinci)",
    "trigger": "WATCH. No order. Reconsider after the Q4 report (late Jan 2027) only if US procedures stop slowing; red team first, $415 is a ceiling.",
-   "story": "Revenue +22%, procedures about +15%, operating margin about 42%. About 31% below its high."
+   "story": "Revenue +22%, procedures about +15%, operating margin about 42%. About 28% below its high."
   },
   {
    "ticker": "TSLA",
