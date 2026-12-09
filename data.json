@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-09T17:51:21Z",
- "updatedLabel": "Wed 9 Dec, 21:40 Dubai",
+ "updatedAt": "2026-12-09T18:51:12Z",
+ "updatedLabel": "Wed 9 Dec, 22:20 Dubai",
  "regime": {
   "score": 38,
   "label": "Cautious",
-  "summary": "Fed hike expected at 23:00 Dubai, CPI Thu, Broadcom and Adobe tonight. VIX 21.2, S&P -0.2% at 12:10 ET."
+  "summary": "Fed hike expected at 23:00 Dubai, CPI Thu, Broadcom and Adobe tonight. VIX 21.6, S&P -0.2% at 13:00 ET."
  },
- "brief": "Quiet market before tonight's Fed hike (23:00 Dubai); Microsoft is down 4% on weak Copilot checks and Nvidia still has not filed its 10-Q (deadline 02:30 Dubai Thu). Today: sell Cerebras if still held (about $102), no lab trade, and place the Microsoft $440 limit after the Fed only if VIX is still below 25.",
+ "brief": "Quiet market an hour before the Fed hike (23:00 Dubai); Microsoft still down about 4% and Nvidia has still not filed its 10-Q (deadline 02:30 Dubai Thu). Today: sell Cerebras if still held (about $102.50), no lab trade, and place the Microsoft $440 limit after the Fed only if VIX is still below 25.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,241",
-   "change": -0.23
+   "value": "7,240",
+   "change": -0.24
   },
   {
    "name": "Stoxx 600",
@@ -20,19 +20,19 @@
   },
   {
    "name": "VIX (fear)",
-   "value": "21.2",
-   "change": -2.98,
+   "value": "21.6",
+   "change": -1.1,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,809",
-   "change": 0.32
+   "value": "$3,776",
+   "change": 0.44
   },
   {
    "name": "Brent oil",
-   "value": "$90.1",
-   "change": -0.77
+   "value": "$89.8",
+   "change": -1.09
   },
   {
    "name": "US 10y",
