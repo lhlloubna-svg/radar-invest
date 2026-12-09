@@ -1,27 +1,27 @@
 {
- "updatedAt": "2026-12-09T18:51:12Z",
- "updatedLabel": "Wed 9 Dec, 22:20 Dubai",
+ "updatedAt": "2026-12-09T19:51:24Z",
+ "updatedLabel": "Wed 9 Dec, 23:45 Dubai",
  "regime": {
-  "score": 38,
+  "score": 36,
   "label": "Cautious",
-  "summary": "Fed hike expected at 23:00 Dubai, CPI Thu, Broadcom and Adobe tonight. VIX 21.6, S&P -0.2% at 13:00 ET."
+  "summary": "Fed hiked to 4.00-4.25% with a higher 2027 path. VIX 21.4, S&P -0.8% at 14:14 ET. CPI Thu, Broadcom and Adobe tonight."
  },
- "brief": "Quiet market an hour before the Fed hike (23:00 Dubai); Microsoft still down about 4% and Nvidia has still not filed its 10-Q (deadline 02:30 Dubai Thu). Today: sell Cerebras if still held (about $102.50), no lab trade, and place the Microsoft $440 limit after the Fed only if VIX is still below 25.",
+ "brief": "The Fed hiked 0.25 point as expected and signaled two more hikes in 2027; stocks dipped about 0.8% but VIX eased to 21.4. Tonight: place the Microsoft limit BUY 1 at $440, sell Cerebras if still held, hold Nvidia until its 10-Q.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,240",
-   "change": -0.24
+   "value": "7,198",
+   "change": -0.82
   },
   {
    "name": "Stoxx 600",
    "value": "656.0",
-   "change": 0.43
+   "change": 0.4
   },
   {
    "name": "VIX (fear)",
-   "value": "21.6",
-   "change": -1.1,
+   "value": "21.4",
+   "change": -2.2,
    "invert": true
   },
   {
@@ -31,8 +31,8 @@
   },
   {
    "name": "Brent oil",
-   "value": "$89.8",
-   "change": -1.09
+   "value": "$90.1",
+   "change": -0.71
   },
   {
    "name": "US 10y",
@@ -43,12 +43,12 @@
  ],
  "todo": {
   "date": "2026-12-09",
-  "focus": "Fed day. Sell Cerebras if held, hold Nvidia, Microsoft limit only after the Fed. No lab trade.",
+  "focus": "Fed hiked as expected. Sell Cerebras if held, hold Nvidia, place the Microsoft $440 limit. No lab trade.",
   "items": [
    {
     "id": "d9cb",
     "time": "19:00",
-    "text": "Cerebras closed under the $100 stop Mon and Tue. If still held, sell now (about $102)",
+    "text": "Cerebras closed under the $100 stop Mon and Tue. If still held, sell now (about $101)",
     "done": false
    },
    {
@@ -60,13 +60,13 @@
    {
     "id": "d9ms",
     "time": "23:15",
-    "text": "MSFT: after the Fed, recheck VIX; if below 25, place limit BUY 1 at $440. Cancel if close < $430",
+    "text": "MSFT: VIX 21.5 after the Fed. Place limit BUY 1 at $440 now. Cancel if it closes below $430",
     "done": false
    },
    {
     "id": "d9nv",
     "time": "02:30",
-    "text": "Nvidia: HOLD. 10-Q expected by 02:30 Dubai. Radar checks it after; no action now",
+    "text": "Nvidia: HOLD. 10-Q due today, not filed yet at 14:35 ET. Radar checks it tonight; no action",
     "done": false
    },
    {
@@ -111,20 +111,20 @@
    "story": "Revenue +40%, first operating profit and a raised guide sent it to a 52-week high. Buy only a pullback that holds $30.88."
   },
   {
+   "ticker": "MSFT",
+   "call": "buy",
+   "why": "mixed",
+   "name": "Microsoft",
+   "trigger": "BUY. VIX 21.5 after the Fed: place a limit BUY 1 at $440 now, good till cancelled. Cancel it if MSFT closes below $430.",
+   "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower, near the 200-day average."
+  },
+  {
    "ticker": "NVDA",
    "call": "hold",
    "why": "mixed",
    "name": "Nvidia (late 10-Q filing)",
-   "trigger": "HOLD, no add. 10-Q not filed at 12:30 ET (EDGAR); deadline 17:30 ET (02:30 Dubai Thu). If missed or restated, Radar reviews selling half on Thu.",
+   "trigger": "HOLD, no add. 10-Q due today, not confirmed filed at 14:35 ET (Semafor: on track). If missed or restated, the Radar reviews selling half on Thu.",
    "story": "Sales and guide unchanged, past statements not misstated. Some directors reportedly want more time; Megaspeed-linked revenue may be reclassified."
-  },
-  {
-   "ticker": "MSFT",
-   "call": "wait",
-   "why": "mixed",
-   "name": "Microsoft",
-   "trigger": "WAIT. Tonight after the Fed (23:00 Dubai): if VIX is below 25, place limit BUY 1 at $440. Cancel if MSFT closes below $430.",
-   "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower."
   },
   {
    "ticker": "SPYM",
@@ -187,7 +187,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Intuitive Surgical (da Vinci)",
-   "trigger": "WAIT. No order. After the Q4 report (late Jan 2027): only if US procedures stop slowing and the 2027 guide stays well above the 3-5% price cut. $415 is a ceiling.",
+   "trigger": "WATCH. No order; the VIX trigger is dropped. After the Q4 report (late Jan 2027): only if US procedures stop slowing and the 2027 guide stays well above the 3-5% price cut.",
    "story": "Revenue +22%, procedures about +15%, operating margin about 42%. About 28% below its high."
   },
   {
@@ -234,15 +234,15 @@
  "agenda": [
   {
    "date": "Wed 9",
-   "event": "Fed decision (23:00 Dubai); Broadcom and Adobe results; Nvidia 10-Q deadline"
+   "event": "Fed hiked to 4.00-4.25%; Broadcom and Adobe results; Nvidia 10-Q deadline"
   },
   {
    "date": "Thu 10",
-   "event": "US CPI; SNB decision; Munich Re outlook; Costco results; Jensen Huang testifies"
+   "event": "US CPI; SNB decision; Munich Re outlook; Costco results; Navan and Vertiv checks"
   },
   {
    "date": "Mon 14",
-   "event": "Oracle results (expected); Anthropic joins Russell indexes"
+   "event": "Oracle results; Anthropic joins Russell indexes"
   },
   {
    "date": "Tue 15",
