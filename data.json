@@ -1,42 +1,42 @@
 {
- "updatedAt": "2026-12-09T16:51:10Z",
- "updatedLabel": "Wed 9 Dec, 20:25 Dubai",
+ "updatedAt": "2026-12-09T17:51:21Z",
+ "updatedLabel": "Wed 9 Dec, 21:40 Dubai",
  "regime": {
-  "score": 36,
+  "score": 38,
   "label": "Cautious",
-  "summary": "Fed hike expected at 23:00 Dubai, CPI Thu, Broadcom and Adobe tonight. VIX 21.2, S&P +0.1% at 11:11 ET."
+  "summary": "Fed hike expected at 23:00 Dubai, CPI Thu, Broadcom and Adobe tonight. VIX 21.2, S&P -0.2% at 12:10 ET."
  },
- "brief": "Quiet market before tonight's Fed hike (23:00 Dubai); Nvidia is expected to file its 10-Q by 17:30 ET (02:30 Dubai Thu). Today: sell Cerebras if still held (about $103), no lab trade, and after the Fed place the Microsoft $440 limit only if VIX is below 25.",
+ "brief": "Quiet market before tonight's Fed hike (23:00 Dubai); Microsoft is down 4% on weak Copilot checks and Nvidia still has not filed its 10-Q (deadline 02:30 Dubai Thu). Today: sell Cerebras if still held (about $102), no lab trade, and place the Microsoft $440 limit after the Fed only if VIX is still below 25.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,266",
-   "change": 0.13
+   "value": "7,241",
+   "change": -0.23
   },
   {
    "name": "Stoxx 600",
-   "value": "657.5",
-   "change": 0.66
+   "value": "656.0",
+   "change": 0.43
   },
   {
    "name": "VIX (fear)",
    "value": "21.2",
-   "change": -3.1,
+   "change": -2.98,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,791",
-   "change": 0.86
+   "value": "$3,809",
+   "change": 0.32
   },
   {
    "name": "Brent oil",
-   "value": "$91.3",
-   "change": 0.58
+   "value": "$90.1",
+   "change": -0.77
   },
   {
    "name": "US 10y",
-   "value": "4.98%",
+   "value": "4.97%",
    "change": null,
    "invert": true
   }
@@ -48,7 +48,7 @@
    {
     "id": "d9cb",
     "time": "19:00",
-    "text": "Cerebras closed under the $100 stop Mon and Tue. If still held, sell now (about $103)",
+    "text": "Cerebras closed under the $100 stop Mon and Tue. If still held, sell now (about $102)",
     "done": false
    },
    {
@@ -60,7 +60,7 @@
    {
     "id": "d9ms",
     "time": "23:15",
-    "text": "MSFT: after the Fed, if VIX is below 25, place limit BUY 1 at $440; cancel if it closes below $430",
+    "text": "MSFT: after the Fed, recheck VIX; if below 25, place limit BUY 1 at $440. Cancel if close < $430",
     "done": false
    },
    {
@@ -115,7 +115,7 @@
    "call": "hold",
    "why": "mixed",
    "name": "Nvidia (late 10-Q filing)",
-   "trigger": "HOLD, no add. 10-Q not filed by 11:20 ET but reported on track for the 17:30 ET deadline (02:30 Dubai Thu). If missed or restated, Radar reviews selling half.",
+   "trigger": "HOLD, no add. 10-Q not filed at 12:30 ET (EDGAR); deadline 17:30 ET (02:30 Dubai Thu). If missed or restated, Radar reviews selling half on Thu.",
    "story": "Sales and guide unchanged, past statements not misstated. Some directors reportedly want more time; Megaspeed-linked revenue may be reclassified."
   },
   {
