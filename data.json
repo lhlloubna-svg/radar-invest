@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-09T20:51:35Z",
- "updatedLabel": "Thu 10 Dec, 00:30 Dubai",
+ "updatedAt": "2026-12-09T21:51:26Z",
+ "updatedLabel": "Thu 10 Dec, 01:30 Dubai",
  "regime": {
   "score": 36,
   "label": "Cautious",
   "summary": "Fed hiked to 4.00-4.25% with a higher 2027 path. VIX 21.4, S&P -0.8% at 14:14 ET. CPI Thu, Broadcom and Adobe tonight."
  },
- "brief": "The Fed hiked as expected; stocks are down about 0.7% and software is weak, VIX 21.5. Tonight: keep the Microsoft limit BUY 1 at $440, sell Cerebras if still held, hold Nvidia until its 10-Q (not filed yet).",
+ "brief": "Stocks ended flat after the Fed hike; VIX eased to about 20.7, Microsoft closed -4.0% at $457.89 and Navan held its breakout. Thu: keep the Microsoft $440 limit, sell Cerebras if still held, Navan limit BUY 17 at $32.70 after 19:00 Dubai, hold Nvidia until its 10-Q.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,208",
-   "change": -0.68
+   "value": "7,258",
+   "change": 0.01
   },
   {
    "name": "Stoxx 600",
@@ -20,14 +20,14 @@
   },
   {
    "name": "VIX (fear)",
-   "value": "21.5",
-   "change": -1.7,
+   "value": "20.7",
+   "change": -5,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,776",
-   "change": 0.44
+   "value": "$3,830",
+   "change": 1.9
   },
   {
    "name": "Brent oil",
@@ -36,65 +36,53 @@
   },
   {
    "name": "US 10y",
-   "value": "4.94%",
+   "value": "4.93%",
    "change": null,
    "invert": true
   }
  ],
  "todo": {
-  "date": "2026-12-09",
-  "focus": "Fed hiked as expected. Sell Cerebras if held, hold Nvidia, place the Microsoft $440 limit. No lab trade.",
+  "date": "2026-12-10",
+  "focus": "CPI at 17:30 Dubai. Sell Cerebras if held, Navan limit after 19:00, keep the Microsoft $440 limit.",
   "items": [
    {
-    "id": "d9cb",
+    "id": "t10cb",
     "time": "19:00",
-    "text": "Cerebras closed under the $100 stop Mon and Tue. If still held, sell now at market",
+    "text": "CBRS: stop broken Mon and Tue. If still held, sell now at market (Wed close $106.02)",
     "done": false
    },
    {
-    "id": "d9lb",
+    "id": "t10rk",
     "time": "19:00",
-    "text": "Lab: no trade today. Chewy already hit its target; Synopsys faded. Fed at 23:00 Dubai",
+    "text": "ROCKET Navan: limit BUY 17 at $32.70, good till Fri. Hard stop $30.40 after fill, target $39.80",
     "done": false
    },
    {
-    "id": "d9ms",
-    "time": "23:15",
-    "text": "MSFT: VIX 21.5 after the Fed. Place limit BUY 1 at $440 now. Cancel if it closes below $430",
-    "done": false
-   },
-   {
-    "id": "d9nv",
-    "time": "02:30",
-    "text": "Nvidia: HOLD. 10-Q due today, still not filed at 15:20 ET. Radar checks it tonight; no action",
-    "done": false
-   },
-   {
-    "id": "d9rk",
+    "id": "t10ms",
     "time": null,
-    "text": "ROCKET Navan: no buy today (+19%, above entry). Thu: limit BUY 17 at $32.70 if Wed closes above $30.88",
+    "text": "MSFT: keep the limit BUY 1 at $440. Cancel it if MSFT closes below $430",
     "done": false
    },
    {
-    "id": "d9sp",
+    "id": "t10nv",
     "time": null,
-    "text": "SPYM: the $78.50 limit expires today and will not fill ($85). Do not renew; Radar sets a new one Thu",
+    "text": "Nvidia: HOLD. 10-Q not found filed Wed 16:25 ET. Radar checks it this morning; no action yet",
     "done": false
    },
    {
-    "id": "d9go",
+    "id": "t10go",
     "time": null,
     "text": "Alphabet: the $288 limit filled. Record the fill",
     "done": false
    },
    {
-    "id": "d9et",
+    "id": "t10et",
     "time": null,
-    "text": "Eaton is WAIT: check the broker for a fill on the old $335 limit; if filled, record it",
+    "text": "Eaton is WAIT: if the old $335 limit was still open, it filled Wed (low $324). Check the broker",
     "done": false
    },
    {
-    "id": "d9fx",
+    "id": "t10fx",
     "time": null,
     "text": "Check the broker for old fills (FTNT, SPYM, SU, CFR, IFX) and cancel any open HOOD $71 order",
     "done": false
@@ -107,15 +95,15 @@
    "call": "buy",
    "why": "lab",
    "name": "ROCKET: Navan",
-   "trigger": "No buy today (+20%, above entry). Thu Dec 10 after 19:00 Dubai, only if Wed closed above $30.88: limit BUY 17 at $32.70, good till Fri Dec 11.",
-   "story": "Revenue +40%, first operating profit and a raised guide sent it to a 52-week high. Buy only a pullback that holds $30.88."
+   "trigger": "Wed closed $33.83, above $30.88. Thu Dec 10 after 19:00 Dubai: limit BUY 17 at $32.70, good till Fri Dec 11. Hard stop $30.40 right after the fill.",
+   "story": "A fast grower breaking out on a beat and raise. Buy only the first pullback that holds the old $30.88 high."
   },
   {
    "ticker": "MSFT",
    "call": "buy",
    "why": "mixed",
    "name": "Microsoft",
-   "trigger": "BUY. VIX 21.5 after the Fed: place a limit BUY 1 at $440 now, good till cancelled. Cancel it if MSFT closes below $430.",
+   "trigger": "BUY: keep the limit BUY 1 at $440 (3.9% under Wed close $457.89). Good till cancelled. Cancel it if MSFT closes below $430.",
    "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower, near the 200-day average."
   },
   {
@@ -123,7 +111,7 @@
    "call": "hold",
    "why": "mixed",
    "name": "Nvidia (late 10-Q filing)",
-   "trigger": "HOLD, no add. 10-Q due today, not confirmed filed at 14:35 ET (Semafor: on track). If missed or restated, the Radar reviews selling half on Thu.",
+   "trigger": "HOLD, no add. 10-Q was due Wed Dec 9; not found filed at 16:25 ET. Radar checks Thu. If missed or restated, it reviews selling half.",
    "story": "Sales and guide unchanged, past statements not misstated. Some directors reportedly want more time; Megaspeed-linked revenue may be reclassified."
   },
   {
@@ -131,7 +119,7 @@
    "call": "wait",
    "why": "core",
    "name": "S&P 500 ETF (SPYM)",
-   "trigger": "WAIT. The $78.50 limit expires today and will not fill (price $85). Do not renew it; the Radar sets a new limit on Thu Dec 10 after the Fed and CPI.",
+   "trigger": "WAIT. The $78.50 limit expired unfilled. No order tonight; the Radar sets a new limit on Thu Dec 10 after CPI.",
    "story": "The 500 biggest US companies for 0.02% a year. About 3.5% below its high after a -3% month."
   },
   {
@@ -139,7 +127,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Eaton",
-   "trigger": "WAIT. The old $335 limit very likely filled today: check for a fill. No new order. After the Texas PUCT meeting Dec 17: if no new grid limit and ETN closes above $320, BUY 1.",
+   "trigger": "WAIT. The old $335 limit very likely filled: check for a fill. No new order. After the Texas PUCT meeting Dec 17: if no new grid limit and ETN closes above $320, BUY 1.",
    "story": "Sales +28% (organic +19%), full-year guide raised. About 29% below its high at about 22x next year's profit, under its 5-year average."
   },
   {
@@ -211,7 +199,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Vertiv",
-   "trigger": "WAIT. No order before the Fed and CPI. After the Thu Dec 10 close: if VRT is at or below $170, red team, then BUY up to 3 with a limit at $168. Cancel below $150.",
+   "trigger": "WAIT. Wed close $185.03, above $170. After the Thu Dec 10 close: if VRT is at or below $170, red team, then BUY up to 3 with a limit at $168. Cancel below $150.",
    "story": "Sales +61% (organic +55%), guide raised. But services grew only 18% organic and orders data stopped, so OpenAI demand risk cannot be checked."
   },
   {
@@ -234,7 +222,7 @@
  "agenda": [
   {
    "date": "Thu 10",
-   "event": "US CPI; SNB decision; Munich Re outlook; Costco results; Huang testifies; Navan and Vertiv checks"
+   "event": "US CPI; SNB decision; Munich Re outlook; Costco results; Huang testifies; Nvidia 10-Q, Navan and Vertiv checks"
   },
   {
    "date": "Mon 14",
