@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-09T19:51:24Z",
- "updatedLabel": "Wed 9 Dec, 23:45 Dubai",
+ "updatedAt": "2026-12-09T20:51:35Z",
+ "updatedLabel": "Thu 10 Dec, 00:30 Dubai",
  "regime": {
   "score": 36,
   "label": "Cautious",
   "summary": "Fed hiked to 4.00-4.25% with a higher 2027 path. VIX 21.4, S&P -0.8% at 14:14 ET. CPI Thu, Broadcom and Adobe tonight."
  },
- "brief": "The Fed hiked 0.25 point as expected and signaled two more hikes in 2027; stocks dipped about 0.8% but VIX eased to 21.4. Tonight: place the Microsoft limit BUY 1 at $440, sell Cerebras if still held, hold Nvidia until its 10-Q.",
+ "brief": "The Fed hiked as expected; stocks are down about 0.7% and software is weak, VIX 21.5. Tonight: keep the Microsoft limit BUY 1 at $440, sell Cerebras if still held, hold Nvidia until its 10-Q (not filed yet).",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,198",
-   "change": -0.82
+   "value": "7,208",
+   "change": -0.68
   },
   {
    "name": "Stoxx 600",
@@ -20,8 +20,8 @@
   },
   {
    "name": "VIX (fear)",
-   "value": "21.4",
-   "change": -2.2,
+   "value": "21.5",
+   "change": -1.7,
    "invert": true
   },
   {
@@ -31,12 +31,12 @@
   },
   {
    "name": "Brent oil",
-   "value": "$90.1",
-   "change": -0.71
+   "value": "$89.7",
+   "change": -1.2
   },
   {
    "name": "US 10y",
-   "value": "4.97%",
+   "value": "4.94%",
    "change": null,
    "invert": true
   }
@@ -48,7 +48,7 @@
    {
     "id": "d9cb",
     "time": "19:00",
-    "text": "Cerebras closed under the $100 stop Mon and Tue. If still held, sell now (about $101)",
+    "text": "Cerebras closed under the $100 stop Mon and Tue. If still held, sell now at market",
     "done": false
    },
    {
@@ -66,7 +66,7 @@
    {
     "id": "d9nv",
     "time": "02:30",
-    "text": "Nvidia: HOLD. 10-Q due today, not filed yet at 14:35 ET. Radar checks it tonight; no action",
+    "text": "Nvidia: HOLD. 10-Q due today, still not filed at 15:20 ET. Radar checks it tonight; no action",
     "done": false
    },
    {
@@ -191,14 +191,6 @@
    "story": "Revenue +22%, procedures about +15%, operating margin about 42%. About 28% below its high."
   },
   {
-   "ticker": "ANT",
-   "call": "wait",
-   "why": "mixed",
-   "name": "Anthropic",
-   "trigger": "WAIT. No chase after +48% from its Nov 25 low. After the Dec 15 lock-up: if ANT closes 2 days in a row at or below $100, red team, then BUY up to 5.",
-   "story": "Joins the Nasdaq-100 on Dec 21; that index buying is known and partly priced in. The Dec 15 lock-up frees about 21% more shares."
-  },
-  {
    "ticker": "EL",
    "call": "wait",
    "why": "mixed",
@@ -229,16 +221,20 @@
    "name": "ASML",
    "trigger": "WAIT. No order before the 2027 outlook (Jan 27) plus 2 sessions. BUY only if the guide confirms growth and the US MATCH Act on China servicing is dropped or costed.",
    "story": "Strong business: Q3 sales EUR 11.7bn, 57.5% gross margin, 2026 guide kept. But China is about 20% of sales and the bill targets its service income."
+  },
+  {
+   "ticker": "ANT",
+   "call": "watch",
+   "why": "mixed",
+   "name": "Anthropic",
+   "trigger": "WATCH. No order; the $100 trigger is dropped. Reconsider only after the full-year 2026 report and the last lock-up tranche (Feb 2, 2027); red team first.",
+   "story": "Index buying (about $12.7B estimated) is known and partly priced in. The Dec 15 lock-up frees about 21% more shares."
   }
  ],
  "agenda": [
   {
-   "date": "Wed 9",
-   "event": "Fed hiked to 4.00-4.25%; Broadcom and Adobe results; Nvidia 10-Q deadline"
-  },
-  {
    "date": "Thu 10",
-   "event": "US CPI; SNB decision; Munich Re outlook; Costco results; Navan and Vertiv checks"
+   "event": "US CPI; SNB decision; Munich Re outlook; Costco results; Huang testifies; Navan and Vertiv checks"
   },
   {
    "date": "Mon 14",
@@ -251,6 +247,10 @@
   {
    "date": "Thu 17",
    "event": "ECB and BoE decisions; Texas PUCT on data-center power; Micron, Nike results"
+  },
+  {
+   "date": "By Fri 18",
+   "event": "Final US defense bill (NDAA) vote"
   },
   {
    "date": "Mon 21",
