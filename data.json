@@ -1,102 +1,138 @@
 {
- "updatedAt": "2026-12-08T17:51:31Z",
- "updatedLabel": "Tue 8 Dec, 21:10 Dubai",
+ "updatedAt": "2026-12-09T14:52:01Z",
+ "updatedLabel": "Wed 9 Dec, 18:45 Dubai",
  "regime": {
-  "score": 35,
+  "score": 36,
   "label": "Cautious",
-  "summary": "S&P 500 -1.0% Mon (7,222.54), futures about +0.4% Tue; VIX 23.3; 10-year about 5%; Brent about $90. Fed hike widely expected Wed Dec 9, US CPI Thu, ECB Dec 17."
+  "summary": "Fed hike expected at 23:00 Dubai, CPI Thu, Broadcom tonight. VIX 21.8 (Tue close). S&P futures -0.6% pre-open."
  },
- "brief": "Markets are calm before Wednesday's Fed hike; Nvidia still has not filed its 10-Q. No buy, no lab trade and no rocket today: clean up old broker orders and keep holding Nvidia.",
+ "brief": "Futures are lower before tonight's Fed hike and Nvidia's 10-Q is still not filed. Today: sell Cerebras if still held, no lab trade, and after the Fed place the Microsoft $440 limit only if VIX is below 25.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,235",
-   "change": 0.2
+   "value": "7,257",
+   "change": 0.48
   },
   {
    "name": "Stoxx 600",
-   "value": "658.0",
-   "change": 0.46
+   "value": "656.0",
+   "change": 0.42
   },
   {
    "name": "VIX (fear)",
-   "value": "23.3",
-   "change": 7.3,
+   "value": "21.8",
+   "change": -6.2,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,790",
+   "value": "$3,778",
    "change": null
   },
   {
    "name": "Brent oil",
-   "value": "$89.9",
-   "change": -1.9
+   "value": "$90.6",
+   "change": null
   },
   {
    "name": "US 10y",
-   "value": "5.01%",
+   "value": "4.99%",
    "change": null,
    "invert": true
   }
  ],
  "todo": {
-  "date": "2026-12-08",
-  "focus": "Quiet day before the Fed. Clean up old orders, hold Nvidia. No buy, no lab trade, no rocket.",
+  "date": "2026-12-09",
+  "focus": "Fed day. Sell Cerebras if still held, hold Nvidia, Microsoft limit only after the Fed. No lab trade.",
   "items": [
    {
-    "id": "d8cb",
-    "time": "18:30",
-    "text": "Cerebras: if the $100 stop filled Mon, mark it sold; if not, sell at market after 19:00",
+    "id": "d9cb",
+    "time": "19:00",
+    "text": "Cerebras closed under the $100 stop Mon and Tue. If still held, sell now (back near $100)",
     "done": false
    },
    {
-    "id": "d8et",
+    "id": "d9lb",
+    "time": "19:00",
+    "text": "Lab: no trade today. Chewy already hit its target; Synopsys faded. Fed at 23:00 Dubai",
+    "done": false
+   },
+   {
+    "id": "d9ms",
+    "time": "23:15",
+    "text": "MSFT: after the Fed, if VIX is below 25, place limit BUY 1 at $440; cancel if it closes below $430",
+    "done": false
+   },
+   {
+    "id": "d9nv",
+    "time": "01:15",
+    "text": "Nvidia: HOLD. 10-Q not filed yet (due today). Radar checks it after the close; no action now",
+    "done": false
+   },
+   {
+    "id": "d9rk",
     "time": null,
-    "text": "Eaton is WAIT: check the broker for a fill on the old $335 limit; if filled, record it",
+    "text": "ROCKET Navan: no buy today (+20%, above entry). Thu: limit BUY 17 at $32.70 if Wed closes above $30.88",
     "done": false
    },
    {
-    "id": "d8go",
+    "id": "d9sp",
+    "time": null,
+    "text": "SPYM: the $78.50 limit expires today and will not fill ($85). Do not renew; Radar sets a new one Thu",
+    "done": false
+   },
+   {
+    "id": "d9go",
     "time": null,
     "text": "Alphabet: the $288 limit filled. Record the fill",
     "done": false
    },
    {
-    "id": "d8fx",
+    "id": "d9et",
+    "time": null,
+    "text": "Eaton is WAIT: check the broker for a fill on the old $335 limit; if filled, record it",
+    "done": false
+   },
+   {
+    "id": "d9fx",
     "time": null,
     "text": "Check the broker for old fills (FTNT, SPYM, SU, CFR, IFX) and cancel any open HOOD $71 order",
-    "done": false
-   },
-   {
-    "id": "d8sp",
-    "time": null,
-    "text": "SPYM: keep the limit BUY 6 at $78.50, good till Wed Dec 9. Do not raise it",
-    "done": false
-   },
-   {
-    "id": "d8nv",
-    "time": null,
-    "text": "Nvidia: HOLD, no add. 10-Q due Wed Dec 9 (a delay is reported possible); if missed, the Radar reviews",
-    "done": false
-   },
-   {
-    "id": "d8lb",
-    "time": null,
-    "text": "Lab: no trade and no rocket today (Comcast +7.6% gap is a chase; Fed and Nvidia 10-Q tomorrow)",
     "done": false
    }
   ]
  },
  "cards": [
   {
+   "ticker": "NAVN",
+   "call": "buy",
+   "why": "lab",
+   "name": "ROCKET: Navan",
+   "trigger": "No buy today (+20%, above entry). Thu Dec 10 after 19:00 Dubai, only if Wed closed above $30.88: limit BUY 17 at $32.70, stop $30.40.",
+   "story": "Revenue +40%, first operating profit and a raised guide sent it to a 52-week high. Buy only a pullback that holds $30.88."
+  },
+  {
    "ticker": "NVDA",
    "call": "hold",
    "why": "mixed",
    "name": "Nvidia (late 10-Q filing)",
-   "trigger": "HOLD, no add. If the 10-Q is not filed by Wed Dec 9, or past numbers or Taiwan sales are restated, the Radar reviews selling half. New money: WATCH.",
-   "story": "Sales and guide unchanged, past statements not misstated. Some directors reportedly want more time to file, so Wednesday's filing is the key test."
+   "trigger": "HOLD, no add. 10-Q not filed by 09:40 ET Wed (deadline today). If missed or results are restated, the Radar reviews selling half on Thu. New money: WATCH.",
+   "story": "Sales and guide unchanged, past statements not misstated. Some directors reportedly prefer more time to file, so the filing is the key test."
+  },
+  {
+   "ticker": "MSFT",
+   "call": "wait",
+   "why": "mixed",
+   "name": "Microsoft",
+   "trigger": "WAIT. Tonight after the Fed (23:00 Dubai): if VIX is below 25, place limit BUY 1 at $440. Cancel if MSFT closes below $430.",
+   "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower."
+  },
+  {
+   "ticker": "SPYM",
+   "call": "wait",
+   "why": "core",
+   "name": "S&P 500 ETF (SPYM)",
+   "trigger": "WAIT. The $78.50 limit expires today and will not fill (price $85). Do not renew it; the Radar sets a new limit on Thu Dec 10 after the Fed and CPI.",
+   "story": "The 500 biggest US companies for 0.02% a year. About 3.5% below its high after a -3% month."
   },
   {
    "ticker": "ETN",
@@ -105,14 +141,6 @@
    "name": "Eaton",
    "trigger": "WAIT. Check for a fill on the old $335 limit; no new order. After the Texas PUCT meeting Dec 17: if no new grid limit and ETN closes above $320, red team, then BUY 1.",
    "story": "Sales +28% (organic +19%), full-year guide raised. About 29% below its high at about 22x next year's profit, under its 5-year average."
-  },
-  {
-   "ticker": "SPYM",
-   "call": "wait",
-   "why": "core",
-   "name": "S&P 500 ETF (SPYM)",
-   "trigger": "WAIT. Keep the limit BUY 6 SPYM at $78.50, good till Wed Dec 9. Do not raise it before the Fed. If not filled, the Radar sets a new limit on Dec 10.",
-   "story": "The 500 biggest US companies for 0.02% a year. About 3.5% below its high after a -3% month."
   },
   {
    "ticker": "CFR",
@@ -135,23 +163,15 @@
    "call": "wait",
    "why": "mixed",
    "name": "Infineon · Xetra",
-   "trigger": "WAIT. No order, even below EUR 48.5: the FY27 cash-flow guide is more than 10% under consensus. Reconsider after the Q1 report (early Feb 2027).",
+   "trigger": "WAIT. No order. Buy level cut to EUR 44 (now 45.36). Reconsider after the Q1 report (early Feb 2027) only if cash flow tracks consensus and price is at or below EUR 44.",
    "story": "Guides next year +22% on data-center power chips, but the cash flow guide is below hopes. Recent drops follow the chip selloff, not Infineon news."
-  },
-  {
-   "ticker": "MSFT",
-   "call": "wait",
-   "why": "mixed",
-   "name": "Microsoft",
-   "trigger": "WAIT. No order now. After the Fed (Wed Dec 9): BUY 1 with a limit at $440, only if VIX is below 25. Cancel if MSFT closes below $430.",
-   "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower."
   },
   {
    "ticker": "SU",
    "call": "wait",
    "why": "mixed",
    "name": "Schneider Electric · Paris",
-   "trigger": "WAIT. No order. BUY only once the PTC financing is fully known and SU closes at or below EUR 224 two days in a row, after the ECB (Dec 17). Red team first.",
+   "trigger": "WAIT. No order. BUY only if SU closes at or below EUR 224 two days in a row after the ECB (Thu Dec 17); red team first. Wed 13:42 CET: EUR 228.80.",
    "story": "Organic growth +16.9%, guidance raised. Fell on the PTC deal financing, not slower demand."
   },
   {
@@ -161,6 +181,14 @@
    "name": "TSMC",
    "trigger": "WAIT. BUY 1 only after a close above $385, with a limit at that close or $395, whichever is lower. Adds AI-chip exposure.",
    "story": "October sales +59.7%, Jan-Oct +43.3%. The drop is chip-sector mood, not TSMC news."
+  },
+  {
+   "ticker": "ISRG",
+   "call": "wait",
+   "why": "mixed",
+   "name": "Intuitive Surgical (da Vinci)",
+   "trigger": "WAIT. No order. After the Q4 report (late Jan 2027): only if US procedures stop slowing and the 2027 guide stays well above the 3-5% price cut. $415 is a ceiling.",
+   "story": "Revenue +22%, procedures about +15%, operating margin about 42%. About 28% below its high."
   },
   {
    "ticker": "ANT",
@@ -175,7 +203,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "EssilorLuxottica · Paris",
-   "trigger": "WAIT. No buy now. BUY only if the Amsterdam court does not ban Meta glasses sales by Dec 24 and the stock is at or below EUR 160 after that. Red team first.",
+   "trigger": "WAIT. No buy now. BUY only if the Amsterdam court does not ban Meta glasses sales by Dec 24 and the stock is at or below EUR 160 after that. Now EUR 171.65.",
    "story": "About 43% below its high on smart-glasses worries. Revenue +7.2%, but core lens wholesale grew only +3.4% and wearables slowed."
   },
   {
@@ -183,54 +211,34 @@
    "call": "wait",
    "why": "mixed",
    "name": "STMicroelectronics",
-   "trigger": "WAIT. After the Fed: BUY up to 8 at EUR 37.00 or lower, only if Nvidia files its 10-Q by Dec 9 with no restatement and holds above $124.50 this week. Else WATCH.",
+   "trigger": "WAIT. BUY up to 8 at EUR 37.00 or lower only if Nvidia files its 10-Q by Dec 9 with no restatement and holds above $124.50 this week. Radar decides Thu.",
    "story": "Q3 revenue +17.9% and Q4 guide +24.7%, but growth slowed, EPS missed and the power unit lost $81M. Mixed, not mood."
   },
   {
-   "ticker": "BKNG",
+   "ticker": "VRT",
    "call": "wait",
    "why": "mixed",
-   "name": "Booking Holdings",
-   "trigger": "WAIT. No order. Reconsider at the Q4 report (Feb 2027): BUY up to 3 shares only if room nights grow faster than the 1-3% guide; red team first.",
-   "story": "Profit is fine (Q3 adjusted EPS +17%, room nights +6.7%), but the Q4 guide slows sharply: room nights +1-3%, revenue 0-2%."
+   "name": "Vertiv",
+   "trigger": "WAIT. No order before the Fed and CPI. After the Thu Dec 10 close: if VRT is at or below $170, red team, then BUY up to 3 with a limit at $168. Cancel below $150.",
+   "story": "Sales +61% (organic +55%), guide raised. But services grew only 18% organic and orders data stopped, so OpenAI demand risk cannot be checked."
   },
   {
-   "ticker": "ISRG",
-   "call": "watch",
+   "ticker": "ASML",
+   "call": "wait",
    "why": "mixed",
-   "name": "Intuitive Surgical (da Vinci)",
-   "trigger": "WATCH. No order. Reconsider after the Q4 report (late Jan 2027) only if US procedures stop slowing; red team first, $415 is a ceiling.",
-   "story": "Revenue +22%, procedures about +15%, operating margin about 42%. About 28% below its high."
-  },
-  {
-   "ticker": "BATS",
-   "call": "watch",
-   "why": "mixed",
-   "name": "British American Tobacco · London",
-   "trigger": "WATCH. No buy. Reconsider at the full-year results (Thu Feb 11, 2027) only if 2027 profit growth is guided above the low end of 4-6%.",
-   "story": "Nothing was cut, but a second year at the low end. Velo and Vuse grow mid-teens while cigarettes barely grow: a dividend name, not a rebound."
-  },
-  {
-   "ticker": "GMAB",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Genmab · Copenhagen",
-   "trigger": "WATCH. No buy. Reconsider only after the extra independent review of the phase 3 data is published; then red team first.",
-   "story": "Q3 revenue +16% and guide kept, but net profit fell, the stock trades near 36-39x 2027 profit and the main Darzalex royalty is slowing."
+   "name": "ASML",
+   "trigger": "WAIT. No order before the 2027 outlook (Jan 27) plus 2 sessions. BUY only if the guide confirms growth and the US MATCH Act on China servicing is dropped or costed.",
+   "story": "Strong business: Q3 sales EUR 11.7bn, 57.5% gross margin, 2026 guide kept. But China is about 20% of sales and the bill targets its service income."
   }
  ],
  "agenda": [
-  {
-   "date": "Tue 8",
-   "event": "SpaceX lock-up expiry (up to 798M shares); Lululemon results"
-  },
   {
    "date": "Wed 9",
    "event": "Fed decision (23:00 Dubai); Broadcom and Adobe results; Nvidia 10-Q deadline"
   },
   {
    "date": "Thu 10",
-   "event": "US CPI; SNB decision; Costco results; Jensen Huang testifies to Congress"
+   "event": "US CPI; SNB decision; Munich Re outlook; Costco results; Jensen Huang testifies"
   },
   {
    "date": "Mon 14",
@@ -242,7 +250,7 @@
   },
   {
    "date": "Thu 17",
-   "event": "ECB decision (17:15 Dubai); Texas PUCT on data-center power; Micron, Nike results"
+   "event": "ECB and BoE decisions; Texas PUCT on data-center power; Micron, Nike results"
   },
   {
    "date": "Mon 21",
@@ -251,6 +259,10 @@
   {
    "date": "Thu 24",
    "event": "Amsterdam ruling on Meta smart glasses sales"
+  },
+  {
+   "date": "Tue 5 Jan",
+   "event": "Comment deadline on the US Section 301 tariff plan"
   }
  ]
 }
