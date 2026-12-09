@@ -1,54 +1,54 @@
 {
- "updatedAt": "2026-12-09T14:52:01Z",
- "updatedLabel": "Wed 9 Dec, 18:45 Dubai",
+ "updatedAt": "2026-12-09T15:51:13Z",
+ "updatedLabel": "Wed 9 Dec, 19:20 Dubai",
  "regime": {
   "score": 36,
   "label": "Cautious",
-  "summary": "Fed hike expected at 23:00 Dubai, CPI Thu, Broadcom tonight. VIX 21.8 (Tue close). S&P futures -0.6% pre-open."
+  "summary": "Fed hike expected at 23:00 Dubai, CPI Thu, Broadcom and Adobe tonight. VIX 20.7, S&P +0.4% at 10:12 ET."
  },
- "brief": "Futures are lower before tonight's Fed hike and Nvidia's 10-Q is still not filed. Today: sell Cerebras if still held, no lab trade, and after the Fed place the Microsoft $440 limit only if VIX is below 25.",
+ "brief": "Calm open before tonight's Fed hike; Nvidia's 10-Q is still not filed (checked 10:16 ET). Today: sell Cerebras if still held (about $99), no lab trade, and after the Fed place the Microsoft $440 limit only if VIX is below 25.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,257",
-   "change": 0.48
+   "value": "7,285",
+   "change": 0.38
   },
   {
    "name": "Stoxx 600",
-   "value": "656.0",
-   "change": 0.42
+   "value": "657.5",
+   "change": 0.66
   },
   {
    "name": "VIX (fear)",
-   "value": "21.8",
-   "change": -6.2,
+   "value": "20.7",
+   "change": -5.13,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,778",
-   "change": null
+   "value": "$3,811",
+   "change": 1.4
   },
   {
    "name": "Brent oil",
-   "value": "$90.6",
-   "change": null
+   "value": "$91.3",
+   "change": 0.58
   },
   {
    "name": "US 10y",
-   "value": "4.99%",
+   "value": "4.98%",
    "change": null,
    "invert": true
   }
  ],
  "todo": {
   "date": "2026-12-09",
-  "focus": "Fed day. Sell Cerebras if still held, hold Nvidia, Microsoft limit only after the Fed. No lab trade.",
+  "focus": "Fed day. Sell Cerebras if held, hold Nvidia, Microsoft limit only after the Fed. No lab trade.",
   "items": [
    {
     "id": "d9cb",
     "time": "19:00",
-    "text": "Cerebras closed under the $100 stop Mon and Tue. If still held, sell now (back near $100)",
+    "text": "Cerebras closed under the $100 stop Mon and Tue. If still held, sell now (about $99)",
     "done": false
    },
    {
@@ -107,7 +107,7 @@
    "call": "buy",
    "why": "lab",
    "name": "ROCKET: Navan",
-   "trigger": "No buy today (+20%, above entry). Thu Dec 10 after 19:00 Dubai, only if Wed closed above $30.88: limit BUY 17 at $32.70, stop $30.40.",
+   "trigger": "No buy today (+20%, above entry). Thu Dec 10 after 19:00 Dubai, only if Wed closed above $30.88: limit BUY 17 at $32.70, good till Fri Dec 11.",
    "story": "Revenue +40%, first operating profit and a raised guide sent it to a 52-week high. Buy only a pullback that holds $30.88."
   },
   {
@@ -139,7 +139,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Eaton",
-   "trigger": "WAIT. Check for a fill on the old $335 limit; no new order. After the Texas PUCT meeting Dec 17: if no new grid limit and ETN closes above $320, red team, then BUY 1.",
+   "trigger": "WAIT. The old $335 limit very likely filled today: check for a fill. No new order. After the Texas PUCT meeting Dec 17: if no new grid limit and ETN closes above $320, BUY 1.",
    "story": "Sales +28% (organic +19%), full-year guide raised. About 29% below its high at about 22x next year's profit, under its 5-year average."
   },
   {
@@ -147,7 +147,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Richemont (Cartier) · Zurich",
-   "trigger": "WAIT. No order. After the SNB (Dec 10) and the US tariff comment deadline (Jan 5): BUY only if CFR closes at or below CHF 170 with no new US tariff on Swiss goods.",
+   "trigger": "WAIT. No order. After the SNB (Dec 10) and the US tariff deadline (Jan 5): BUY only if CFR closes at or below CHF 170 with no new US tariff. Wed: CHF 173.15.",
    "story": "Net profit +39% while luxury peers grow 1-2%. Q2 slowed to +13%; analyst average target about CHF 210."
   },
   {
@@ -211,7 +211,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "STMicroelectronics",
-   "trigger": "WAIT. BUY up to 8 at EUR 37.00 or lower only if Nvidia files its 10-Q by Dec 9 with no restatement and holds above $124.50 this week. Radar decides Thu.",
+   "trigger": "WAIT. BUY up to 8 at EUR 37.00 or lower only if Nvidia files its 10-Q by Dec 9 with no restatement and holds above $124.50 this week. Now EUR 37.49. Radar decides Thu.",
    "story": "Q3 revenue +17.9% and Q4 guide +24.7%, but growth slowed, EPS missed and the power unit lost $81M. Mixed, not mood."
   },
   {
