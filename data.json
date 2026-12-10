@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-10T20:51:13Z",
- "updatedLabel": "Fri 11 Dec, 00:12 Dubai",
+ "updatedAt": "2026-12-10T21:51:35Z",
+ "updatedLabel": "Fri 11 Dec, 01:55 Dubai",
  "regime": {
-  "score": 22,
+  "score": 20,
   "label": "Cautious",
-  "summary": "Fed at 4.00-4.25% with more hikes signalled, CPI 2.9% core. S&P 500 about -2.6%, Nasdaq -2.5%, VIX about 25. US funding runs out Fri Dec 11 at midnight; the Senate has not passed the stopgap yet. Nervous, not panic (panic is above 30)."
+  "summary": "Fed at 4.00-4.25% with more hikes signalled; CPI 3.7%, core 2.9%. S&P 500 -2.9%, about 9% below its October record, only 17 stocks up. VIX about 25. US funding ends Fri midnight; Senate vote Friday. Nervous, not panic (panic is above 30)."
  },
- "brief": "US stocks are down about 2.6% near the close on the Fed's hawkish signal and AI worries, VIX about 25: nervous, not panic. Nothing new to buy: keep the Microsoft $440 limit (low so far $441.79), set the Navan $30.40 stop if filled, sell Cerebras if still held, hold Nvidia.",
+ "brief": "US stocks fell 2.9% on the Fed's hike signal and AI financing worries; VIX about 25, nervous not panic. Nothing new to buy: keep the Microsoft $440 limit, check the Navan $30.40 stop, sell Cerebras if still held, hold Nvidia.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,066",
-   "change": -2.64
+   "value": "7,047",
+   "change": -2.91
   },
   {
    "name": "Stoxx 600",
@@ -20,71 +20,77 @@
   },
   {
    "name": "VIX (fear)",
-   "value": "25.2",
-   "change": 21.6,
+   "value": "25.4",
+   "change": 22.6,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,710",
-   "change": -3.2
+   "value": "$3,720",
+   "change": -2.2
   },
   {
    "name": "Brent oil",
-   "value": "$90.2",
-   "change": 0.5
+   "value": "$89.9",
+   "change": 0.2
   },
   {
    "name": "US 10y",
-   "value": "4.92%",
+   "value": "4.93%",
    "change": null,
    "invert": true
   }
  ],
  "todo": {
-  "date": "2026-12-10",
-  "focus": "Stocks fall about 2.6%. Navan limit likely filled: set the $30.40 stop. Sell Cerebras if held. Keep MSFT $440.",
+  "date": "2026-12-11",
+  "focus": "Stocks fell 2.9% Thu. No new buy. Check the Navan stop, sell Cerebras if held, keep MSFT $440.",
   "items": [
    {
-    "id": "t10cb",
+    "id": "t11rk",
     "time": "19:00",
-    "text": "CBRS: stop broken Tue (close about $96). If still held, sell before 00:45 (now about $102.6)",
+    "text": "Navan: $32.70 limit likely filled (open $32.47). Check the $30.40 stop is placed",
     "done": false
    },
    {
-    "id": "t10rk",
+    "id": "t11cb",
     "time": "19:00",
-    "text": "Navan: the $32.70 limit likely filled (low $31.50). Place hard stop $30.40 now",
+    "text": "CBRS: stop broken Tue. If still held, sell after 19:00 (Thu close $100.69)",
     "done": false
    },
    {
-    "id": "t10ms",
+    "id": "t11ms",
     "time": null,
-    "text": "MSFT: keep the limit BUY 1 at $440 (low so far $441.79, may fill). Cancel if MSFT closes below $430",
+    "text": "MSFT: keep limit BUY 1 at $440 (Thu low $440.65, not filled). Cancel if MSFT closes below $430",
     "done": false
    },
    {
-    "id": "t10nv",
-    "time": null,
-    "text": "Nvidia: HOLD. 10-Q filed Dec 9, no restatement. No add, no sell",
-    "done": false
-   },
-   {
-    "id": "t10go",
+    "id": "t11go",
     "time": null,
     "text": "Alphabet: the $288 limit filled. Record the fill",
     "done": false
    },
    {
-    "id": "t10et",
+    "id": "t11et",
     "time": null,
     "text": "Eaton is WAIT: if the old $335 limit was still open, it filled Wed (low $324). Check the broker",
     "done": false
    },
    {
-    "id": "t10fx",
+    "id": "t11fx",
     "time": null,
     "text": "Check the broker for old fills (FTNT, SPYM, SU, CFR, IFX) and cancel any open HOOD $71 order",
+    "done": false
+   },
+   {
+    "id": "t11nv",
+    "time": null,
+    "text": "Nvidia: HOLD (close $125.57). Huang admits chips reached China. No add, no sell",
+    "done": false
+   },
+   {
+    "id": "t11lb",
+    "time": null,
+    "text": "Lab: no trade Fri (shutdown risk and Oracle Mon). Next look Tue Dec 15",
     "done": false
    }
   ]
@@ -95,7 +101,7 @@
    "call": "buy",
    "why": "lab",
    "name": "ROCKET: Navan",
-   "trigger": "Limit BUY 17 at $32.70 likely filled Thu (low $31.50). If filled: hard stop $30.40 now, take profit $39.80, sell by Fri Jan 8 close. Else good till Fri Dec 11.",
+   "trigger": "Opened Thu at $32.47, under the $32.70 limit, so it likely filled. Make sure the hard stop at $30.40 is placed, take profit $39.80, sell by Fri Jan 8 close.",
    "story": "A fast grower breaking out on a beat and raise. Buy only the first pullback that holds the old $30.88 high."
   },
   {
@@ -103,7 +109,7 @@
    "call": "buy",
    "why": "mixed",
    "name": "Microsoft",
-   "trigger": "BUY: keep the limit BUY 1 at $440 (low so far $441.79, may fill). Good till cancelled. Cancel it if MSFT closes below $430.",
+   "trigger": "BUY: keep the limit BUY 1 at $440 (Thu low $440.65, not filled). Good till cancelled. Cancel if MSFT closes below $430.",
    "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower, near the 200-day average."
   },
   {
@@ -175,7 +181,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "EssilorLuxottica · Paris",
-   "trigger": "WAIT. No buy now. BUY only if the Amsterdam court does not ban Meta glasses sales by Dec 24 and the stock is at or below EUR 160 after that. Now EUR 172.15.",
+   "trigger": "WAIT. No buy now. BUY only if the Amsterdam court does not ban Meta glasses sales by Dec 24 and the stock is at or below EUR 160 after that. Thu: EUR 172.15.",
    "story": "About 43% below its high on smart-glasses worries. Revenue +7.2%, but core lens wholesale grew only +3.4% and wearables slowed."
   },
   {
@@ -191,7 +197,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Vertiv",
-   "trigger": "WAIT. Thu low $170.23 (-7%). After the Thu close: if VRT is at or below $170, red team, then BUY up to 3 with a limit at $168. Cancel below $150.",
+   "trigger": "WAIT. Closed $170.46 Thu, just above $170. No order before Oracle (Mon Dec 14). Wed Dec 16: if VRT closes at or below $170, red team, then BUY up to 3 at $168.",
    "story": "Sales +61% (organic +55%), guide raised. But services grew only 18% organic and orders data stopped, so OpenAI demand risk cannot be checked."
   },
   {
@@ -211,12 +217,12 @@
    "story": "Sales still booming (gross margin about 86%), but two downgrades on a peaking memory cycle. Dec 17 decides."
   },
   {
-   "ticker": "UBER",
+   "ticker": "CAT",
    "call": "watch",
    "why": "mixed",
-   "name": "Uber",
-   "trigger": "WATCH. No buy now. Reconsider after the Q4 report (about Feb 3, 2027) only if gross bookings growth stays at 18% or more at constant currency; red team first.",
-   "story": "Profit grows fast (EPS +35%), but bookings slowed to +20% and Waymo will run its own app in two cities from 2028."
+   "name": "Caterpillar",
+   "trigger": "WATCH. No buy now. Reconsider after the Q4 report (about Feb 4, 2027) only if the backlog stays near $78B and the 2027 outlook is not cut; red team first.",
+   "story": "Q3 sales +17% and a record $78B backlog, but it fell 6% Thu after Nscale paused an AI campus that uses its power gear."
   }
  ],
  "agenda": [
