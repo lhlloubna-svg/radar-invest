@@ -1,42 +1,42 @@
 {
- "updatedAt": "2026-12-10T16:51:37Z",
- "updatedLabel": "Thu 10 Dec, 20:40 Dubai",
+ "updatedAt": "2026-12-10T18:50:46Z",
+ "updatedLabel": "Thu 10 Dec, 22:20 Dubai",
  "regime": {
-  "score": 30,
+  "score": 24,
   "label": "Cautious",
-  "summary": "Fed at 4.00-4.25% with more hikes signalled; CPI in line did not help. S&P 500 -1.7%, VIX near 22, 10-year 4.95%. Nervous, not panic."
+  "summary": "Fed at 4.00-4.25% with more hikes signalled and CPI in line. S&P 500 about -2.1%, Dow down about 1,200 points, VIX 24.3. Nervous, not panic."
  },
- "brief": "US stocks fall about 1.7% after the Fed hike, with Nvidia down near its yearly low. The Navan limit likely filled: place the $30.40 stop now; sell Cerebras if still held; keep the Microsoft $440 limit.",
+ "brief": "US stocks are down about 2% after the Fed hike and the Nscale pause, VIX near 24: nervous, not panic. Nothing new to buy: set the Navan $30.40 stop if filled, sell Cerebras if still held, keep the Microsoft $440 limit, hold Nvidia.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,138",
-   "change": -1.66
+   "value": "7,107",
+   "change": -2.1
   },
   {
    "name": "Stoxx 600",
-   "value": "652.4",
-   "change": -0.56
+   "value": "647.8",
+   "change": -1.25
   },
   {
    "name": "VIX (fear)",
-   "value": "21.9",
-   "change": 5.6,
+   "value": "24.3",
+   "change": 17,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,786",
-   "change": -0.43
+   "value": "$3,736",
+   "change": -0.47
   },
   {
    "name": "Brent oil",
-   "value": "$90.7",
-   "change": 1.14
+   "value": "$89.8",
+   "change": 0.16
   },
   {
    "name": "US 10y",
-   "value": "4.95%",
+   "value": "4.92%",
    "change": null,
    "invert": true
   }
