@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-10T18:50:46Z",
- "updatedLabel": "Thu 10 Dec, 22:20 Dubai",
+ "updatedAt": "2026-12-10T20:51:13Z",
+ "updatedLabel": "Fri 11 Dec, 00:12 Dubai",
  "regime": {
-  "score": 24,
+  "score": 22,
   "label": "Cautious",
-  "summary": "Fed at 4.00-4.25% with more hikes signalled and CPI in line. S&P 500 about -2.1%, Dow down about 1,200 points, VIX 24.3. Nervous, not panic."
+  "summary": "Fed at 4.00-4.25% with more hikes signalled, CPI 2.9% core. S&P 500 about -2.6%, Nasdaq -2.5%, VIX about 25. US funding runs out Fri Dec 11 at midnight; the Senate has not passed the stopgap yet. Nervous, not panic (panic is above 30)."
  },
- "brief": "US stocks are down about 2% after the Fed hike and the Nscale pause, VIX near 24: nervous, not panic. Nothing new to buy: set the Navan $30.40 stop if filled, sell Cerebras if still held, keep the Microsoft $440 limit, hold Nvidia.",
+ "brief": "US stocks are down about 2.6% near the close on the Fed's hawkish signal and AI worries, VIX about 25: nervous, not panic. Nothing new to buy: keep the Microsoft $440 limit (low so far $441.79), set the Navan $30.40 stop if filled, sell Cerebras if still held, hold Nvidia.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,107",
-   "change": -2.1
+   "value": "7,066",
+   "change": -2.64
   },
   {
    "name": "Stoxx 600",
@@ -20,19 +20,19 @@
   },
   {
    "name": "VIX (fear)",
-   "value": "24.3",
-   "change": 17,
+   "value": "25.2",
+   "change": 21.6,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,736",
-   "change": -0.47
+   "value": "$3,710",
+   "change": -3.2
   },
   {
    "name": "Brent oil",
-   "value": "$89.8",
-   "change": 0.16
+   "value": "$90.2",
+   "change": 0.5
   },
   {
    "name": "US 10y",
@@ -43,12 +43,12 @@
  ],
  "todo": {
   "date": "2026-12-10",
-  "focus": "Stocks fall about 1.7%. Navan limit likely filled: set the $30.40 stop. Sell Cerebras if held. Keep MSFT $440.",
+  "focus": "Stocks fall about 2.6%. Navan limit likely filled: set the $30.40 stop. Sell Cerebras if held. Keep MSFT $440.",
   "items": [
    {
     "id": "t10cb",
     "time": "19:00",
-    "text": "CBRS: stop broken Tue (close about $96). If still held, sell now (Thu about $105.8)",
+    "text": "CBRS: stop broken Tue (close about $96). If still held, sell before 00:45 (now about $102.6)",
     "done": false
    },
    {
@@ -60,7 +60,7 @@
    {
     "id": "t10ms",
     "time": null,
-    "text": "MSFT: keep the limit BUY 1 at $440. Cancel it if MSFT closes below $430",
+    "text": "MSFT: keep the limit BUY 1 at $440 (low so far $441.79, may fill). Cancel if MSFT closes below $430",
     "done": false
    },
    {
@@ -95,7 +95,7 @@
    "call": "buy",
    "why": "lab",
    "name": "ROCKET: Navan",
-   "trigger": "Limit BUY 17 at $32.70 likely filled Thu (low $31.50). If filled: hard stop $30.40, take profit $39.80, sell by Fri Jan 8 close. Else good till Fri Dec 11.",
+   "trigger": "Limit BUY 17 at $32.70 likely filled Thu (low $31.50). If filled: hard stop $30.40 now, take profit $39.80, sell by Fri Jan 8 close. Else good till Fri Dec 11.",
    "story": "A fast grower breaking out on a beat and raise. Buy only the first pullback that holds the old $30.88 high."
   },
   {
@@ -103,7 +103,7 @@
    "call": "buy",
    "why": "mixed",
    "name": "Microsoft",
-   "trigger": "BUY: keep the limit BUY 1 at $440 (3.9% under Wed close $457.89). Good till cancelled. Cancel it if MSFT closes below $430.",
+   "trigger": "BUY: keep the limit BUY 1 at $440 (low so far $441.79, may fill). Good till cancelled. Cancel it if MSFT closes below $430.",
    "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower, near the 200-day average."
   },
   {
@@ -111,7 +111,7 @@
    "call": "wait",
    "why": "core",
    "name": "S&P 500 ETF (SPYM)",
-   "trigger": "WAIT. No order today after an in-line CPI and more Fed hikes signalled. BUY only if SPYM closes at or below $81 (about 5% under Wed close); red team first.",
+   "trigger": "WAIT. No order after an in-line CPI and more Fed hikes signalled. BUY only if SPYM closes at or below $81 (about 5% under Wed close $85.29); red team first.",
    "story": "The 500 biggest US companies for 0.02% a year. About 3.5% below its high after a -3% month."
   },
   {
@@ -143,7 +143,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Infineon · Xetra",
-   "trigger": "WAIT. No order. Buy level EUR 44 (now about 46). Reconsider after the Q1 report (early Feb 2027) only if cash flow tracks consensus and price is at or below EUR 44.",
+   "trigger": "WAIT. No order. Buy level EUR 44 (now about 45). Reconsider after the Q1 report (early Feb 2027) only if cash flow tracks consensus and price is at or below EUR 44.",
    "story": "Guides next year +22% on data-center power chips, but the cash flow guide is below hopes. Recent drops follow the chip selloff, not Infineon news."
   },
   {
@@ -191,16 +191,8 @@
    "call": "wait",
    "why": "mixed",
    "name": "Vertiv",
-   "trigger": "WAIT. Wed close $185.03, above $170. After the Thu Dec 10 close: if VRT is at or below $170, red team, then BUY up to 3 with a limit at $168. Cancel below $150.",
+   "trigger": "WAIT. Thu low $170.23 (-7%). After the Thu close: if VRT is at or below $170, red team, then BUY up to 3 with a limit at $168. Cancel below $150.",
    "story": "Sales +61% (organic +55%), guide raised. But services grew only 18% organic and orders data stopped, so OpenAI demand risk cannot be checked."
-  },
-  {
-   "ticker": "ASML",
-   "call": "wait",
-   "why": "mixed",
-   "name": "ASML",
-   "trigger": "WAIT. No order before the 2027 outlook (Jan 27) plus 2 sessions. BUY only if the guide confirms growth and the US MATCH Act on China servicing is dropped or costed.",
-   "story": "Strong business: Q3 sales EUR 11.7bn, 57.5% gross margin, 2026 guide kept. But China is about 20% of sales and the bill targets its service income."
   },
   {
    "ticker": "ASM",
@@ -208,21 +200,29 @@
    "why": "mixed",
    "name": "ASM International",
    "trigger": "WAIT. No order. Reconsider 2 sessions after the final US vote on the MATCH chip-tool curbs: BUY only if China curbs are dropped or softened; red team first.",
-   "story": "A quality chip tool maker about 40% below its high, but its mature-logic sales lean on China, exactly what the US bill targets."
+   "story": "A quality chip tool maker at a big discount, but its mature-logic sales lean on China, exactly what the US bill targets."
   },
   {
-   "ticker": "NEX",
+   "ticker": "MU",
    "call": "watch",
    "why": "mixed",
-   "name": "Nexans · Paris",
-   "trigger": "WATCH. No buy now. Reconsider only after the rights issue is done (after the EGM Jan 28, 2027) and if 2026 EBITDA lands in the EUR 810-840M guide.",
-   "story": "-22% on a pricey $4.4bn ViaKable deal funded by a big rights issue. Core growth is slow (+3.9% organic over 9 months)."
+   "name": "Micron",
+   "trigger": "WATCH. No buy before results (Thu Dec 17 after close) plus 2 sessions. 1 share is about $720 and adds AI-chip exposure.",
+   "story": "Sales still booming (gross margin about 86%), but two downgrades on a peaking memory cycle. Dec 17 decides."
+  },
+  {
+   "ticker": "UBER",
+   "call": "watch",
+   "why": "mixed",
+   "name": "Uber",
+   "trigger": "WATCH. No buy now. Reconsider after the Q4 report (about Feb 3, 2027) only if gross bookings growth stays at 18% or more at constant currency; red team first.",
+   "story": "Profit grows fast (EPS +35%), but bookings slowed to +20% and Waymo will run its own app in two cities from 2028."
   }
  ],
  "agenda": [
   {
-   "date": "Thu 10",
-   "event": "Huang closed House Intelligence session; Costco results after the close"
+   "date": "Fri 11",
+   "event": "US government funding ends at midnight; Senate stopgap vote"
   },
   {
    "date": "Mon 14",
