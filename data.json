@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-11T20:50:54Z",
- "updatedLabel": "Sat 12 Dec, 00:25 Dubai",
+ "updatedAt": "2026-12-11T21:51:55Z",
+ "updatedLabel": "Sat 12 Dec, 01:45 Dubai",
  "regime": {
-  "score": 30,
+  "score": 32,
   "label": "Cautious",
-  "summary": "Fed hiked Dec 9; Waller said a few more hikes may be needed (January hike odds about 67-80%). S&P 500 about +0.65%, faded from +1.1%. VIX about 23. Brent about $83 (-5.4%). Senate final vote on the stopgap still pending (deadline midnight ET). Oracle results Mon."
+  "summary": "S&P 500 closed 7,066 (+0.28%), down about 3.2% for the week. VIX 23.5, calmer but above 20. 10-year 4.88%. Brent about $84-85 (-6%). The Senate passed only the procedural vote on the stopgap; final passage not confirmed at the close, so a short shutdown is possible. Oracle results Mon after the close."
  },
- "brief": "US stocks are up about 0.65% but fading after Thursday's -2.9%; Fed's Waller backed more hikes. No buy and no lab trade today: sell Cerebras before 00:45 Dubai if still held, keep the Navan stop at $30.40.",
+ "brief": "US stocks closed slightly up (S&P 500 +0.28%) but lost about 3% this week after the Fed hike. No buy and no lab trade; check the broker for an MSFT $440 fill, sell Cerebras Monday if still held, keep the Navan stop.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,093",
-   "change": 0.65
+   "value": "7,066",
+   "change": 0.28
   },
   {
    "name": "Stoxx 600",
@@ -20,23 +20,23 @@
   },
   {
    "name": "VIX (fear)",
-   "value": "23.0",
-   "change": -12.2,
+   "value": "23.5",
+   "change": -10.4,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,727",
-   "change": 1.2
+   "value": "$3,743",
+   "change": -0.1
   },
   {
    "name": "Brent oil",
-   "value": "$83.4",
-   "change": -5.4
+   "value": "$84.8",
+   "change": -5.9
   },
   {
    "name": "US 10y",
-   "value": "4.90%",
+   "value": "4.88%",
    "change": null,
    "invert": true
   }
@@ -48,13 +48,7 @@
    {
     "id": "t11rk",
     "time": "19:00",
-    "text": "Navan: limit likely filled ($32.70). Check the $30.40 stop is placed (now $32.44)",
-    "done": false
-   },
-   {
-    "id": "t11cb",
-    "time": "19:00",
-    "text": "CBRS: stop broken Tue. If still held, sell before 00:45 Dubai (about $106 now)",
+    "text": "Navan: limit likely filled ($32.70). Check the $30.40 stop is placed",
     "done": false
    },
    {
@@ -76,21 +70,9 @@
     "done": false
    },
    {
-    "id": "t11nv",
-    "time": null,
-    "text": "Nvidia: HOLD (about $128 Fri). No add, no sell before Oracle results Mon",
-    "done": false
-   },
-   {
-    "id": "t11lb",
-    "time": null,
-    "text": "Lab: no trade and no rocket today (Roblox, United, Affirm, Cloudflare rejected). Next look Tue Dec 15",
-    "done": false
-   },
-   {
     "id": "t11msw",
     "time": null,
-    "text": "MSFT is now WAIT: if the $440 limit was placed, cancel it",
+    "text": "MSFT is WAIT: if the $440 limit was still open, it likely filled Fri (low about $435.70). Check the broker",
     "done": false
    }
   ]
@@ -149,7 +131,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Microsoft",
-   "trigger": "WAIT. Cancel the $440 limit if placed. Wed Dec 16, after Oracle: BUY 1 at $440 or lower only if MSFT closed above $430 on Dec 11, 14 and 15; red team first.",
+   "trigger": "WAIT. If the $440 limit was still open, it likely filled Fri (low about $435.70). Wed Dec 16: BUY 1 at $440 or lower only if MSFT closed above $430 Dec 11, 14 and 15.",
    "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower, near the 200-day average."
   },
   {
@@ -217,18 +199,18 @@
    "story": "The business is speeding up: revenue +10%, software +12%, orders +15%, guide not cut. About 24x next year's profit: wait for a lower entry."
   },
   {
-   "ticker": "DELL",
+   "ticker": "DBK",
    "call": "watch",
    "why": "mixed",
-   "name": "Dell",
-   "trigger": "WATCH. No buy. Reconsider after the next report (about Feb 25, not confirmed) only if AI orders stay strong and inventory falls from $29.4B; red team first.",
-   "story": "Revenue +103% and the guide was raised, but -15% in 2 days on AI-server order worries, and inventory nearly tripled to $29.4B."
+   "name": "Deutsche Bank",
+   "trigger": "WATCH. No buy. Reconsider after full-year results (Thu Jan 28, 2027) only if no fine or provision for the leak or Italy and the 2026 revenue goal above EUR 33bn is met.",
+   "story": "Record profits: Q3 net EUR 1.9bn, CET1 14.0%. Investment Bank revenue flat and possible fines not quantified yet."
   }
  ],
  "agenda": [
   {
-   "date": "Fri 11",
-   "event": "US funding lapses at midnight ET; Senate stopgap vote; Fed's Waller speaks"
+   "date": "Sat 12",
+   "event": "US funding lapsed unless the Senate gave final passage"
   },
   {
    "date": "Mon 14",
@@ -247,8 +229,8 @@
    "event": "ECB and BoE decisions; Texas PUCT on data-center power; Micron, Nike results"
   },
   {
-   "date": "By Fri 18",
-   "event": "Final US defense bill (NDAA) and MATCH chip curbs vote"
+   "date": "Fri 18",
+   "event": "Siemens trigger check; final US defense bill (NDAA) and MATCH chip curbs vote"
   },
   {
    "date": "Mon 21",
