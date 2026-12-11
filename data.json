@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-11T15:51:18Z",
- "updatedLabel": "Fri 11 Dec, 20:00 Dubai",
+ "updatedAt": "2026-12-11T16:51:05Z",
+ "updatedLabel": "Fri 11 Dec, 20:45 Dubai",
  "regime": {
   "score": 28,
   "label": "Cautious",
-  "summary": "Fed hiked Dec 9 and signals more. S&P 500 flat Fri after -2.9% Thu, near its correction line. VIX about 26. Brent about $84 (-6%) on Iran hopes. Senate test vote on funding 11:45 ET, passage expected. Oracle results Mon. Nervous, not panic."
+  "summary": "Fed hiked Dec 9 and signals more. S&P 500 +0.5% Fri after -2.9% Thu, near its correction line. VIX about 26. Brent about $85 (-6%) on Iran hopes. Senate funding vote pending (deadline midnight ET). Oracle results Mon. Nervous, not panic."
  },
- "brief": "US stocks are flat after Thursday's -2.9% drop; Europe is down about 2%, led by banks. No buy and no lab trade today: cancel the MSFT $440 limit, sell Cerebras if still held, and keep the Navan stop at $30.40.",
+ "brief": "US stocks recover a little (S&P 500 +0.5%) after Thursday's -2.9%; Europe ends about -1.3%, Dell drops 8% on AI-server worries. No buy and no lab trade today: cancel the MSFT $440 limit, sell Cerebras if still held, keep the Navan stop at $30.40.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,037",
-   "change": -0.14
+   "value": "7,079",
+   "change": 0.46
   },
   {
    "name": "Stoxx 600",
-   "value": "634.5",
-   "change": -2.0
+   "value": "639.7",
+   "change": -1.25
   },
   {
    "name": "VIX (fear)",
@@ -26,13 +26,13 @@
   },
   {
    "name": "Gold",
-   "value": "$3,727",
-   "change": -0.5
+   "value": "$3,707",
+   "change": -1.0
   },
   {
    "name": "Brent oil",
-   "value": "$84.2",
-   "change": -6.6
+   "value": "$84.9",
+   "change": -5.9
   },
   {
    "name": "US 10y",
@@ -78,13 +78,13 @@
    {
     "id": "t11nv",
     "time": null,
-    "text": "Nvidia: HOLD (close $125.57). No add, no sell before Oracle results Mon",
+    "text": "Nvidia: HOLD (about $125.4 Fri). No add, no sell before Oracle results Mon",
     "done": false
    },
    {
     "id": "t11lb",
     "time": null,
-    "text": "Lab: no trade and no rocket today (Airbnb, Roblox, United rejected). Next look Tue Dec 15",
+    "text": "Lab: no trade and no rocket today (Roblox, United, Affirm, Cloudflare rejected). Next look Tue Dec 15",
     "done": false
    },
    {
@@ -109,7 +109,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Richemont (Cartier) · Zurich",
-   "trigger": "WAIT. After the US tariff deadline (Jan 5): BUY only if CFR closes at or below CHF 170, no new US tariff on Swiss goods, and Hermes is back above EUR 1,228.",
+   "trigger": "WAIT. After the US tariff deadline (Jan 5): BUY only if CFR closes at or below CHF 170, no new US tariff on Swiss goods, and Hermes is back above EUR 1,228 (Fri EUR 1,199.50).",
    "story": "Net profit +39% while luxury peers grow 1-2%. Q2 slowed to +13%; analyst average target about CHF 210."
   },
   {
@@ -185,14 +185,6 @@
    "story": "Revenue +7.2%, but core lens wholesale grew only +3.4% and wearables slowed. About 30x 2026 earnings."
   },
   {
-   "ticker": "STM",
-   "call": "wait",
-   "why": "mixed",
-   "name": "STMicroelectronics",
-   "trigger": "WAIT. Red team blocked the BUY. Reconsider 2 sessions after the US MATCH chip curbs vote and Q4 results: up to 8 at EUR 37.00 or lower if Q4 margin is near 39%.",
-   "story": "Q3 revenue +17.9% and Q4 guide +24.7%, but growth slowed, EPS missed and the power unit lost $81M. Mixed, not mood."
-  },
-  {
    "ticker": "VRT",
    "call": "wait",
    "why": "mixed",
@@ -217,12 +209,20 @@
    "story": "The business is speeding up: revenue +10%, software +12%, orders +15%, guide not cut. About 24x next year's profit: wait for a lower entry."
   },
   {
-   "ticker": "ENR",
+   "ticker": "DELL",
    "call": "watch",
    "why": "mixed",
-   "name": "Siemens Energy",
-   "trigger": "WATCH. No buy now. Reconsider after Q1 results (about Feb 11, 2027) only if gas turbine orders stay strong and the FY27 profit target is not cut; red team first.",
-   "story": "Record EUR 164bn backlog and 14-16% growth guide, but the profit target of about EUR 5bn is under the EUR 5.5bn expected."
+   "name": "Dell",
+   "trigger": "WATCH. No buy. Reconsider after the next report (about Feb 25, not confirmed) only if AI orders stay strong and inventory falls from $29.4B; red team first.",
+   "story": "Revenue +103% and the guide was raised, but -15% in 2 days on AI-server order worries, and inventory nearly tripled to $29.4B."
+  },
+  {
+   "ticker": "STAN",
+   "call": "watch",
+   "why": "mixed",
+   "name": "Standard Chartered · London",
+   "trigger": "WATCH. No buy now. Reconsider after full-year results (late Feb 2027) only if Wealth and Markets income still grow and MAS closes the outage review with no fine.",
+   "story": "Q3 pretax profit +29% and income guide raised, but growth leaned on Wealth and Markets, the lines a risk-off market hits."
   }
  ],
  "agenda": [
