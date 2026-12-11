@@ -1,42 +1,42 @@
 {
- "updatedAt": "2026-12-11T16:51:05Z",
- "updatedLabel": "Fri 11 Dec, 20:45 Dubai",
+ "updatedAt": "2026-12-11T18:51:03Z",
+ "updatedLabel": "Fri 11 Dec, 22:25 Dubai",
  "regime": {
-  "score": 28,
+  "score": 32,
   "label": "Cautious",
-  "summary": "Fed hiked Dec 9 and signals more. S&P 500 +0.5% Fri after -2.9% Thu, near its correction line. VIX about 26. Brent about $85 (-6%) on Iran hopes. Senate funding vote pending (deadline midnight ET). Oracle results Mon. Nervous, not panic."
+  "summary": "Fed hiked Dec 9 and signals more. S&P 500 +0.9% Fri after -2.9% Thu. VIX about 23, down from 26. Brent about $85 (-5.6%) on Iran hopes. Senate advanced the stopgap 85-14; final vote still pending (deadline midnight ET). Oracle results Mon."
  },
- "brief": "US stocks recover a little (S&P 500 +0.5%) after Thursday's -2.9%; Europe ends about -1.3%, Dell drops 8% on AI-server worries. No buy and no lab trade today: cancel the MSFT $440 limit, sell Cerebras if still held, keep the Navan stop at $30.40.",
+ "brief": "US stocks rebound about 0.9% after Thursday's -2.9%, led by chips (Broadcom +9% on results); the VIX eases to about 23. No buy and no lab trade today: sell Cerebras if still held (about $106 now), keep the Navan stop at $30.40.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,079",
-   "change": 0.46
+   "value": "7,110",
+   "change": 0.9
   },
   {
    "name": "Stoxx 600",
-   "value": "639.7",
-   "change": -1.25
+   "value": "643.7",
+   "change": -0.64
   },
   {
    "name": "VIX (fear)",
-   "value": "26.2",
-   "change": -0.3,
+   "value": "23.0",
+   "change": -12.5,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,707",
-   "change": -1.0
+   "value": "$3,724",
+   "change": 1.1
   },
   {
    "name": "Brent oil",
-   "value": "$84.9",
-   "change": -5.9
+   "value": "$85.1",
+   "change": -5.6
   },
   {
    "name": "US 10y",
-   "value": "4.88%",
+   "value": "4.89%",
    "change": null,
    "invert": true
   }
@@ -48,13 +48,13 @@
    {
     "id": "t11rk",
     "time": "19:00",
-    "text": "Navan: limit likely filled ($32.70). Check the $30.40 stop is placed (day low $30.86)",
+    "text": "Navan: limit likely filled ($32.70). Check the $30.40 stop is placed (now $32.44)",
     "done": false
    },
    {
     "id": "t11cb",
     "time": "19:00",
-    "text": "CBRS: stop broken Tue. If still held, sell after 19:00 (Thu close $100.69)",
+    "text": "CBRS: stop broken Tue. If still held, sell before 00:45 Dubai (about $106 now)",
     "done": false
    },
    {
@@ -78,7 +78,7 @@
    {
     "id": "t11nv",
     "time": null,
-    "text": "Nvidia: HOLD (about $125.4 Fri). No add, no sell before Oracle results Mon",
+    "text": "Nvidia: HOLD (about $128 Fri). No add, no sell before Oracle results Mon",
     "done": false
    },
    {
@@ -108,8 +108,8 @@
    "ticker": "CFR",
    "call": "wait",
    "why": "mixed",
-   "name": "Richemont (Cartier) · Zurich",
-   "trigger": "WAIT. After the US tariff deadline (Jan 5): BUY only if CFR closes at or below CHF 170, no new US tariff on Swiss goods, and Hermes is back above EUR 1,228 (Fri EUR 1,199.50).",
+   "name": "Richemont (Cartier) \u00b7 Zurich",
+   "trigger": "WAIT. After the US tariff deadline (Jan 5): BUY only if CFR closes at or below CHF 170, no new US tariff on Swiss goods, and Hermes closes above EUR 1,228 (Fri EUR 1,230).",
    "story": "Net profit +39% while luxury peers grow 1-2%. Q2 slowed to +13%; analyst average target about CHF 210."
   },
   {
@@ -132,7 +132,7 @@
    "ticker": "IFX",
    "call": "wait",
    "why": "mixed",
-   "name": "Infineon · Xetra",
+   "name": "Infineon \u00b7 Xetra",
    "trigger": "WAIT. No order. Price is under EUR 44 but the report condition is not met. Reconsider after the Q1 report (early Feb 2027) only if cash flow tracks consensus.",
    "story": "Guides next year +22% on data-center power chips, but the cash flow guide is below hopes. Recent drops follow the chip selloff, not Infineon news."
   },
@@ -164,7 +164,7 @@
    "ticker": "SU",
    "call": "wait",
    "why": "mixed",
-   "name": "Schneider Electric · Paris",
+   "name": "Schneider Electric \u00b7 Paris",
    "trigger": "WAIT. No order before the ECB (Thu Dec 17). BUY only if SU closes at or below EUR 224 on Dec 18 and Dec 21 and holds above EUR 215.50; red team first.",
    "story": "Organic growth +16.9%, guidance raised. Fell on the PTC deal financing, not slower demand."
   },
@@ -180,7 +180,7 @@
    "ticker": "EL",
    "call": "wait",
    "why": "mixed",
-   "name": "EssilorLuxottica · Paris",
+   "name": "EssilorLuxottica \u00b7 Paris",
    "trigger": "WAIT. No buy now. BUY only if the Amsterdam court does not ban Meta glasses sales by Dec 24 and the stock is at or below EUR 160 after that. Thu: EUR 172.15.",
    "story": "Revenue +7.2%, but core lens wholesale grew only +3.4% and wearables slowed. About 30x 2026 earnings."
   },
@@ -220,7 +220,7 @@
    "ticker": "STAN",
    "call": "watch",
    "why": "mixed",
-   "name": "Standard Chartered · London",
+   "name": "Standard Chartered \u00b7 London",
    "trigger": "WATCH. No buy now. Reconsider after full-year results (late Feb 2027) only if Wealth and Markets income still grow and MAS closes the outage review with no fine.",
    "story": "Q3 pretax profit +29% and income guide raised, but growth leaned on Wealth and Markets, the lines a risk-off market hits."
   }
