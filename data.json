@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-11T19:51:12Z",
- "updatedLabel": "Fri 11 Dec, 23:45 Dubai",
+ "updatedAt": "2026-12-11T20:50:54Z",
+ "updatedLabel": "Sat 12 Dec, 00:25 Dubai",
  "regime": {
-  "score": 32,
+  "score": 30,
   "label": "Cautious",
-  "summary": "Fed hiked Dec 9 and signals more. S&P 500 +0.9% Fri after -2.9% Thu. VIX about 23, down from 26. Brent about $85 (-5.6%) on Iran hopes. Senate advanced the stopgap 85-14; final vote still pending (deadline midnight ET). Oracle results Mon."
+  "summary": "Fed hiked Dec 9; Waller said a few more hikes may be needed (January hike odds about 67-80%). S&P 500 about +0.65%, faded from +1.1%. VIX about 23. Brent about $83 (-5.4%). Senate final vote on the stopgap still pending (deadline midnight ET). Oracle results Mon."
  },
- "brief": "US stocks hold a rebound of about 0.8% after Thursday's -2.9%, led by chips; the VIX is about 23. No buy and no lab trade today: sell Cerebras if still held (about $105-106), keep the Navan stop at $30.40.",
+ "brief": "US stocks are up about 0.65% but fading after Thursday's -2.9%; Fed's Waller backed more hikes. No buy and no lab trade today: sell Cerebras before 00:45 Dubai if still held, keep the Navan stop at $30.40.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,110",
-   "change": 0.9
+   "value": "7,093",
+   "change": 0.65
   },
   {
    "name": "Stoxx 600",
@@ -21,22 +21,22 @@
   {
    "name": "VIX (fear)",
    "value": "23.0",
-   "change": -12.5,
+   "change": -12.2,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,724",
-   "change": 1.1
+   "value": "$3,727",
+   "change": 1.2
   },
   {
    "name": "Brent oil",
-   "value": "$85.1",
-   "change": -5.6
+   "value": "$83.4",
+   "change": -5.4
   },
   {
    "name": "US 10y",
-   "value": "4.89%",
+   "value": "4.90%",
    "change": null,
    "invert": true
   }
