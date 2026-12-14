@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-14T17:51:02Z",
- "updatedLabel": "Mon 14 Dec, 21:30 Dubai",
+ "updatedAt": "2026-12-14T18:51:07Z",
+ "updatedLabel": "Mon 14 Dec, 22:20 Dubai",
  "regime": {
   "score": 35,
   "label": "Cautious",
   "summary": "S&P 500 7,066 after two losing weeks; futures about +0.3-0.4%. VIX about 23.7. Fed hiked Dec 9, ECB and BoE expected to hike Thu. Oracle results tonight after the close (options price about a 15% move) can swing all AI names, including Nvidia."
  },
- "brief": "US stocks gave back a morning gain and are about -0.4% at midday before Oracle results tonight; Chipotle fell 7.7% with no company news but its profits are shrinking (WATCH). No buy, no lab trade and no rocket today: hold Nvidia and Navan (stop $30.40), and sell Cerebras if still held.",
+ "brief": "US stocks are about -0.6% at 13:13 ET and AI names slip about 2% before Oracle results tonight; no new mood drop in the US or Europe since midday. No buy, no lab trade, no rocket: hold Nvidia and Navan (stop $30.40, low today $31.15), and mark Cerebras as sold.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,040",
-   "change": -0.4
+   "value": "7,027",
+   "change": -0.6
   },
   {
    "name": "Stoxx 600",
@@ -20,8 +20,8 @@
   },
   {
    "name": "VIX (fear)",
-   "value": "23.7",
-   "change": -9.5,
+   "value": "24.0",
+   "change": 3.3,
    "invert": true
   },
   {
@@ -31,8 +31,8 @@
   },
   {
    "name": "Brent oil",
-   "value": "$85.4",
-   "change": 0.8
+   "value": "$84.9",
+   "change": 0.15
   },
   {
    "name": "US 10y",
@@ -55,6 +55,12 @@
     "id": "t14cb",
     "time": "19:00",
     "text": "CBRS: stop broken Dec 8. If still held, sell before 00:45 Dubai (12:14 ET: $104.15)",
+    "done": true
+   },
+   {
+    "id": "t14cbm",
+    "time": null,
+    "text": "CBRS sold: mark it as sold in the Radar",
     "done": false
    },
    {
@@ -145,7 +151,7 @@
    "call": "wait",
    "why": "core",
    "name": "S&P 500 ETF (SPYM)",
-   "trigger": "WAIT. No order before Oracle results tonight. BUY only if SPYM closes at or below $81 (Fri close $82.69); red team first.",
+   "trigger": "WAIT. No order before Oracle results tonight. BUY only if SPYM closes at or below $81; red team first.",
    "story": "The 500 biggest US companies for 0.02% a year. About 3.5% below its high after a -3% month."
   },
   {
