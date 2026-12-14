@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-14T16:51:12Z",
- "updatedLabel": "Mon 14 Dec, 20:40 Dubai",
+ "updatedAt": "2026-12-14T17:51:02Z",
+ "updatedLabel": "Mon 14 Dec, 21:30 Dubai",
  "regime": {
   "score": 35,
   "label": "Cautious",
   "summary": "S&P 500 7,066 after two losing weeks; futures about +0.3-0.4%. VIX about 23.7. Fed hiked Dec 9, ECB and BoE expected to hike Thu. Oracle results tonight after the close (options price about a 15% move) can swing all AI names, including Nvidia."
  },
- "brief": "US stocks are up about 0.7% before Oracle results tonight, led by chips; Bristol Myers and Boeing fell on real business news. No buy, no lab trade and no rocket today: hold Nvidia and Navan (stop $30.40), and sell Cerebras if still held.",
+ "brief": "US stocks gave back a morning gain and are about -0.4% at midday before Oracle results tonight; Chipotle fell 7.7% with no company news but its profits are shrinking (WATCH). No buy, no lab trade and no rocket today: hold Nvidia and Navan (stop $30.40), and sell Cerebras if still held.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,113",
-   "change": 0.66
+   "value": "7,040",
+   "change": -0.4
   },
   {
    "name": "Stoxx 600",
@@ -36,7 +36,7 @@
   },
   {
    "name": "US 10y",
-   "value": "4.88%",
+   "value": "4.85%",
    "change": null,
    "invert": true
   }
@@ -54,7 +54,7 @@
    {
     "id": "t14cb",
     "time": "19:00",
-    "text": "CBRS: stop broken Dec 8. If still held, sell after 19:00 Dubai (Fri close $105.31)",
+    "text": "CBRS: stop broken Dec 8. If still held, sell before 00:45 Dubai (12:14 ET: $104.15)",
     "done": false
    },
    {
@@ -205,12 +205,12 @@
    "story": "Its stroke drug milvexian failed in Phase 3, a hit to future value. Today's sales are fine: Q3 +7% to $13.1B."
   },
   {
-   "ticker": "MET",
+   "ticker": "CMG",
    "call": "watch",
    "why": "mixed",
-   "name": "MetLife",
-   "trigger": "WATCH. No buy now. Reconsider 2 sessions after Q4 results (Feb 2027) only if private-fund income stays near its $400M normal level and RIS earnings grow again.",
-   "story": "The drop is mood, but Q3 EPS leaned on about $720M of private-fund income vs $400M normal, and RIS earnings fell 6%. About 8.2x forward profit."
+   "name": "Chipotle",
+   "trigger": "WATCH. No buy. Reconsider only 2 sessions after Q4 results (Tue Feb 2, 2027, after the close) if margins stop falling and comparable sales grow faster than +2%.",
+   "story": "Fell 7.7% with no company news after a big run. Comparable sales grew only 2.1%, EPS fell 6.9% and the margin shrank."
   }
  ],
  "agenda": [
