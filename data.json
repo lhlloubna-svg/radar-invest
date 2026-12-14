@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-14T14:51:38Z",
- "updatedLabel": "Mon 14 Dec, 19:05 Dubai",
+ "updatedAt": "2026-12-14T16:51:12Z",
+ "updatedLabel": "Mon 14 Dec, 20:40 Dubai",
  "regime": {
   "score": 35,
   "label": "Cautious",
   "summary": "S&P 500 7,066 after two losing weeks; futures about +0.3-0.4%. VIX about 23.7. Fed hiked Dec 9, ECB and BoE expected to hike Thu. Oracle results tonight after the close (options price about a 15% move) can swing all AI names, including Nvidia."
  },
- "brief": "US futures are up a little before Oracle results tonight, after a -3.2% week. No buy, no lab trade and no rocket today: hold Nvidia and Navan, and sell Cerebras if still held.",
+ "brief": "US stocks are up about 0.7% before Oracle results tonight, led by chips; Bristol Myers and Boeing fell on real business news. No buy, no lab trade and no rocket today: hold Nvidia and Navan (stop $30.40), and sell Cerebras if still held.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,066",
-   "change": 0.28
+   "value": "7,113",
+   "change": 0.66
   },
   {
    "name": "Stoxx 600",
@@ -26,8 +26,8 @@
   },
   {
    "name": "Gold",
-   "value": "$3,705",
-   "change": -0.7
+   "value": "$3,695",
+   "change": -0.8
   },
   {
    "name": "Brent oil",
@@ -36,7 +36,7 @@
   },
   {
    "name": "US 10y",
-   "value": "4.87%",
+   "value": "4.88%",
    "change": null,
    "invert": true
   }
@@ -197,12 +197,12 @@
    "story": "The business is speeding up: revenue +10%, software +12%, orders +15%, guide not cut. About 24x next year's profit: wait for a lower entry."
   },
   {
-   "ticker": "DBK",
+   "ticker": "BMY",
    "call": "watch",
-   "why": "mixed",
-   "name": "Deutsche Bank",
-   "trigger": "WATCH. No buy. Reconsider after full-year results (Thu Jan 28, 2027) only if no fine or provision for the leak or Italy and the 2026 revenue goal above EUR 33bn is met.",
-   "story": "Record profits: Q3 net EUR 1.9bn, CET1 14.0%. Investment Bank revenue flat and possible fines not quantified yet."
+   "why": "business",
+   "name": "Bristol Myers Squibb",
+   "trigger": "WATCH. No buy. Reconsider only after the last milvexian trial (atrial fibrillation, results Q1 2027) and the 2027 guide; red team first.",
+   "story": "Its stroke drug milvexian failed in Phase 3, a hit to future value. Today's sales are fine: Q3 +7% to $13.1B."
   },
   {
    "ticker": "MET",
