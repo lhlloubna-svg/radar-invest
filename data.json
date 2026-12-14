@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-14T05:51:08Z",
- "updatedLabel": "Sat 12 Dec, 01:45 Dubai",
+ "updatedAt": "2026-12-14T14:51:38Z",
+ "updatedLabel": "Mon 14 Dec, 19:05 Dubai",
  "regime": {
-  "score": 32,
+  "score": 35,
   "label": "Cautious",
-  "summary": "S&P 500 closed 7,066 (+0.28%), down about 3.2% for the week. VIX 23.5, calmer but above 20. 10-year 4.88%. Brent about $84-85 (-6%). The Senate passed only the procedural vote on the stopgap; final passage not confirmed at the close, so a short shutdown is possible. Oracle results Mon after the close."
+  "summary": "S&P 500 7,066 after two losing weeks; futures about +0.3-0.4%. VIX about 23.7. Fed hiked Dec 9, ECB and BoE expected to hike Thu. Oracle results tonight after the close (options price about a 15% move) can swing all AI names, including Nvidia."
  },
- "brief": "US stocks closed slightly up (S&P 500 +0.28%) but lost about 3% this week after the Fed hike. No buy and no lab trade; check the broker for an MSFT $440 fill, sell Cerebras Monday if still held, keep the Navan stop.",
+ "brief": "US futures are up a little before Oracle results tonight, after a -3.2% week. No buy, no lab trade and no rocket today: hold Nvidia and Navan, and sell Cerebras if still held.",
  "pulse": [
   {
    "name": "S&P 500",
@@ -15,35 +15,35 @@
   },
   {
    "name": "Stoxx 600",
-   "value": "643.7",
-   "change": -0.64
+   "value": "643.9",
+   "change": 0.04
   },
   {
    "name": "VIX (fear)",
-   "value": "23.5",
-   "change": -10.4,
+   "value": "23.7",
+   "change": -9.5,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,743",
-   "change": -0.1
+   "value": "$3,705",
+   "change": -0.7
   },
   {
    "name": "Brent oil",
-   "value": "$84.8",
-   "change": -5.9
+   "value": "$85.4",
+   "change": 0.8
   },
   {
    "name": "US 10y",
-   "value": "4.88%",
+   "value": "4.87%",
    "change": null,
    "invert": true
   }
  ],
  "todo": {
   "date": "2026-12-14",
-  "focus": "Oracle results tonight after the close. Sell Cerebras if still held. Hold Nvidia and Navan. No new buy.",
+  "focus": "Oracle results tonight after the close. Sell Cerebras if still held. Hold Nvidia and Navan. No new buy, no lab trade.",
   "items": [
    {
     "id": "t14op",
@@ -54,7 +54,7 @@
    {
     "id": "t14cb",
     "time": "19:00",
-    "text": "CBRS: stop broken Dec 8. If still held, sell after 19:00 Dubai (about $105 Fri)",
+    "text": "CBRS: stop broken Dec 8. If still held, sell after 19:00 Dubai (Fri close $105.31)",
     "done": false
    },
    {
@@ -78,7 +78,7 @@
    {
     "id": "t14nl",
     "time": null,
-    "text": "Lab: no new trade before Oracle results. Next look Tue Dec 15",
+    "text": "Lab: no trade today (Roblox WAIT, Marvell killed, no rocket). Next look Tue Dec 15",
     "done": false
    }
   ]
@@ -89,7 +89,7 @@
    "call": "buy",
    "why": "lab",
    "name": "ROCKET: Navan",
-   "trigger": "HOLD. The $32.70 limit likely filled Thu (open $32.47). Keep the hard stop at $30.40, take profit $39.80, sell by Fri Jan 8 close. A close below $30.88 breaks it.",
+   "trigger": "HOLD. Keep the hard stop at $30.40 and take profit $39.80; sell by Fri Jan 8 close. Fri low $30.86 came within 1.5% of the stop. Do not add.",
    "story": "A fast grower breaking out on a beat and raise. Buy only the first pullback that holds the old $30.88 high."
   },
   {
@@ -105,7 +105,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Eaton",
-   "trigger": "WAIT. Check whether the old $335 limit filled (Wed low $324). No new order. After the Texas PUCT meeting Dec 17: if no new grid limit and ETN closes above $320, BUY 1.",
+   "trigger": "WAIT. No new order. After the Texas PUCT meeting Dec 17: if no new grid hookup limit and ETN closes above $320, red team, then BUY 1 at least 3% under the close.",
    "story": "Sales +28% (organic +19%), full-year guide raised. About 29% below its high at about 22x next year's profit, under its 5-year average."
   },
   {
@@ -113,7 +113,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Alphabet",
-   "trigger": "WAIT. The $288 limit filled. No new order on a second slice until the 2027 capex figure (early Feb) and search growth of at least 12% with no further slowdown.",
+   "trigger": "WAIT. No new order until the 2027 capex figure (early Feb) and search growth of at least 12% with no further slowdown.",
    "story": "Cloud sales doubled (+103% to $30.7B) and search still grew 12%. The Oct 29 profit miss was partly an $8.7B one-off investment loss."
   },
   {
@@ -137,7 +137,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Microsoft",
-   "trigger": "WAIT. If the $440 limit was still open, it likely filled Fri (low about $435.70). Wed Dec 16: BUY 1 at $440 or lower only if MSFT closed above $430 Dec 11, 14 and 15.",
+   "trigger": "WAIT. No order now. Wed Dec 16, after Oracle: BUY 1 at $440 or lower only if MSFT closed above $430 on Dec 11, 14 and 15; red team first.",
    "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower, near the 200-day average."
   },
   {
@@ -145,7 +145,7 @@
    "call": "wait",
    "why": "core",
    "name": "S&P 500 ETF (SPYM)",
-   "trigger": "WAIT. No order after an in-line CPI and more Fed hikes signalled. BUY only if SPYM closes at or below $81 (about 5% under Wed close $85.29); red team first.",
+   "trigger": "WAIT. No order before Oracle results tonight. BUY only if SPYM closes at or below $81 (Fri close $82.69); red team first.",
    "story": "The 500 biggest US companies for 0.02% a year. About 3.5% below its high after a -3% month."
   },
   {
@@ -153,7 +153,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Schneider Electric \u00b7 Paris",
-   "trigger": "WAIT. No order before the ECB (Thu Dec 17). BUY only if SU closes at or below EUR 224 on Dec 18 and Dec 21 and holds above EUR 215.50; red team first.",
+   "trigger": "WAIT. No order before the ECB (Thu Dec 17). BUY only if SU closes at or below EUR 224 on Dec 18 and Dec 21 and holds above EUR 216.65; red team first.",
    "story": "Organic growth +16.9%, guidance raised. Fell on the PTC deal financing, not slower demand."
   },
   {
@@ -177,7 +177,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Vertiv",
-   "trigger": "WAIT. Closed $170.46 Thu, just above $170. No order before Oracle (Mon Dec 14). Wed Dec 16: if VRT closes at or below $170, red team, then BUY up to 3 at $168.",
+   "trigger": "WAIT. Closed $172.29 Fri, above $170. No order before Oracle (Mon Dec 14). Wed Dec 16: if VRT closes at or below $170, red team, then BUY up to 3 at $168.",
    "story": "Sales +61% (organic +55%), guide raised. But services grew only 18% organic and orders data stopped, so OpenAI demand risk cannot be checked."
   },
   {
@@ -189,19 +189,11 @@
    "story": "Cloud backlog still grows 26%, but cloud margin fell three quarters in a row. About 22x 2027 earnings: fair, not cheap."
   },
   {
-   "ticker": "CEG",
-   "call": "wait",
-   "why": "mixed",
-   "name": "Constellation Energy",
-   "trigger": "WAIT. No order. Reconsider after Q4 results (Feb 2027, not confirmed) only if the 2027-28 guide keeps profit growth without the Calpine boost and debt falls; red team first.",
-   "story": "Q3 adjusted EPS $5.06 vs $3.04 a year ago and nuclear plants ran 97.2% of the time. Part of the growth comes from buying Calpine; debt rose to $23.4B."
-  },
-  {
    "ticker": "SIE",
    "call": "wait",
    "why": "mood",
    "name": "Siemens",
-   "trigger": "WAIT. No order before the ECB (Thu Dec 17). Then BUY 2 at EUR 250 only if SIE closes at or below EUR 255 on Dec 18 and stays above EUR 245.50; red team first.",
+   "trigger": "WAIT. No order before the ECB. If SIE closes between EUR 257 and 262 on Fri Dec 18, BUY 2 on Mon Dec 21 at EUR 256. Drop the plan below EUR 249.50.",
    "story": "The business is speeding up: revenue +10%, software +12%, orders +15%, guide not cut. About 24x next year's profit: wait for a lower entry."
   },
   {
@@ -211,16 +203,20 @@
    "name": "Deutsche Bank",
    "trigger": "WATCH. No buy. Reconsider after full-year results (Thu Jan 28, 2027) only if no fine or provision for the leak or Italy and the 2026 revenue goal above EUR 33bn is met.",
    "story": "Record profits: Q3 net EUR 1.9bn, CET1 14.0%. Investment Bank revenue flat and possible fines not quantified yet."
+  },
+  {
+   "ticker": "MET",
+   "call": "watch",
+   "why": "mixed",
+   "name": "MetLife",
+   "trigger": "WATCH. No buy now. Reconsider 2 sessions after Q4 results (Feb 2027) only if private-fund income stays near its $400M normal level and RIS earnings grow again.",
+   "story": "The drop is mood, but Q3 EPS leaned on about $720M of private-fund income vs $400M normal, and RIS earnings fell 6%. About 8.2x forward profit."
   }
  ],
  "agenda": [
   {
-   "date": "Sat 12",
-   "event": "US funding lapsed unless the Senate gave final passage"
-  },
-  {
    "date": "Mon 14",
-   "event": "Oracle results; Anthropic joins Russell indexes"
+   "event": "Oracle results after the close; Anthropic joins Russell indexes"
   },
   {
    "date": "Tue 15",
@@ -245,6 +241,10 @@
   {
    "date": "Tue 22",
    "event": "FDA decision on Mineralys (MLYS) lorundrostat"
+  },
+  {
+   "date": "Thu 24",
+   "event": "Amsterdam court ruling on Meta smart glasses sales"
   }
  ]
 }
