@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-14T19:51:00Z",
- "updatedLabel": "Mon 14 Dec, 23:20 Dubai",
+ "updatedAt": "2026-12-14T20:50:52Z",
+ "updatedLabel": "Tue 15 Dec, 00:25 Dubai",
  "regime": {
   "score": 35,
   "label": "Cautious",
   "summary": "S&P 500 7,066 after two losing weeks; futures about +0.3-0.4%. VIX about 23.7. Fed hiked Dec 9, ECB and BoE expected to hike Thu. Oracle results tonight after the close (options price about a 15% move) can swing all AI names, including Nvidia."
  },
- "brief": "US stocks are down about 0.6% to 1% this afternoon, with chips weaker before Oracle results tonight; Europe closed -0.23%. No buy, no lab trade, no rocket: hold Nvidia and Navan (stop $30.40), and mark Cerebras as sold.",
+ "brief": "US stocks are about 0.5% lower this afternoon before Oracle results tonight; Europe closed -0.23%. No buy, no lab trade, no rocket: hold Nvidia and Navan (stop $30.40), and mark Cerebras as sold.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,010",
-   "change": -0.8
+   "value": "7,023",
+   "change": -0.6
   },
   {
    "name": "Stoxx 600",
@@ -20,19 +20,19 @@
   },
   {
    "name": "VIX (fear)",
-   "value": "23.7",
-   "change": 1.85,
+   "value": "23.8",
+   "change": 2.1,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,695",
-   "change": -0.8
+   "value": "$3,665",
+   "change": -1.6
   },
   {
    "name": "Brent oil",
-   "value": "$84.9",
-   "change": 0.15
+   "value": "$85.0",
+   "change": 0.23
   },
   {
    "name": "US 10y",
@@ -127,7 +127,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Infineon \u00b7 Xetra",
-   "trigger": "WAIT. No order. Price is under EUR 44 but the report condition is not met. Reconsider after the Q1 report (early Feb 2027) only if cash flow tracks consensus.",
+   "trigger": "WAIT. No order. Price is above EUR 44. Reconsider after the Q1 report (early Feb 2027) only if cash flow tracks consensus and the price is at or below EUR 44.",
    "story": "Guides next year +22% on data-center power chips, but the cash flow guide is below hopes. Recent drops follow the chip selloff, not Infineon news."
   },
   {
