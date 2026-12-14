@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T21:51:55Z",
+ "updatedAt": "2026-12-14T05:51:08Z",
  "updatedLabel": "Sat 12 Dec, 01:45 Dubai",
  "regime": {
   "score": 32,
@@ -42,37 +42,43 @@
   }
  ],
  "todo": {
-  "date": "2026-12-11",
-  "focus": "No new buy. MSFT is WAIT: cancel the $440 limit. Check the Navan stop, sell Cerebras if held.",
+  "date": "2026-12-14",
+  "focus": "Oracle results tonight after the close. Sell Cerebras if still held. Hold Nvidia and Navan. No new buy.",
   "items": [
    {
-    "id": "t11rk",
+    "id": "t14op",
+    "time": "18:15",
+    "text": "Open the Radar: check the to-do and any overnight changes",
+    "done": false
+   },
+   {
+    "id": "t14cb",
     "time": "19:00",
-    "text": "Navan: limit likely filled ($32.70). Check the $30.40 stop is placed",
+    "text": "CBRS: stop broken Dec 8. If still held, sell after 19:00 Dubai (about $105 Fri)",
     "done": false
    },
    {
-    "id": "t11go",
+    "id": "t14nv",
     "time": null,
-    "text": "Alphabet: the $288 limit filled. Record the fill",
+    "text": "Nvidia: HOLD. No add, no sell before Oracle results tonight (after 01:00 Dubai)",
     "done": false
    },
    {
-    "id": "t11et",
+    "id": "t14nn",
     "time": null,
-    "text": "Eaton is WAIT: if the old $335 limit was still open, it filled Wed (low $324). Check the broker",
+    "text": "Navan rocket: keep the $30.40 stop and $39.80 take profit; sell by Fri Jan 8 close",
     "done": false
    },
    {
-    "id": "t11fx",
+    "id": "t14lb",
     "time": null,
-    "text": "Check the broker for old fills (FTNT, SPYM, SU, CFR, IFX) and cancel any open HOOD $71 order",
+    "text": "Lab rules: place a hard stop right after each buy",
     "done": false
    },
    {
-    "id": "t11msw",
+    "id": "t14nl",
     "time": null,
-    "text": "MSFT is WAIT: if the $440 limit was still open, it likely filled Fri (low about $435.70). Check the broker",
+    "text": "Lab: no new trade before Oracle results. Next look Tue Dec 15",
     "done": false
    }
   ]
