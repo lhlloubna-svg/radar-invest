@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-15T19:51:27Z",
- "updatedLabel": "Tue 15 Dec, 23:15 Dubai",
+ "updatedAt": "2026-12-15T21:51:19Z",
+ "updatedLabel": "Wed 16 Dec, 01:55 Dubai",
  "regime": {
-  "score": 36,
+  "score": 33,
   "label": "Cautious",
-  "summary": "S&P 500 about -0.4% at 13:00 ET after hot core PPI; VIX about 24.4. Europe about -1.2% before the ECB. Nvidia near its 52-week low. Retail sales Wed; ECB, Micron and Nike Thu."
+  "summary": "S&P 500 closed 6,893 (-1.3%), 11.8% below its Oct 6 record and below the Nov 20 low. VIX 25.3. Hot core PPI revived January hike bets. Retail sales Wed; ECB, BoE and Micron Thu; BoJ Fri."
  },
- "brief": "US stocks are slightly lower after hot core PPI while Oracle holds +11%; Europe closed about 1% lower, with Heidelberg Materials -7%. Nothing to do: no buy, no lab trade, hold Nvidia and Navan (stop $30.40 not hit).",
+ "brief": "US stocks closed lower (S&P 500 -1.3% to 6,893, below its Nov 20 low) after hot core PPI, and Nvidia made a new 52-week low; Europe closed about 1.2% lower. Nothing to do: SPYM touched its $81 line but stays WAIT until after the central bank decisions; hold Nvidia and Navan.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "6,957",
-   "change": -0.4
+   "value": "6,893",
+   "change": -1.3
   },
   {
    "name": "Stoxx 600",
@@ -20,23 +20,23 @@
   },
   {
    "name": "VIX (fear)",
-   "value": "24.4",
+   "value": "25.3",
    "change": null,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,725",
-   "change": 1.7
+   "value": "$3,704",
+   "change": 1.1
   },
   {
    "name": "Brent oil",
-   "value": "$83.3",
-   "change": null
+   "value": "$83.2",
+   "change": -1.9
   },
   {
    "name": "US 10y",
-   "value": "4.84%",
+   "value": "4.83%",
    "change": null,
    "invert": true
   }
@@ -60,19 +60,19 @@
    {
     "id": "t15nn",
     "time": null,
-    "text": "Navan $31.96 at 13:13 ET, about 5% above the $30.40 stop. Keep stop and $39.80 target; exit by Fri Jan 8",
+    "text": "Navan closed $31.75, low $30.93, above the $30.40 stop. Keep stop and target; exit Jan 8",
     "done": false
    },
    {
     "id": "t15nv",
     "time": null,
-    "text": "Nvidia: HOLD. New 52-week low ($119.76) on a China shipment pause. No add, no sell",
+    "text": "Nvidia: HOLD. Closed $119.22, new 52-week low. No add, no sell",
     "done": false
    },
    {
     "id": "t15ms",
     "time": null,
-    "text": "MSFT stays WAIT: Mon close $428.19, under $430. Next look after 3 closes above $440",
+    "text": "MSFT stays WAIT: closed $422.28, under $430. Next look after 3 closes above $440",
     "done": false
    },
    {
@@ -92,6 +92,12 @@
     "time": null,
     "text": "Lab rules: hard stop right after each buy",
     "done": false
+   },
+   {
+    "id": "t15spy",
+    "time": null,
+    "text": "SPYM closed $80.75 (under $81) but stays WAIT: no order before the Mon Dec 21 check",
+    "done": false
    }
   ]
  },
@@ -101,7 +107,7 @@
    "call": "buy",
    "why": "lab",
    "name": "ROCKET: Navan",
-   "trigger": "HOLD. Keep the hard stop at $30.40 and take profit $39.80; sell by Fri Jan 8 close. Price is about 5% above the stop: do not lower it. Do not add.",
+   "trigger": "HOLD. Keep the hard stop at $30.40 and take profit $39.80; sell by Fri Jan 8 close. Price is about 4% above the stop: do not lower it. Do not add.",
    "story": "A fast grower breaking out on a beat and raise. Buy only the first pullback that holds the old $30.88 high."
   },
   {
@@ -157,7 +163,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Microsoft",
-   "trigger": "WAIT. No order. Mon close $428.19 was below $430, so the Wed plan is off. Next look: 3 closes in a row above $440; red team first.",
+   "trigger": "WAIT. No order. Tue close $422.28, under $430. Next look: 3 closes in a row above $440; red team first.",
    "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower, near the 200-day average."
   },
   {
@@ -165,7 +171,7 @@
    "call": "wait",
    "why": "core",
    "name": "S&P 500 ETF (SPYM)",
-   "trigger": "WAIT. BUY only if SPYM closes at or below $81; red team first.",
+   "trigger": "WAIT. $81 was hit but the red team said wait. From the Mon Dec 21 close: BUY 7 at the lower of $80.70 and the close, only if the S&P 500 closed above 6,910 twice, no new Nvidia low, VIX under 30.",
    "story": "The 500 biggest US companies for 0.02% a year. About 3.5% below its high after a -3% month."
   },
   {
@@ -189,7 +195,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "EssilorLuxottica \u00b7 Paris",
-   "trigger": "WAIT. No buy now. BUY only if the Amsterdam court does not ban Meta glasses sales by Dec 24 and the stock closes at or below EUR 160 after that. Tue: about EUR 168.",
+   "trigger": "WAIT. No buy now. BUY only if the Amsterdam court does not ban Meta glasses sales by Dec 24 and the stock closes at or below EUR 160 after that. Mon close: EUR 170.15.",
    "story": "Revenue +7.2%, but core lens wholesale grew only +3.4% and wearables slowed. About 30x 2026 earnings."
   },
   {
@@ -197,7 +203,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Vertiv",
-   "trigger": "WAIT. No buy plan above $170. Reconsider Wed Dec 16: if VRT closes at or below $170, red team first, then BUY up to 3 at $168.",
+   "trigger": "WAIT. Tue close $168.22, under $170, but the check is Wed's close. Wed Dec 16: if VRT closes at or below $170, red team first, then BUY up to 3 at $168.",
    "story": "Sales +61% (organic +55%), guide raised. But services grew only 18% organic and orders data stopped, so OpenAI demand risk cannot be checked."
   },
   {
@@ -227,10 +233,6 @@
  ],
  "agenda": [
   {
-   "date": "Tue 15",
-   "event": "Fed speakers Bowman and Williams; BP strategy update; Heico results"
-  },
-  {
    "date": "Wed 16",
    "event": "US retail sales; Jabil and Lennar results; Vertiv re-check"
   },
@@ -244,7 +246,7 @@
   },
   {
    "date": "Mon 21",
-   "event": "Anthropic enters the Nasdaq-100"
+   "event": "Anthropic enters the Nasdaq-100; SPYM buy check"
   },
   {
    "date": "Tue 22",
@@ -257,6 +259,10 @@
   {
    "date": "Tue 5 Jan",
    "event": "Comment deadline on the US Section 301 tariff plan"
+  },
+  {
+   "date": "Tue 19 Jan",
+   "event": "Goldman Sachs Q4 results; Netflix Q4 (not confirmed)"
   }
  ]
 }
