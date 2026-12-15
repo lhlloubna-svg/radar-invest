@@ -1,42 +1,42 @@
 {
- "updatedAt": "2026-12-15T14:51:24Z",
- "updatedLabel": "Tue 15 Dec, 19:05 Dubai",
+ "updatedAt": "2026-12-15T19:51:27Z",
+ "updatedLabel": "Tue 15 Dec, 23:15 Dubai",
  "regime": {
-  "score": 40,
+  "score": 36,
   "label": "Cautious",
-  "summary": "S&P 500 closed Mon about 6,985 (-1.2%); futures about +0.7% Tue. PPI headline -0.1% in Nov, but the measure without food, energy and trade rose 0.4%. VIX about 23.6. ECB expected to hike Thu; Micron and Nike report Thu after the close."
+  "summary": "S&P 500 about -0.4% at 13:00 ET after hot core PPI; VIX about 24.4. Europe about -1.2% before the ECB. Nvidia near its 52-week low. Retail sales Wed; ECB, Micron and Nike Thu."
  },
- "brief": "US futures are up about 0.7% as Oracle and Cloudflare jump on news, but core producer prices came in hot. No buy and no lab trade today: both gap-up trades failed the red team, and every long idea stays on WAIT.",
+ "brief": "US stocks are slightly lower after hot core PPI while Oracle holds +11%; Europe closed about 1% lower, with Heidelberg Materials -7%. Nothing to do: no buy, no lab trade, hold Nvidia and Navan (stop $30.40 not hit).",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "6,985",
-   "change": -1.16
+   "value": "6,957",
+   "change": -0.4
   },
   {
    "name": "Stoxx 600",
-   "value": "638.5",
-   "change": -0.6
+   "value": "634.7",
+   "change": -1.2
   },
   {
    "name": "VIX (fear)",
-   "value": "23.6",
-   "change": -4,
+   "value": "24.4",
+   "change": null,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,715",
-   "change": 0.4
+   "value": "$3,725",
+   "change": 1.7
   },
   {
    "name": "Brent oil",
-   "value": "$84.0",
-   "change": -1
+   "value": "$83.3",
+   "change": null
   },
   {
    "name": "US 10y",
-   "value": "4.87%",
+   "value": "4.84%",
    "change": null,
    "invert": true
   }
@@ -60,13 +60,13 @@
    {
     "id": "t15nn",
     "time": null,
-    "text": "Navan: about 2.3% above the $30.40 stop. Keep stop and $39.80 target; exit by Fri Jan 8",
+    "text": "Navan $31.96 at 13:13 ET, about 5% above the $30.40 stop. Keep stop and $39.80 target; exit by Fri Jan 8",
     "done": false
    },
    {
     "id": "t15nv",
     "time": null,
-    "text": "Nvidia: HOLD. New 52-week closing low ($123.62), no business news. No add, no sell",
+    "text": "Nvidia: HOLD. New 52-week low ($119.76) on a China shipment pause. No add, no sell",
     "done": false
    },
    {
@@ -101,15 +101,23 @@
    "call": "buy",
    "why": "lab",
    "name": "ROCKET: Navan",
-   "trigger": "HOLD. Keep the hard stop at $30.40 and take profit $39.80; sell by Fri Jan 8 close. Price is only about 2.3% above the stop: do not lower it. Do not add.",
+   "trigger": "HOLD. Keep the hard stop at $30.40 and take profit $39.80; sell by Fri Jan 8 close. Price is about 5% above the stop: do not lower it. Do not add.",
    "story": "A fast grower breaking out on a beat and raise. Buy only the first pullback that holds the old $30.88 high."
+  },
+  {
+   "ticker": "NVDA",
+   "call": "hold",
+   "why": "mixed",
+   "name": "Nvidia",
+   "trigger": "HOLD. No add, no sell. Re-check after the Q4 report (late Feb 2027): if receivables keep rising faster than sales, red team first.",
+   "story": "New 52-week low after pausing some China chip shipments. Long payment terms point to weaker cash collection; China was already outside the Q4 guide."
   },
   {
    "ticker": "CFR",
    "call": "wait",
    "why": "mixed",
    "name": "Richemont (Cartier) \u00b7 Zurich",
-   "trigger": "WAIT. After the US tariff deadline (Jan 5): BUY only if CFR closes at or below CHF 170, no new US tariff on Swiss goods, and Hermes closes above EUR 1,228 (Mon EUR 1,224).",
+   "trigger": "WAIT. After the US tariff deadline (Jan 5): BUY only if CFR closes at or below CHF 170, no new US tariff on Swiss goods, and Hermes closes above EUR 1,228 (Tue EUR 1,199.50).",
    "story": "Net profit +39% while luxury peers grow 1-2%. Q2 slowed to +13%; analyst average target about CHF 210."
   },
   {
@@ -166,7 +174,7 @@
    "why": "mixed",
    "name": "Schneider Electric \u00b7 Paris",
    "trigger": "WAIT. No order before the ECB (Thu Dec 17). BUY only if SU closes at or below EUR 224 on Dec 18 and Dec 21 and holds above EUR 216.65; red team first.",
-   "story": "Organic growth +16.9%, guidance raised. Fell on the PTC deal financing, not slower demand."
+   "story": "Organic growth +16.9%, guidance raised. Fell on the PTC deal financing and a Barclays downgrade, not slower demand."
   },
   {
    "ticker": "TSM",
@@ -181,7 +189,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "EssilorLuxottica \u00b7 Paris",
-   "trigger": "WAIT. No buy now. BUY only if the Amsterdam court does not ban Meta glasses sales by Dec 24 and the stock closes at or below EUR 160 after that. Mon: EUR 170.15.",
+   "trigger": "WAIT. No buy now. BUY only if the Amsterdam court does not ban Meta glasses sales by Dec 24 and the stock closes at or below EUR 160 after that. Tue: about EUR 168.",
    "story": "Revenue +7.2%, but core lens wholesale grew only +3.4% and wearables slowed. About 30x 2026 earnings."
   },
   {
@@ -205,7 +213,7 @@
    "call": "wait",
    "why": "mood",
    "name": "Siemens",
-   "trigger": "WAIT. No order before the ECB. Read Fri Dec 18 restated figures; if SIE closes between EUR 257 and 262, BUY 2 on Mon Dec 21 at EUR 256. Drop below EUR 249.50.",
+   "trigger": "WAIT. No order before the ECB. Read Fri Dec 18 restated figures; if SIE closes between EUR 257 and 262, BUY 2 on Mon Dec 21 at EUR 256. Drop below EUR 249.50 (Tue EUR 252).",
    "story": "Comparable revenue +8%, Q4 revenue +11%, orders +25% and the FY27 guide not cut. About 24x next year's profit: fair, not cheap."
   },
   {
@@ -213,16 +221,8 @@
    "call": "watch",
    "why": "business",
    "name": "Oil majors (Shell, BP, TotalEnergies)",
-   "trigger": "WATCH. No buy. BP dividend and buyback details not yet confirmed. Reconsider after the ECB (Thu Dec 17) only if Brent holds above $80; red team first.",
+   "trigger": "WATCH. No buy. BP plan: no buyback before about end-2027. Reconsider after the ECB (Thu Dec 17) only if Brent holds above $80; red team first.",
    "story": "Cheaper oil cuts these companies' profits directly, so this is not a mood drop. Airlines gain from lower fuel costs."
-  },
-  {
-   "ticker": "NET",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Cloudflare",
-   "trigger": "WATCH. No buy: about 178x next year's profit. Reconsider 2 sessions after Q4 results (Feb 2027) only if backlog grows as fast as revenue; red team first.",
-   "story": "Q3 revenue +39% to $782.5M, but the rebound rests on one big client and about $2.3B of extra capex. Very expensive, not a long-term buy."
   }
  ],
  "agenda": [
