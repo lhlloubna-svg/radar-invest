@@ -1,42 +1,42 @@
 {
- "updatedAt": "2026-12-16T14:51:19Z",
- "updatedLabel": "Wed 16 Dec, 19:20 Dubai",
+ "updatedAt": "2026-12-16T18:51:04Z",
+ "updatedLabel": "Wed 16 Dec, 22:40 Dubai",
  "regime": {
   "score": 36,
   "label": "Cautious",
-  "summary": "S&P 500 closed 6,893 Tue (-1.3%), 11.8% below its Oct 6 record. Futures +0.5% Wed on a chip rebound. Retail sales flat as expected but the control group +0.7% vs +0.4%, which keeps January hike bets alive. VIX 25.4. ECB, BoE and Micron Thu."
+  "summary": "S&P 500 about +0.6% at 6,938 after its lowest close since April on Tue. VIX about 24, 10-year about 4.9%, gold -2%, Brent +3.7%. Markets price about 80% odds of a January Fed hike. ECB and BoE decisions, Micron results and Lutnick's Senate hearing come Thu."
  },
- "brief": "Stocks try to bounce after Tuesday's -1.3% (futures up about 0.5% on a chip rebound), but VIX is 25 and Fed hike bets stay alive after firm retail sales. No buy and no lab trade today: hold Nvidia and Navan, and add Brunello Cucinelli to the WAIT list (hacker headline, business intact).",
+ "brief": "US stocks are up about 0.6% with chips leading, after Europe closed lower before Thursday's ECB decision. No buy and no lab trade today: hold Nvidia and Navan, and check Vertiv only at tonight's close.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "6,893",
-   "change": -1.3
+   "value": "6,938",
+   "change": 0.64
   },
   {
    "name": "Stoxx 600",
-   "value": "631.2",
-   "change": -0.55
+   "value": "629.2",
+   "change": -0.86
   },
   {
    "name": "VIX (fear)",
-   "value": "25.4",
-   "change": null,
+   "value": "24.1",
+   "change": -1.3,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,682",
-   "change": -0.6
+   "value": "$3,617",
+   "change": -2.2
   },
   {
    "name": "Brent oil",
-   "value": "$84.0",
-   "change": 1.0
+   "value": "$86.2",
+   "change": 3.7
   },
   {
    "name": "US 10y",
-   "value": "4.85%",
+   "value": "4.90%",
    "change": null,
    "invert": true
   }
@@ -54,7 +54,7 @@
    {
     "id": "t16lab",
     "time": "19:00",
-    "text": "Lab: no trade today, no rocket (Jabil and Caterpillar failed the checks)",
+    "text": "Lab: no trade, no rocket today (AMD, Jabil, Ciena, Vertiv checked and rejected)",
     "done": false
    },
    {
@@ -84,7 +84,7 @@
    {
     "id": "t16vrt",
     "time": null,
-    "text": "Vertiv: no order now. Checked at tonight's close: plan only if it closes at or below $170",
+    "text": "Vertiv: no order (about $180 at 20:37 Dubai). Plan only if it closes at or below $170 tonight",
     "done": false
    },
    {
@@ -96,7 +96,7 @@
    {
     "id": "t16el",
     "time": null,
-    "text": "EssilorLuxottica about EUR 158 (-4.5%): still WAIT until the Amsterdam ruling (by Dec 24)",
+    "text": "EssilorLuxottica closed about EUR 160.40 (-3.1%): still WAIT until the Amsterdam ruling (by Dec 24)",
     "done": false
    },
    {
@@ -193,7 +193,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "EssilorLuxottica \u00b7 Paris",
-   "trigger": "WAIT. No buy now, even near EUR 158. BUY only if the Amsterdam court does not ban Meta glasses sales (ruling by Dec 24) and the stock then closes at or below EUR 160; red team first.",
+   "trigger": "WAIT. No buy now, even near EUR 160. BUY only if the Amsterdam court does not ban Meta glasses sales (ruling by Dec 24) and the stock then closes at or below EUR 160; red team first.",
    "story": "Revenue +7.2%, but core lens wholesale grew only +3.4% and wearables slowed. About 30x 2026 earnings."
   },
   {
@@ -201,7 +201,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Vertiv",
-   "trigger": "WAIT. Tue close $168.22, but the check is Wed's close. Wed Dec 16: if VRT closes at or below $170, red team first, then BUY up to 3 at $168.",
+   "trigger": "WAIT. About $180 Wed, well above the $170 line. Only if VRT closes at or below $170 tonight: red team first, then BUY up to 3 at $168.",
    "story": "Sales +61% (organic +55%), guide raised. But services grew only 18% organic and orders data stopped, so OpenAI demand risk cannot be checked."
   },
   {
@@ -229,12 +229,12 @@
    "story": "Group orders +22%, but core Digital Industries only +14%. About 24x the FY27 profit guide, above its 5-year average of about 18x."
   },
   {
-   "ticker": "SHEL",
+   "ticker": "MC",
    "call": "watch",
    "why": "business",
-   "name": "Oil majors (Shell, BP, TotalEnergies)",
-   "trigger": "WATCH. No buy. BP: no buyback before about end-2027. Reconsider after the ECB (Thu Dec 17) only if Brent closes above $85 two sessions in a row; red team first.",
-   "story": "Cheaper oil cuts these companies' profits directly, so this is not a mood drop. Airlines gain from lower fuel costs."
+   "name": "Luxury (LVMH, Hermes, Kering)",
+   "trigger": "WATCH. No buy in luxury. LVMH: only after full-year results (late Jan) if Fashion & Leather Goods is flat or growing. Hermes: only after Feb 12 if its margin stays at or above 40%.",
+   "story": "Not a mood drop: LVMH Fashion & Leather Goods fell 5% organic in Q3 and Gucci fell 6%. Hermes still grows, but its margin may slip."
   }
  ],
  "agenda": [
