@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-15T21:51:19Z",
- "updatedLabel": "Wed 16 Dec, 01:55 Dubai",
+ "updatedAt": "2026-12-16T14:51:19Z",
+ "updatedLabel": "Wed 16 Dec, 19:20 Dubai",
  "regime": {
-  "score": 33,
+  "score": 36,
   "label": "Cautious",
-  "summary": "S&P 500 closed 6,893 (-1.3%), 11.8% below its Oct 6 record and below the Nov 20 low. VIX 25.3. Hot core PPI revived January hike bets. Retail sales Wed; ECB, BoE and Micron Thu; BoJ Fri."
+  "summary": "S&P 500 closed 6,893 Tue (-1.3%), 11.8% below its Oct 6 record. Futures +0.5% Wed on a chip rebound. Retail sales flat as expected but the control group +0.7% vs +0.4%, which keeps January hike bets alive. VIX 25.4. ECB, BoE and Micron Thu."
  },
- "brief": "US stocks closed lower (S&P 500 -1.3% to 6,893, below its Nov 20 low) after hot core PPI, and Nvidia made a new 52-week low; Europe closed about 1.2% lower. Nothing to do: SPYM touched its $81 line but stays WAIT until after the central bank decisions; hold Nvidia and Navan.",
+ "brief": "Stocks try to bounce after Tuesday's -1.3% (futures up about 0.5% on a chip rebound), but VIX is 25 and Fed hike bets stay alive after firm retail sales. No buy and no lab trade today: hold Nvidia and Navan, and add Brunello Cucinelli to the WAIT list (hacker headline, business intact).",
  "pulse": [
   {
    "name": "S&P 500",
@@ -15,88 +15,94 @@
   },
   {
    "name": "Stoxx 600",
-   "value": "634.7",
-   "change": -1.2
+   "value": "631.2",
+   "change": -0.55
   },
   {
    "name": "VIX (fear)",
-   "value": "25.3",
+   "value": "25.4",
    "change": null,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,704",
-   "change": 1.1
+   "value": "$3,682",
+   "change": -0.6
   },
   {
    "name": "Brent oil",
-   "value": "$83.2",
-   "change": -1.9
+   "value": "$84.0",
+   "change": 1.0
   },
   {
    "name": "US 10y",
-   "value": "4.83%",
+   "value": "4.85%",
    "change": null,
    "invert": true
   }
  ],
  "todo": {
-  "date": "2026-12-15",
-  "focus": "No buy, no lab trade. Hold Nvidia and Navan. Check old orders for fills.",
+  "date": "2026-12-16",
+  "focus": "No buy, no lab trade. New WAIT: Brunello Cucinelli. Hold Nvidia and Navan.",
   "items": [
    {
-    "id": "t15op",
+    "id": "t16op",
     "time": "18:15",
     "text": "Open the Radar: check the to-do and any overnight changes",
     "done": false
    },
    {
-    "id": "t15nl",
+    "id": "t16lab",
     "time": "19:00",
-    "text": "Lab: no trade today (Oracle and Cloudflare gap-ups failed the red team, no rocket)",
+    "text": "Lab: no trade today, no rocket (Jabil and Caterpillar failed the checks)",
     "done": false
    },
    {
-    "id": "t15nn",
-    "time": null,
-    "text": "Navan closed $31.75, low $30.93, above the $30.40 stop. Keep stop and target; exit Jan 8",
-    "done": false
-   },
-   {
-    "id": "t15nv",
-    "time": null,
-    "text": "Nvidia: HOLD. Closed $119.22, new 52-week low. No add, no sell",
-    "done": false
-   },
-   {
-    "id": "t15ms",
-    "time": null,
-    "text": "MSFT stays WAIT: closed $422.28, under $430. Next look after 3 closes above $440",
-    "done": false
-   },
-   {
-    "id": "t15pos",
+    "id": "t16pos",
     "time": null,
     "text": "Update the Radar with any filled orders (NAVN, GOOGL); mark CBRS sold",
     "done": false
    },
    {
-    "id": "t15wio",
+    "id": "t16wio",
     "time": null,
     "text": "Check old limit orders for fills (ETN, MSFT, FTNT, SPYM, SU, CFR, IFX); cancel any HOOD $71",
     "done": false
    },
    {
-    "id": "t15lb",
+    "id": "t16nav",
     "time": null,
-    "text": "Lab rules: hard stop right after each buy",
+    "text": "Navan: HOLD. Keep stop $30.40 and take profit $39.80; sell by Fri Jan 8 close",
     "done": false
    },
    {
-    "id": "t15spy",
+    "id": "t16nv",
     "time": null,
-    "text": "SPYM closed $80.75 (under $81) but stays WAIT: no order before the Mon Dec 21 check",
+    "text": "Nvidia: HOLD. Micron reports Thu after the close: do not panic sell",
+    "done": false
+   },
+   {
+    "id": "t16vrt",
+    "time": null,
+    "text": "Vertiv: no order now. Checked at tonight's close: plan only if it closes at or below $170",
+    "done": false
+   },
+   {
+    "id": "t16sie",
+    "time": null,
+    "text": "Siemens changed to WATCH: no Dec 21 buy, cancel any SIE order if placed",
+    "done": false
+   },
+   {
+    "id": "t16el",
+    "time": null,
+    "text": "EssilorLuxottica about EUR 158 (-4.5%): still WAIT until the Amsterdam ruling (by Dec 24)",
+    "done": false
+   },
+   {
+    "id": "t16ecb",
+    "time": null,
+    "text": "No European order before the ECB decision Thu Dec 17",
     "done": false
    }
   ]
@@ -111,19 +117,11 @@
    "story": "A fast grower breaking out on a beat and raise. Buy only the first pullback that holds the old $30.88 high."
   },
   {
-   "ticker": "NVDA",
-   "call": "hold",
-   "why": "mixed",
-   "name": "Nvidia",
-   "trigger": "HOLD. No add, no sell. Re-check after the Q4 report (late Feb 2027): if receivables keep rising faster than sales, red team first.",
-   "story": "New 52-week low after pausing some China chip shipments. Long payment terms point to weaker cash collection; China was already outside the Q4 guide."
-  },
-  {
    "ticker": "CFR",
    "call": "wait",
    "why": "mixed",
    "name": "Richemont (Cartier) \u00b7 Zurich",
-   "trigger": "WAIT. After the US tariff deadline (Jan 5): BUY only if CFR closes at or below CHF 170, no new US tariff on Swiss goods, and Hermes closes above EUR 1,228 (Tue EUR 1,199.50).",
+   "trigger": "WAIT. Hermes and LVMH made new lows. After the US tariff deadline (Jan 5): BUY only if CFR closes at or below CHF 170, no new US tariff on Swiss goods, and Hermes closes above EUR 1,228.",
    "story": "Net profit +39% while luxury peers grow 1-2%. Q2 slowed to +13%; analyst average target about CHF 210."
   },
   {
@@ -131,7 +129,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Eaton",
-   "trigger": "WAIT. No new order. After the Texas PUCT meeting Dec 17: if no new grid hookup limit and ETN closes above $320, red team, then BUY 1 at least 3% under the close.",
+   "trigger": "WAIT. No new order. After the Texas PUCT meeting Thu Dec 17: if no new grid hookup limit and ETN closes above $320, red team, then BUY 1 at least 3% under the close.",
    "story": "Sales +28% (organic +19%), full-year guide raised. About 29% below its high at about 22x next year's profit, under its 5-year average."
   },
   {
@@ -163,7 +161,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Microsoft",
-   "trigger": "WAIT. No order. Tue close $422.28, under $430. Next look: 3 closes in a row above $440; red team first.",
+   "trigger": "WAIT. No order. Next look: 3 closes in a row above $440; red team first.",
    "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower, near the 200-day average."
   },
   {
@@ -180,7 +178,7 @@
    "why": "mixed",
    "name": "Schneider Electric \u00b7 Paris",
    "trigger": "WAIT. No order before the ECB (Thu Dec 17). BUY only if SU closes at or below EUR 224 on Dec 18 and Dec 21 and holds above EUR 216.65; red team first.",
-   "story": "Organic growth +16.9%, guidance raised. Fell on the PTC deal financing and a Barclays downgrade, not slower demand."
+   "story": "Organic growth +16.9%, guidance raised. Fell on the PTC deal financing, not slower demand."
   },
   {
    "ticker": "TSM",
@@ -195,7 +193,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "EssilorLuxottica \u00b7 Paris",
-   "trigger": "WAIT. No buy now. BUY only if the Amsterdam court does not ban Meta glasses sales by Dec 24 and the stock closes at or below EUR 160 after that. Mon close: EUR 170.15.",
+   "trigger": "WAIT. No buy now, even near EUR 158. BUY only if the Amsterdam court does not ban Meta glasses sales (ruling by Dec 24) and the stock then closes at or below EUR 160; red team first.",
    "story": "Revenue +7.2%, but core lens wholesale grew only +3.4% and wearables slowed. About 30x 2026 earnings."
   },
   {
@@ -203,7 +201,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Vertiv",
-   "trigger": "WAIT. Tue close $168.22, under $170, but the check is Wed's close. Wed Dec 16: if VRT closes at or below $170, red team first, then BUY up to 3 at $168.",
+   "trigger": "WAIT. Tue close $168.22, but the check is Wed's close. Wed Dec 16: if VRT closes at or below $170, red team first, then BUY up to 3 at $168.",
    "story": "Sales +61% (organic +55%), guide raised. But services grew only 18% organic and orders data stopped, so OpenAI demand risk cannot be checked."
   },
   {
@@ -215,19 +213,27 @@
    "story": "Cloud backlog still grows 26%, but cloud margin fell three quarters in a row. About 22x 2027 earnings: fair, not cheap."
   },
   {
-   "ticker": "SIE",
+   "ticker": "BC",
    "call": "wait",
    "why": "mood",
+   "name": "Brunello Cucinelli \u00b7 Milan",
+   "trigger": "WAIT. No buy now. Mon Jan 11 (2026 sales): BUY up to 7 only if Q4 growth is at least +12% at constant currency and the stock holds above EUR 69.02; red team first.",
+   "story": "Down about 7% on a hacker claim; stores and systems not hit. Q3 sales +13.5%, 2026 guide raised to about +12%."
+  },
+  {
+   "ticker": "SIE",
+   "call": "watch",
+   "why": "mixed",
    "name": "Siemens",
-   "trigger": "WAIT. No order before the ECB. Read Fri Dec 18 restated figures; if SIE closes between EUR 257 and 262, BUY 2 on Mon Dec 21 at EUR 256. Drop below EUR 249.50 (Tue EUR 252).",
-   "story": "Comparable revenue +8%, Q4 revenue +11%, orders +25% and the FY27 guide not cut. About 24x next year's profit: fair, not cheap."
+   "trigger": "WATCH. No order; the Dec 21 buy plan is cancelled. Reconsider 2 sessions after the Fri Dec 18 restated figures, only if SIE closes above EUR 262 twice; red team first.",
+   "story": "Group orders +22%, but core Digital Industries only +14%. About 24x the FY27 profit guide, above its 5-year average of about 18x."
   },
   {
    "ticker": "SHEL",
    "call": "watch",
    "why": "business",
    "name": "Oil majors (Shell, BP, TotalEnergies)",
-   "trigger": "WATCH. No buy. BP plan: no buyback before about end-2027. Reconsider after the ECB (Thu Dec 17) only if Brent holds above $80; red team first.",
+   "trigger": "WATCH. No buy. BP: no buyback before about end-2027. Reconsider after the ECB (Thu Dec 17) only if Brent closes above $85 two sessions in a row; red team first.",
    "story": "Cheaper oil cuts these companies' profits directly, so this is not a mood drop. Airlines gain from lower fuel costs."
   }
  ],
@@ -242,7 +248,7 @@
   },
   {
    "date": "Fri 18",
-   "event": "Siemens restated figures and trigger check; BoJ; NDAA and MATCH chip curbs vote"
+   "event": "Siemens restated figures; BoJ; NDAA and MATCH chip curbs vote"
   },
   {
    "date": "Mon 21",
@@ -250,7 +256,7 @@
   },
   {
    "date": "Tue 22",
-   "event": "FDA decision on Mineralys (MLYS) lorundrostat"
+   "event": "FDA decision on Mineralys (MLYS) lorundrostat; Paychex results"
   },
   {
    "date": "Thu 24",
@@ -261,8 +267,8 @@
    "event": "Comment deadline on the US Section 301 tariff plan"
   },
   {
-   "date": "Tue 19 Jan",
-   "event": "Goldman Sachs Q4 results; Netflix Q4 (not confirmed)"
+   "date": "Mon 11 Jan",
+   "event": "Brunello Cucinelli preliminary 2026 sales"
   }
  ]
 }
