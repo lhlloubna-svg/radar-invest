@@ -1,38 +1,38 @@
 {
- "updatedAt": "2026-12-16T20:51:22Z",
- "updatedLabel": "Thu 17 Dec, 00:20 Dubai",
+ "updatedAt": "2026-12-17T14:51:32Z",
+ "updatedLabel": "Thu 17 Dec, 18:55 Dubai",
  "regime": {
-  "score": 38,
+  "score": 45,
   "label": "Cautious",
-  "summary": "S&P 500 about +1.3% at 6,981 after its lowest close since April on Tue. VIX about 23.4, 10-year 4.90%. Markets price about 83% odds of a January Fed hike. ECB and BoE decisions, Micron and Nike results and Lutnick's Senate hearing come Thu."
+  "summary": "S&P 500 closed 6,974 Wed (+1.2%) and futures are about +1.3%. VIX about 22 (not confirmed), 10-year about 4.9%. Jobless claims 181K (strong) but the Philly Fed fell to 2.3. Lutnick's Senate interview on Nvidia and China, and Micron and Nike results after the close, can swing chips tonight."
  },
- "brief": "US stocks hold a rally of about +1.3%, led by chips, after Europe closed 0.9% lower before Thursday's ECB decision. No buy and no lab trade: hold Nvidia and Navan, and only look at Vertiv if it closes at or below $170 (it trades near $181).",
+ "brief": "Stocks open higher for a second day, led by chips on a report that Anthropic is in talks for $17B of debt to buy Nvidia chips; the ECB hiked to 2.75% and the BoE held. No buy, no lab trade and no rocket today: hold Nvidia and Navan, and do not chase Accenture's +7% jump.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "6,981",
-   "change": 1.27
+   "value": "6,974",
+   "change": 1.17
   },
   {
    "name": "Stoxx 600",
-   "value": "629.0",
-   "change": -0.9
+   "value": "634",
+   "change": 0.75
   },
   {
    "name": "VIX (fear)",
-   "value": "23.4",
-   "change": -7.8,
+   "value": "22.1",
+   "change": -7.0,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,618",
-   "change": -2.4
+   "value": "$3,683",
+   "change": 0.7
   },
   {
    "name": "Brent oil",
-   "value": "$85.7",
-   "change": 3.0
+   "value": "$87.6",
+   "change": 1.4
   },
   {
    "name": "US 10y",
@@ -42,61 +42,67 @@
   }
  ],
  "todo": {
-  "date": "2026-12-16",
-  "focus": "No buy, no lab trade. New WAIT: Brunello Cucinelli. Hold Nvidia and Navan.",
+  "date": "2026-12-17",
+  "focus": "No buy, no lab trade, no rocket. Hold Nvidia and Navan; Eaton needs the Texas PUCT first.",
   "items": [
    {
-    "id": "t16lab",
+    "id": "t17nv",
+    "time": "18:30",
+    "text": "Nvidia: HOLD. Lutnick hearing today, Micron results 01:05 Dubai: do not panic sell, do not add",
+    "done": false
+   },
+   {
+    "id": "t17lab",
     "time": "19:00",
-    "text": "Lab: no trade, no rocket today (AMD, Jabil, Ciena, Vertiv, STMicro checked and rejected)",
+    "text": "Lab: no trade, no rocket today (Nvidia swing killed, Accenture gap already priced)",
     "done": false
    },
    {
-    "id": "t16pos",
-    "time": null,
-    "text": "Update the Radar with any filled orders (NAVN, GOOGL); mark CBRS sold",
+    "id": "t17etn",
+    "time": "19:30",
+    "text": "Eaton: WAIT. No order tonight even above $320; buy only after a positive Texas PUCT outcome",
     "done": false
    },
    {
-    "id": "t16wio",
-    "time": null,
-    "text": "Check old limit orders for fills (ETN, MSFT, FTNT, SPYM, SU, CFR, IFX); cancel any HOOD $71",
-    "done": false
-   },
-   {
-    "id": "t16nav",
+    "id": "t17nav",
     "time": null,
     "text": "Navan: HOLD. Keep stop $30.40 and take profit $39.80; sell by Fri Jan 8 close",
     "done": false
    },
    {
-    "id": "t16nv",
+    "id": "t17pos",
     "time": null,
-    "text": "Nvidia: HOLD. Micron reports Thu after the close: do not panic sell",
+    "text": "Update the Radar with any filled orders (NAVN, GOOGL); mark CBRS sold",
     "done": false
    },
    {
-    "id": "t16vrt",
+    "id": "t17wio",
     "time": null,
-    "text": "Vertiv: no order (about $181 at 15:12 ET, low $174.78). Plan only if it closes at or below $170 tonight",
+    "text": "Check old limit orders for fills (ETN, MSFT, FTNT, SPYM, SU, CFR, IFX); cancel any HOOD $71",
     "done": false
    },
    {
-    "id": "t16sie",
+    "id": "t17sie",
     "time": null,
-    "text": "Siemens changed to WATCH: no Dec 21 buy, cancel any SIE order if placed",
+    "text": "Siemens is WATCH: cancel any SIE order if placed. Restated figures come out Fri",
     "done": false
    },
    {
-    "id": "t16el",
+    "id": "t17el",
     "time": null,
-    "text": "EssilorLuxottica closed about EUR 160.40 (-3.1%): still WAIT until the Amsterdam ruling (by Dec 24)",
+    "text": "EssilorLuxottica: still WAIT until the Amsterdam ruling (by Thu Dec 24). No order",
     "done": false
    },
    {
-    "id": "t16ecb",
+    "id": "bc1",
     "time": null,
-    "text": "No European order before the ECB decision Thu Dec 17",
+    "text": "Brunello Cucinelli changed from mood to mixed: no order now, Jan 11 check stays strict",
+    "done": false
+   },
+   {
+    "id": "su1",
+    "time": null,
+    "text": "Schneider Dec 18-21 buy plan cancelled (now WATCH): cancel any order if placed",
     "done": false
    }
   ]
@@ -123,7 +129,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Eaton",
-   "trigger": "WAIT. No new order. After the Texas PUCT meeting Thu Dec 17: if no new grid hookup limit and ETN closes above $320, red team, then BUY 1 at least 3% under the close.",
+   "trigger": "WAIT. No order tonight, even above $320. BUY 1 only after a clear positive Texas PUCT outcome on big new loads and two closes above $320; red team first.",
    "story": "Sales +28% (organic +19%), full-year guide raised. About 29% below its high at about 22x next year's profit, under its 5-year average."
   },
   {
@@ -139,7 +145,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Infineon \u00b7 Xetra",
-   "trigger": "WAIT. No order. Price is above EUR 44. Reconsider after the Q1 report (early Feb 2027) only if cash flow tracks consensus and the price is at or below EUR 44.",
+   "trigger": "WATCH. No order before the Q1 report (early Feb 2027). Then BUY only if revenue meets the guide, cash flow is on pace, and IFX closes at or below EUR 44; red team first.",
    "story": "Guides next year +22% on data-center power chips, but the cash flow guide is below hopes. Recent drops follow the chip selloff, not Infineon news."
   },
   {
@@ -171,7 +177,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Schneider Electric \u00b7 Paris",
-   "trigger": "WAIT. No order before the ECB (Thu Dec 17). BUY only if SU closes at or below EUR 224 on Dec 18 and Dec 21 and holds above EUR 216.65; red team first.",
+   "trigger": "WATCH. No order: the Dec 18-21 buy plan is cancelled. Reconsider 2 sessions after full-year results (Feb 2027) only if data-center orders still grow and the guide holds.",
    "story": "Organic growth +16.9%, guidance raised. Fell on the PTC deal financing, not slower demand."
   },
   {
@@ -187,39 +193,31 @@
    "call": "wait",
    "why": "mixed",
    "name": "EssilorLuxottica \u00b7 Paris",
-   "trigger": "WAIT. No buy now, even near EUR 160. BUY only if the Amsterdam court does not ban Meta glasses sales (ruling by Dec 24) and the stock then closes at or below EUR 160; red team first.",
+   "trigger": "WAIT. No buy now. BUY only if the Amsterdam court does not ban Meta glasses sales (ruling by Dec 24) and the stock then closes at or below EUR 160; red team first.",
    "story": "Revenue +7.2%, but core lens wholesale grew only +3.4% and wearables slowed. About 30x 2026 earnings."
-  },
-  {
-   "ticker": "VRT",
-   "call": "wait",
-   "why": "mixed",
-   "name": "Vertiv",
-   "trigger": "WAIT. About $181 at 15:12 ET (day low $174.78), well above the $170 line. Only if VRT closes at or below $170 tonight: red team first, then BUY up to 3 at $168.",
-   "story": "Sales +61% (organic +55%), guide raised. But services grew only 18% organic and orders data stopped, so OpenAI demand risk cannot be checked."
   },
   {
    "ticker": "SAP",
    "call": "wait",
    "why": "mixed",
    "name": "SAP",
-   "trigger": "WAIT. First buy only if SAP closes at or below EUR 170 on or after Mon Dec 28; red team first. Add more only if Q4 cloud backlog growth is at least 24%.",
+   "trigger": "WAIT. First buy only if SAP closes at or below EUR 170 on or after Mon Dec 28; red team first. Delay if Q4 cloud backlog growth is below 25%.",
    "story": "Cloud backlog still grows 26%, but cloud margin fell three quarters in a row. About 22x 2027 earnings: fair, not cheap."
   },
   {
    "ticker": "BC",
    "call": "wait",
-   "why": "mood",
+   "why": "mixed",
    "name": "Brunello Cucinelli \u00b7 Milan",
    "trigger": "WAIT. No buy now. Mon Jan 11 (2026 sales): BUY up to 7 only if Q4 growth is at least +12% at constant currency and the stock holds above EUR 69.02; red team first.",
-   "story": "Down about 7% on a hacker claim; stores and systems not hit. Q3 sales +13.5%, 2026 guide raised to about +12%."
+   "story": "Q3 sales +13.5% and the 2026 guide raised to about +12%. About 32x 2026 profit: cheap vs its history, not vs peers."
   },
   {
    "ticker": "SIE",
    "call": "watch",
    "why": "mixed",
    "name": "Siemens",
-   "trigger": "WATCH. No order; the Dec 21 buy plan is cancelled. Reconsider 2 sessions after the Fri Dec 18 restated figures, only if SIE closes above EUR 262 twice; red team first.",
+   "trigger": "WATCH. No order. Restated figures come Fri Dec 18. Reconsider 2 sessions later only if SIE closes above EUR 262 twice and core orders hold up; red team first.",
    "story": "Group orders +22%, but core Digital Industries only +14%. About 24x the FY27 profit guide, above its 5-year average of about 18x."
   },
   {
@@ -229,16 +227,24 @@
    "name": "Luxury (LVMH, Hermes, Kering)",
    "trigger": "WATCH. No buy in luxury. LVMH: only after full-year results (late Jan) if Fashion & Leather Goods is flat or growing. Hermes: only after Feb 12 if its margin stays at or above 40%.",
    "story": "Not a mood drop: LVMH Fashion & Leather Goods fell 5% organic in Q3 and Gucci fell 6%. Hermes still grows, but its margin may slip."
+  },
+  {
+   "ticker": "UNH",
+   "call": "watch",
+   "why": "mixed",
+   "name": "UnitedHealth",
+   "trigger": "WATCH. No buy. Reconsider 2 sessions after Q4 results (mid-January) only if the 2027 revenue guide holds and the CMS audit rule is final or softened; red team first.",
+   "story": "Profits are recovering, but sales growth is weak and a Medicare Advantage clawback would hit profit. Part real, part fear."
   }
  ],
  "agenda": [
   {
    "date": "Thu 17",
-   "event": "ECB and BoE decisions; Texas PUCT on big power loads; Micron, Nike results"
+   "event": "ECB hiked to 2.75%, BoE held; Texas PUCT on big power loads; Micron, Nike results"
   },
   {
    "date": "Thu 17",
-   "event": "Lutnick Senate hearing on chip exports"
+   "event": "Lutnick Senate interview on Nvidia chips and China"
   },
   {
    "date": "Fri 18",
