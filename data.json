@@ -1,42 +1,42 @@
 {
- "updatedAt": "2026-12-17T16:51:11Z",
- "updatedLabel": "Thu 17 Dec, 21:05 Dubai",
+ "updatedAt": "2026-12-17T20:51:31Z",
+ "updatedLabel": "Fri 18 Dec, 00:15 Dubai",
  "regime": {
-  "score": 55,
+  "score": 62,
   "label": "Neutral",
-  "summary": "S&P 500 about 7,122 (+2.1%) and VIX about 21 (-11%) at 10:15 ET (not cross-checked). Jobless claims 181K (strong), Philly Fed 2.3 (weak), housing permits lowest since 2020. The 10-year near 4.97% and Micron and Nike results tonight keep it from turning risk-on."
+  "summary": "S&P 500 about 7,166 (+2.8%) and VIX about 20.9 (-12%) at 12:31 ET (TheStreet, Yahoo). Stoxx 600 closed 636.48 (+1.2%). The 10-year at 4.97% and Micron results tonight keep it from turning fully risk-on."
  },
- "brief": "Chips lead a broad rally: S&P 500 about +2.1% and Nvidia about +9% after Lutnick defended overseas chip sales and on the Anthropic chip-deal report. Still no buy, no lab trade and no rocket today: hold Nvidia and Navan, and let Micron's results tonight (01:05 Dubai) speak first.",
+ "brief": "The rally grows into the last hour: S&P 500 about +3.2%, VIX near 20, Nvidia about +12%. No buy and no lab trade: hold Nvidia and Navan, keep Eaton on WAIT (Texas vote outcome not found), and let Micron and Nike speak at 01:05 Dubai.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,122",
-   "change": 2.13
+   "value": "7,194",
+   "change": 3.15
   },
   {
    "name": "Stoxx 600",
-   "value": "634",
-   "change": 0.75
+   "value": "636",
+   "change": 1.18
   },
   {
    "name": "VIX (fear)",
-   "value": "21.2",
-   "change": -10.7,
+   "value": "20.3",
+   "change": -14.8,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,688",
-   "change": 1.4
+   "value": "$3,731",
+   "change": 2.5
   },
   {
    "name": "Brent oil",
-   "value": "$87.6",
-   "change": 1.6
+   "value": "$89.4",
+   "change": 3.7
   },
   {
    "name": "US 10y",
-   "value": "4.97%",
+   "value": "4.98%",
    "change": null,
    "invert": true
   }
@@ -48,19 +48,19 @@
    {
     "id": "t17nv",
     "time": "18:30",
-    "text": "Nvidia: HOLD. Lutnick hearing today, Micron results 01:05 Dubai: do not panic sell, do not add",
+    "text": "Nvidia: HOLD. Up about 12% after the Lutnick hearing; Micron at 01:05 Dubai: no add, no panic sell",
     "done": false
    },
    {
     "id": "t17lab",
     "time": "19:00",
-    "text": "Lab: no trade, no rocket today (Nvidia swing killed, Accenture gap already priced)",
+    "text": "Lab: no trade, no rocket today (CarMax price not confirmed, Nvidia and Moderna already ran)",
     "done": false
    },
    {
     "id": "t17etn",
     "time": "19:30",
-    "text": "Eaton: WAIT. No order tonight even above $320; buy only after a positive Texas PUCT outcome",
+    "text": "Eaton: WAIT. No order even at $330; Texas PUCT outcome not found and the draft rule is negative",
     "done": false
    },
    {
@@ -129,7 +129,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Eaton",
-   "trigger": "WAIT. No order tonight, even above $320. BUY 1 only after a clear positive Texas PUCT outcome on big new loads and two closes above $320; red team first.",
+   "trigger": "WAIT. No order, even at $330. Texas PUCT outcome not found and the draft rule is negative for big new loads. BUY 1 only after a clear positive outcome and 2 closes above $320.",
    "story": "Sales +28% (organic +19%), full-year guide raised. About 29% below its high at about 22x next year's profit, under its 5-year average."
   },
   {
@@ -221,30 +221,26 @@
    "story": "Group orders +22%, but core Digital Industries only +14%. About 24x the FY27 profit guide, above its 5-year average of about 18x."
   },
   {
-   "ticker": "MC",
-   "call": "watch",
-   "why": "business",
-   "name": "Luxury (LVMH, Hermes, Kering)",
-   "trigger": "WATCH. No buy in luxury. LVMH: only after full-year results (late Jan) if Fashion & Leather Goods is flat or growing. Hermes: only after Feb 12 if its margin stays at or above 40%.",
-   "story": "Not a mood drop: LVMH Fashion & Leather Goods fell 5% organic in Q3 and Gucci fell 6%. Hermes still grows, but its margin may slip."
-  },
-  {
-   "ticker": "UNH",
+   "ticker": "CURY",
    "call": "watch",
    "why": "mixed",
-   "name": "UnitedHealth",
-   "trigger": "WATCH. No buy. Reconsider 2 sessions after Q4 results (mid-January) only if the 2027 revenue guide holds and the CMS audit rule is final or softened; red team first.",
-   "story": "Profits are recovering, but sales growth is weak and a Medicare Advantage clawback would hit profit. Part real, part fear."
+   "name": "Currys \u00b7 London",
+   "trigger": "WATCH. No buy. Reconsider 2 sessions after the Thu Jan 21 peak trading update, only if like-for-like growth is back at +5% or more and the outlook is kept.",
+   "story": "Profit and outlook intact, but the slowdown hits the Christmas quarter. Tight memory supply is pushing device prices up."
+  },
+  {
+   "ticker": "EXPE",
+   "call": "watch",
+   "why": "mixed",
+   "name": "Expedia",
+   "trigger": "WATCH. No buy. Reconsider 2 sessions after the Q4 report (Feb 2027), only if consumer bookings grow faster than +7% and the 2027 guide holds.",
+   "story": "The core is slowing: Q4 revenue guide only +4-6% vs +12% in Q3, and consumer bookings grew 7% vs 19% for business."
   }
  ],
  "agenda": [
   {
    "date": "Thu 17",
-   "event": "ECB hiked to 2.75%, BoE held; Texas PUCT on big power loads; Micron, Nike results"
-  },
-  {
-   "date": "Thu 17",
-   "event": "Lutnick Senate interview on Nvidia chips and China"
+   "event": "Micron and Nike results after the US close (01:05 Dubai)"
   },
   {
    "date": "Fri 18",
@@ -269,6 +265,10 @@
   {
    "date": "Mon 11 Jan",
    "event": "Brunello Cucinelli preliminary 2026 sales"
+  },
+  {
+   "date": "Tue 19 Jan",
+   "event": "Goldman Sachs and Netflix Q4 results"
   }
  ]
 }
