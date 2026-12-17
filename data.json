@@ -1,38 +1,38 @@
 {
- "updatedAt": "2026-12-17T20:51:31Z",
- "updatedLabel": "Fri 18 Dec, 00:15 Dubai",
+ "updatedAt": "2026-12-17T21:51:10Z",
+ "updatedLabel": "Fri 18 Dec, 02:05 Dubai",
  "regime": {
-  "score": 62,
+  "score": 63,
   "label": "Neutral",
-  "summary": "S&P 500 about 7,166 (+2.8%) and VIX about 20.9 (-12%) at 12:31 ET (TheStreet, Yahoo). Stoxx 600 closed 636.48 (+1.2%). The 10-year at 4.97% and Micron results tonight keep it from turning fully risk-on."
+  "summary": "S&P 500 closed 7,198.67 (+3.2%), its third-best day of 2026, but the equal-weight index rose only about 1.6%. VIX about 20.2. The 10-year near 4.98% and a possible Fed hike in January keep it from turning risk-on. Friday is quad witching, with the BoJ decision overnight."
  },
- "brief": "The rally grows into the last hour: S&P 500 about +3.2%, VIX near 20, Nvidia about +12%. No buy and no lab trade: hold Nvidia and Navan, keep Eaton on WAIT (Texas vote outcome not found), and let Micron and Nike speak at 01:05 Dubai.",
+ "brief": "Chips drove the S&P 500 up 3.2% to 7,199 and VIX fell to about 20; Micron beat and raised but slipped about 5% after hours. Navan hit its $30.40 stop today (low $29.56): check the broker and sell if the stop did not fill; no buy, no lab trade, no rocket for Friday.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,194",
-   "change": 3.15
+   "value": "7,199",
+   "change": 3.22
   },
   {
    "name": "Stoxx 600",
-   "value": "636",
-   "change": 1.18
+   "value": "637",
+   "change": 1.19
   },
   {
    "name": "VIX (fear)",
-   "value": "20.3",
-   "change": -14.8,
+   "value": "20.2",
+   "change": -15,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,731",
-   "change": 2.5
+   "value": "$3,702",
+   "change": 1.2
   },
   {
    "name": "Brent oil",
-   "value": "$89.4",
-   "change": 3.7
+   "value": "$89.3",
+   "change": 3.6
   },
   {
    "name": "US 10y",
@@ -42,80 +42,36 @@
   }
  ],
  "todo": {
-  "date": "2026-12-17",
-  "focus": "No buy, no lab trade, no rocket. Hold Nvidia and Navan; Eaton needs the Texas PUCT first.",
+  "date": "2026-12-18",
+  "focus": "Navan hit its stop: make sure it is sold. No buy; quad witching and BoJ make Friday choppy.",
   "items": [
    {
-    "id": "t17nv",
+    "id": "f18nav",
     "time": "18:30",
-    "text": "Nvidia: HOLD. Up about 12% after the Lutnick hearing; Micron at 01:05 Dubai: no add, no panic sell",
+    "text": "Navan: stop $30.40 hit Thu (low $29.56). Check the broker; if the stop did not fill, sell after 19:00 Dubai",
     "done": false
    },
    {
-    "id": "t17lab",
-    "time": "19:00",
-    "text": "Lab: no trade, no rocket today (CarMax price not confirmed, Nvidia and Moderna already ran)",
-    "done": false
-   },
-   {
-    "id": "t17etn",
-    "time": "19:30",
-    "text": "Eaton: WAIT. No order even at $330; Texas PUCT outcome not found and the draft rule is negative",
-    "done": false
-   },
-   {
-    "id": "t17nav",
-    "time": null,
-    "text": "Navan: HOLD. Keep stop $30.40 and take profit $39.80; sell by Fri Jan 8 close",
-    "done": false
-   },
-   {
-    "id": "t17pos",
+    "id": "f18pos",
     "time": null,
     "text": "Update the Radar with any filled orders (NAVN, GOOGL); mark CBRS sold",
     "done": false
    },
    {
-    "id": "t17wio",
+    "id": "f18nv",
     "time": null,
-    "text": "Check old limit orders for fills (ETN, MSFT, FTNT, SPYM, SU, CFR, IFX); cancel any HOOD $71",
+    "text": "Nvidia: HOLD (closed $137.77, +11.8%). Micron slipped after hours: no add, no panic sell",
     "done": false
    },
    {
-    "id": "t17sie",
-    "time": null,
-    "text": "Siemens is WATCH: cancel any SIE order if placed. Restated figures come out Fri",
-    "done": false
-   },
-   {
-    "id": "t17el",
-    "time": null,
-    "text": "EssilorLuxottica: still WAIT until the Amsterdam ruling (by Thu Dec 24). No order",
-    "done": false
-   },
-   {
-    "id": "bc1",
-    "time": null,
-    "text": "Brunello Cucinelli changed from mood to mixed: no order now, Jan 11 check stays strict",
-    "done": false
-   },
-   {
-    "id": "su1",
-    "time": null,
-    "text": "Schneider Dec 18-21 buy plan cancelled (now WATCH): cancel any order if placed",
+    "id": "f18lab",
+    "time": "19:00",
+    "text": "Lab: no new trade planned for Friday (quad witching, BoJ)",
     "done": false
    }
   ]
  },
  "cards": [
-  {
-   "ticker": "NAVN",
-   "call": "buy",
-   "why": "lab",
-   "name": "ROCKET: Navan",
-   "trigger": "HOLD. Keep the hard stop at $30.40 and take profit $39.80; sell by Fri Jan 8 close. Price is about 4% above the stop: do not lower it. Do not add.",
-   "story": "A fast grower breaking out on a beat and raise. Buy only the first pullback that holds the old $30.88 high."
-  },
   {
    "ticker": "CFR",
    "call": "wait",
@@ -137,7 +93,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Alphabet",
-   "trigger": "WATCH on a second slice. No new order until the 2027 capex figure (early Feb) and search growth of at least 12% with no further slowdown.",
+   "trigger": "HOLD. No new order until 2 sessions after the Q4 report (early Feb), and only if Search growth is back at 12% or more. Under 10% turns a new buy to AVOID.",
    "story": "Cloud sales doubled (+103% to $30.7B) and search still grew 12%. The Oct 29 profit miss was partly an $8.7B one-off investment loss."
   },
   {
@@ -161,7 +117,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Microsoft",
-   "trigger": "WAIT. No order. Next look: 3 closes in a row above $440; red team first.",
+   "trigger": "WAIT. No order. Thu closed $439.20, just under $440, so the count starts again. Next look: 3 closes in a row above $440; red team first.",
    "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower, near the 200-day average."
   },
   {
@@ -185,7 +141,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "TSMC",
-   "trigger": "WAIT. BUY 1 only after a close above $385, with a limit at that close or $395, whichever is lower. Adds AI-chip exposure.",
+   "trigger": "WAIT. BUY 1 only 2 sessions after the Q4 report (mid-Jan), if the 2027 guide shows growth and TSM closes above $385; limit at that close or $395, whichever is lower.",
    "story": "October sales +59.7%, Jan-Oct +43.3%. The drop is chip-sector mood, not TSMC news."
   },
   {
@@ -235,16 +191,20 @@
    "name": "Expedia",
    "trigger": "WATCH. No buy. Reconsider 2 sessions after the Q4 report (Feb 2027), only if consumer bookings grow faster than +7% and the 2027 guide holds.",
    "story": "The core is slowing: Q4 revenue guide only +4-6% vs +12% in Q3, and consumer bookings grew 7% vs 19% for business."
+  },
+  {
+   "ticker": "GALD",
+   "call": "watch",
+   "why": "mixed",
+   "name": "Galderma \u00b7 SIX",
+   "trigger": "WATCH. No buy. Reconsider 2 sessions after full-year results (about Feb 23), only if Q4 growth is above about 20% at constant currency and fillers grow faster than +5%.",
+   "story": "9-month sales +25% at constant currency, but the guide implies Q4 growth of only 16-19.5% vs 26% in Q3, and the CFO left."
   }
  ],
  "agenda": [
   {
-   "date": "Thu 17",
-   "event": "Micron and Nike results after the US close (01:05 Dubai)"
-  },
-  {
    "date": "Fri 18",
-   "event": "Siemens restated figures; BoJ; NDAA and MATCH chip curbs vote"
+   "event": "BoJ decision; quad witching; Siemens restated figures; Darden and Carnival"
   },
   {
    "date": "Mon 21",
@@ -253,6 +213,10 @@
   {
    "date": "Tue 22",
    "event": "FDA decision on Mineralys (MLYS) lorundrostat; Paychex results"
+  },
+  {
+   "date": "Wed 23",
+   "event": "US November PCE inflation, GDP and durable goods (17:30 Dubai)"
   },
   {
    "date": "Thu 24",
