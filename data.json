@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-18T15:51:07Z",
- "updatedLabel": "Fri 18 Dec, 19:35 Dubai",
+ "updatedAt": "2026-12-18T16:51:01Z",
+ "updatedLabel": "Fri 18 Dec, 20:35 Dubai",
  "regime": {
-  "score": 50,
+  "score": 52,
   "label": "Neutral",
-  "summary": "S&P 500 about 7,222 (+0.4%) at 10:00 ET Fri. VIX about 19.3, 10-year near 4.98%, a Fed official hints at more hikes in 2027. UMich sentiment 56.4, better than 55.7 first read. Quad witching today."
+  "summary": "S&P 500 about 7,283 (+1.2%) at 11:03 ET Fri. VIX about 18.4, 10-year near 4.98%. Quad witching and the S&P rebalance at the close can make the last hour choppy."
  },
- "brief": "US stocks opened flat and edged up after Thursday's +3.2%, but Micron and SanDisk fell about 10% and chips are weak again. Nothing to buy today: hold Nvidia, make sure Navan is sold, no lab trade.",
+ "brief": "US stocks are up about 1.2% at 11:00 ET, led by Microsoft (+2.5%), while Nvidia is nearly flat. Nothing to buy today: hold Nvidia, make sure Navan is sold, no lab trade.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,222",
-   "change": 0.36
+   "value": "7,283",
+   "change": 1.2
   },
   {
    "name": "Stoxx 600",
@@ -20,8 +20,8 @@
   },
   {
    "name": "VIX (fear)",
-   "value": "19.3",
-   "change": -5.2,
+   "value": "18.4",
+   "change": null,
    "invert": true
   },
   {
@@ -66,7 +66,7 @@
    {
     "id": "f18nv",
     "time": null,
-    "text": "Nvidia: HOLD (about $135.5, -1.7% Fri after +11.8% Thu). Micron -10%: no add, no panic sell",
+    "text": "Nvidia: HOLD (about $137, nearly flat Fri after +11.8% Thu). No add, no panic sell",
     "done": false
    },
    {
@@ -123,7 +123,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Microsoft",
-   "trigger": "WAIT. No order. Thu closed $439.20, just under $440, so the count starts again. Next look: 3 closes in a row above $440; red team first.",
+   "trigger": "WAIT. No order. A Fri close above $440 is close 1 of 3. Next look: 3 closes in a row above $440 (earliest Tue Dec 22); red team first.",
    "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower, near the 200-day average."
   },
   {
@@ -191,20 +191,20 @@
    "story": "The core is slowing: Q4 revenue guide only +4-6% vs +12% in Q3, and consumer bookings grew 7% vs 19% for business."
   },
   {
-   "ticker": "GALD",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Galderma \u00b7 SIX",
-   "trigger": "WATCH. No buy. Reconsider 2 sessions after full-year results (about Feb 23), only if Q4 growth is above about 20% at constant currency and fillers grow faster than +5%.",
-   "story": "9-month sales +25% at constant currency, but the guide implies Q4 growth of only 16-19.5% vs 26% in Q3, and the CFO left."
-  },
-  {
    "ticker": "TKMS",
    "call": "watch",
    "why": "mixed",
    "name": "TKMS (submarines) \u00b7 Xetra",
    "trigger": "WATCH. No buy. Reconsider only if new submarine or frigate orders (Canada, India, F127) are signed and the growth guide is raised; red team first.",
    "story": "Revenue +24% and a record EUR 24.6B backlog, but next year is guided at only +2-5% growth with capex rising."
+  },
+  {
+   "ticker": "KER",
+   "call": "watch",
+   "why": "mixed",
+   "name": "Kering (Gucci) \u00b7 Paris",
+   "trigger": "WATCH. No buy. Reconsider 2 sessions after full-year results (Feb 2027), only if Gucci comparable sales stop falling and Hermes stops making new lows; red team first.",
+   "story": "Part sector mood, but the core still shrinks: Q3 comparable sales -1% and Gucci -6%. Not cheap enough for a business going backwards."
   }
  ],
  "agenda": [
