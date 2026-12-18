@@ -1,38 +1,38 @@
 {
- "updatedAt": "2026-12-18T14:51:33Z",
- "updatedLabel": "Fri 18 Dec, 18:50 Dubai",
+ "updatedAt": "2026-12-18T15:51:07Z",
+ "updatedLabel": "Fri 18 Dec, 19:35 Dubai",
  "regime": {
-  "score": 48,
+  "score": 50,
   "label": "Neutral",
-  "summary": "S&P 500 closed 7,196.60 (+3.2%) Thu; futures about -0.2% Fri morning. VIX about 20, 10-year near 4.98%, Fed hike bets for January. BoJ hiked to 1.50% (7-2 vote). Quad witching today (about $7.6 trillion of options expire)."
+  "summary": "S&P 500 about 7,222 (+0.4%) at 10:00 ET Fri. VIX about 19.3, 10-year near 4.98%, a Fed official hints at more hikes in 2027. UMich sentiment 56.4, better than 55.7 first read. Quad witching today."
  },
- "brief": "Futures dip about 0.2% after Thursday's +3.2% chip rally, with Micron down about 5% despite a beat and Nike lower after a miss. Nothing to buy today: Eaton moves to WATCH and no lab trade or rocket passed the checks.",
+ "brief": "US stocks opened flat and edged up after Thursday's +3.2%, but Micron and SanDisk fell about 10% and chips are weak again. Nothing to buy today: hold Nvidia, make sure Navan is sold, no lab trade.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,197",
-   "change": 3.19
+   "value": "7,222",
+   "change": 0.36
   },
   {
    "name": "Stoxx 600",
-   "value": "637",
-   "change": 0.5
+   "value": "640",
+   "change": 0.55
   },
   {
    "name": "VIX (fear)",
-   "value": "20.7",
-   "change": 2,
+   "value": "19.3",
+   "change": -5.2,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,659",
-   "change": -2
+   "value": "$3,640",
+   "change": -1.4
   },
   {
    "name": "Brent oil",
-   "value": "$88.5",
-   "change": -0.6
+   "value": "$89.2",
+   "change": -0.5
   },
   {
    "name": "US 10y",
@@ -66,13 +66,13 @@
    {
     "id": "f18nv",
     "time": null,
-    "text": "Nvidia: HOLD (closed $137.77, +11.8%). Micron slipped after hours: no add, no panic sell",
+    "text": "Nvidia: HOLD (about $135.5, -1.7% Fri after +11.8% Thu). Micron -10%: no add, no panic sell",
     "done": false
    },
    {
     "id": "f18lab",
     "time": "19:00",
-    "text": "Lab: no trade today. Novo, Micron and a Navan re-entry were checked and rejected",
+    "text": "Lab: no trade today. Novo, Micron, Carnival and a Navan re-entry were checked and rejected",
     "done": false
    }
   ]
