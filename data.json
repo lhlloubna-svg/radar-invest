@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-18T17:51:21Z",
- "updatedLabel": "Fri 18 Dec, 22:05 Dubai",
+ "updatedAt": "2026-12-18T18:50:54Z",
+ "updatedLabel": "Fri 18 Dec, 22:20 Dubai",
  "regime": {
   "score": 54,
   "label": "Neutral",
@@ -20,14 +20,14 @@
   },
   {
    "name": "VIX (fear)",
-   "value": "18.9",
-   "change": -7.2,
+   "value": "18.0",
+   "change": -12,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,653",
-   "change": -2.2
+   "value": "$3,666",
+   "change": -1.8
   },
   {
    "name": "Brent oil",
