@@ -1,38 +1,38 @@
 {
- "updatedAt": "2026-12-17T21:51:10Z",
- "updatedLabel": "Fri 18 Dec, 02:05 Dubai",
+ "updatedAt": "2026-12-18T14:51:33Z",
+ "updatedLabel": "Fri 18 Dec, 18:50 Dubai",
  "regime": {
-  "score": 63,
+  "score": 48,
   "label": "Neutral",
-  "summary": "S&P 500 closed 7,198.67 (+3.2%), its third-best day of 2026, but the equal-weight index rose only about 1.6%. VIX about 20.2. The 10-year near 4.98% and a possible Fed hike in January keep it from turning risk-on. Friday is quad witching, with the BoJ decision overnight."
+  "summary": "S&P 500 closed 7,196.60 (+3.2%) Thu; futures about -0.2% Fri morning. VIX about 20, 10-year near 4.98%, Fed hike bets for January. BoJ hiked to 1.50% (7-2 vote). Quad witching today (about $7.6 trillion of options expire)."
  },
- "brief": "Chips drove the S&P 500 up 3.2% to 7,199 and VIX fell to about 20; Micron beat and raised but slipped about 5% after hours. Navan hit its $30.40 stop today (low $29.56): check the broker and sell if the stop did not fill; no buy, no lab trade, no rocket for Friday.",
+ "brief": "Futures dip about 0.2% after Thursday's +3.2% chip rally, with Micron down about 5% despite a beat and Nike lower after a miss. Nothing to buy today: Eaton moves to WATCH and no lab trade or rocket passed the checks.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,199",
-   "change": 3.22
+   "value": "7,197",
+   "change": 3.19
   },
   {
    "name": "Stoxx 600",
    "value": "637",
-   "change": 1.19
+   "change": 0.5
   },
   {
    "name": "VIX (fear)",
-   "value": "20.2",
-   "change": -15,
+   "value": "20.7",
+   "change": 2,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,702",
-   "change": 1.2
+   "value": "$3,659",
+   "change": -2
   },
   {
    "name": "Brent oil",
-   "value": "$89.3",
-   "change": 3.6
+   "value": "$88.5",
+   "change": -0.6
   },
   {
    "name": "US 10y",
@@ -52,6 +52,12 @@
     "done": false
    },
    {
+    "id": "f18etn",
+    "time": null,
+    "text": "Eaton is now WATCH until its Q4 report: no order; cancel any ETN limit if placed",
+    "done": false
+   },
+   {
     "id": "f18pos",
     "time": null,
     "text": "Update the Radar with any filled orders (NAVN, GOOGL); mark CBRS sold",
@@ -66,7 +72,7 @@
    {
     "id": "f18lab",
     "time": "19:00",
-    "text": "Lab: no new trade planned for Friday (quad witching, BoJ)",
+    "text": "Lab: no trade today. Novo, Micron and a Navan re-entry were checked and rejected",
     "done": false
    }
   ]
@@ -85,7 +91,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Eaton",
-   "trigger": "WAIT. No order, even at $330. Texas PUCT outcome not found and the draft rule is negative for big new loads. BUY 1 only after a clear positive outcome and 2 closes above $320.",
+   "trigger": "WATCH. No order; cancel any ETN limit. No clear positive Texas outcome is confirmed. Reconsider 2 sessions after the Q4 report (early Feb 2027) only if data-center orders still grow.",
    "story": "Sales +28% (organic +19%), full-year guide raised. About 29% below its high at about 22x next year's profit, under its 5-year average."
   },
   {
@@ -145,14 +151,6 @@
    "story": "October sales +59.7%, Jan-Oct +43.3%. The drop is chip-sector mood, not TSMC news."
   },
   {
-   "ticker": "EL",
-   "call": "wait",
-   "why": "mixed",
-   "name": "EssilorLuxottica \u00b7 Paris",
-   "trigger": "WAIT. No buy now. BUY only if the Amsterdam court does not ban Meta glasses sales (ruling by Dec 24) and the stock then closes at or below EUR 160; red team first.",
-   "story": "Revenue +7.2%, but core lens wholesale grew only +3.4% and wearables slowed. About 30x 2026 earnings."
-  },
-  {
    "ticker": "SAP",
    "call": "wait",
    "why": "mixed",
@@ -169,20 +167,20 @@
    "story": "Q3 sales +13.5% and the 2026 guide raised to about +12%. About 32x 2026 profit: cheap vs its history, not vs peers."
   },
   {
+   "ticker": "EL",
+   "call": "watch",
+   "why": "mixed",
+   "name": "EssilorLuxottica \u00b7 Paris",
+   "trigger": "WATCH. No buy, even if the Amsterdam ruling (by Dec 24) goes well. Reconsider 2 sessions after full-year results (Feb 2027). A ban or recording limit turns it to AVOID.",
+   "story": "Core wholesale grows only +3.4%, wearables slowed sharply and analysts keep trimming targets. Not cheap enough for 12% earnings growth."
+  },
+  {
    "ticker": "SIE",
    "call": "watch",
    "why": "mixed",
    "name": "Siemens",
-   "trigger": "WATCH. No order. Restated figures come Fri Dec 18. Reconsider 2 sessions later only if SIE closes above EUR 262 twice and core orders hold up; red team first.",
+   "trigger": "WATCH. No order. Restated figures due Fri Dec 18. Reconsider 2 sessions later only if SIE closes above EUR 262 twice and core orders hold up; red team first.",
    "story": "Group orders +22%, but core Digital Industries only +14%. About 24x the FY27 profit guide, above its 5-year average of about 18x."
-  },
-  {
-   "ticker": "CURY",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Currys \u00b7 London",
-   "trigger": "WATCH. No buy. Reconsider 2 sessions after the Thu Jan 21 peak trading update, only if like-for-like growth is back at +5% or more and the outlook is kept.",
-   "story": "Profit and outlook intact, but the slowdown hits the Christmas quarter. Tight memory supply is pushing device prices up."
   },
   {
    "ticker": "EXPE",
@@ -199,12 +197,20 @@
    "name": "Galderma \u00b7 SIX",
    "trigger": "WATCH. No buy. Reconsider 2 sessions after full-year results (about Feb 23), only if Q4 growth is above about 20% at constant currency and fillers grow faster than +5%.",
    "story": "9-month sales +25% at constant currency, but the guide implies Q4 growth of only 16-19.5% vs 26% in Q3, and the CFO left."
+  },
+  {
+   "ticker": "TKMS",
+   "call": "watch",
+   "why": "mixed",
+   "name": "TKMS (submarines) \u00b7 Xetra",
+   "trigger": "WATCH. No buy. Reconsider only if new submarine or frigate orders (Canada, India, F127) are signed and the growth guide is raised; red team first.",
+   "story": "Revenue +24% and a record EUR 24.6B backlog, but next year is guided at only +2-5% growth with capex rising."
   }
  ],
  "agenda": [
   {
    "date": "Fri 18",
-   "event": "BoJ decision; quad witching; Siemens restated figures; Darden and Carnival"
+   "event": "Quad witching; UMich sentiment (19:00 Dubai); Fed's Bowman; Carnival; Siemens restated figures"
   },
   {
    "date": "Mon 21",
