@@ -1,38 +1,38 @@
 {
- "updatedAt": "2026-12-18T16:51:01Z",
- "updatedLabel": "Fri 18 Dec, 20:35 Dubai",
+ "updatedAt": "2026-12-18T17:51:21Z",
+ "updatedLabel": "Fri 18 Dec, 22:05 Dubai",
  "regime": {
-  "score": 52,
+  "score": 54,
   "label": "Neutral",
-  "summary": "S&P 500 about 7,283 (+1.2%) at 11:03 ET Fri. VIX about 18.4, 10-year near 4.98%. Quad witching and the S&P rebalance at the close can make the last hour choppy."
+  "summary": "S&P 500 about 7,314 (+1.6%) at midday Fri; Thu close 7,196.60. VIX about 19, under 20 for the first time since Dec 10. 10-year near 4.98%. Quad witching and the S&P rebalance can make the last hour choppy."
  },
- "brief": "US stocks are up about 1.2% at 11:00 ET, led by Microsoft (+2.5%), while Nvidia is nearly flat. Nothing to buy today: hold Nvidia, make sure Navan is sold, no lab trade.",
+ "brief": "US stocks are up about 1.6% at midday Friday and Europe closed up 1.2%, with the VIX back under 20. Nothing to buy today: hold Nvidia, make sure Navan is sold, no lab trade.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,283",
-   "change": 1.2
+   "value": "7,314",
+   "change": 1.6
   },
   {
    "name": "Stoxx 600",
-   "value": "640",
-   "change": 0.55
+   "value": "644",
+   "change": 1.22
   },
   {
    "name": "VIX (fear)",
-   "value": "18.4",
-   "change": null,
+   "value": "18.9",
+   "change": -7.2,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,640",
-   "change": -1.4
+   "value": "$3,653",
+   "change": -2.2
   },
   {
    "name": "Brent oil",
-   "value": "$89.2",
-   "change": -0.5
+   "value": "$88.2",
+   "change": 0.6
   },
   {
    "name": "US 10y",
@@ -48,7 +48,7 @@
    {
     "id": "f18nav",
     "time": "18:30",
-    "text": "Navan: stop $30.40 hit Thu (low $29.56). Check the broker; if the stop did not fill, sell after 19:00 Dubai",
+    "text": "Navan: stop $30.40 hit Thu. If not yet sold (about $32.65 now), sell before 00:45 Dubai",
     "done": false
    },
    {
@@ -167,14 +167,6 @@
    "story": "Q3 sales +13.5% and the 2026 guide raised to about +12%. About 32x 2026 profit: cheap vs its history, not vs peers."
   },
   {
-   "ticker": "EL",
-   "call": "watch",
-   "why": "mixed",
-   "name": "EssilorLuxottica \u00b7 Paris",
-   "trigger": "WATCH. No buy, even if the Amsterdam ruling (by Dec 24) goes well. Reconsider 2 sessions after full-year results (Feb 2027). A ban or recording limit turns it to AVOID.",
-   "story": "Core wholesale grows only +3.4%, wearables slowed sharply and analysts keep trimming targets. Not cheap enough for 12% earnings growth."
-  },
-  {
    "ticker": "SIE",
    "call": "watch",
    "why": "mixed",
@@ -197,6 +189,14 @@
    "name": "TKMS (submarines) \u00b7 Xetra",
    "trigger": "WATCH. No buy. Reconsider only if new submarine or frigate orders (Canada, India, F127) are signed and the growth guide is raised; red team first.",
    "story": "Revenue +24% and a record EUR 24.6B backlog, but next year is guided at only +2-5% growth with capex rising."
+  },
+  {
+   "ticker": "BRBY",
+   "call": "watch",
+   "why": "mixed",
+   "name": "Burberry \u00b7 London",
+   "trigger": "WATCH. No buy. Reconsider from Mon Jan 25, after the Q3 update (Jan 21), only if comparable sales stay at +4% or better and Hermes stops making new lows; red team first.",
+   "story": "Recovering: H1 revenue +6%, comparable sales +4%, Americas +12%. But Europe still shrinks and China slowed to +5% in Q2."
   },
   {
    "ticker": "KER",
