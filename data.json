@@ -1,38 +1,38 @@
 {
- "updatedAt": "2026-12-18T18:50:54Z",
- "updatedLabel": "Fri 18 Dec, 22:20 Dubai",
+ "updatedAt": "2026-12-18T21:51:00Z",
+ "updatedLabel": "Sat 19 Dec, 01:45 Dubai",
  "regime": {
-  "score": 54,
+  "score": 56,
   "label": "Neutral",
-  "summary": "S&P 500 about 7,314 (+1.6%) at midday Fri; Thu close 7,196.60. VIX about 19, under 20 for the first time since Dec 10. 10-year near 4.98%. Quad witching and the S&P rebalance can make the last hour choppy."
+  "summary": "S&P 500 about 7,302 (+1.5%) at Fri close, three closes above 6,910. VIX about 17. 10-year 4.98% with a Fed hike priced for January. Holiday week ahead: early close Thu Dec 24, closed Fri Dec 25."
  },
- "brief": "US stocks are up about 1.6% at midday Friday and Europe closed up 1.2%, with the VIX back under 20. Nothing to buy today: hold Nvidia, make sure Navan is sold, no lab trade.",
+ "brief": "US stocks closed Friday up about 1.5% for a third gain in a row, and the VIX fell near 17. Nothing to buy over the weekend: hold Nvidia, sell Navan Monday if not yet sold, and Monday after the close the Radar checks the SPYM and Microsoft triggers.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,314",
-   "change": 1.6
+   "value": "7,302",
+   "change": 1.46
   },
   {
    "name": "Stoxx 600",
    "value": "644",
-   "change": 1.22
+   "change": 1.13
   },
   {
    "name": "VIX (fear)",
-   "value": "18.0",
-   "change": -12,
+   "value": "17.3",
+   "change": -15,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,666",
-   "change": -1.8
+   "value": "$3,656",
+   "change": -0.9
   },
   {
    "name": "Brent oil",
-   "value": "$88.2",
-   "change": 0.6
+   "value": "$90.3",
+   "change": 1.1
   },
   {
    "name": "US 10y",
@@ -46,12 +46,6 @@
   "focus": "Navan hit its stop: make sure it is sold. No buy; quad witching and BoJ make Friday choppy.",
   "items": [
    {
-    "id": "f18nav",
-    "time": "18:30",
-    "text": "Navan: stop $30.40 hit Thu. If not yet sold (about $32.65 now), sell before 00:45 Dubai",
-    "done": false
-   },
-   {
     "id": "f18etn",
     "time": null,
     "text": "Eaton is now WATCH until its Q4 report: no order; cancel any ETN limit if placed",
@@ -61,18 +55,6 @@
     "id": "f18pos",
     "time": null,
     "text": "Update the Radar with any filled orders (NAVN, GOOGL); mark CBRS sold",
-    "done": false
-   },
-   {
-    "id": "f18nv",
-    "time": null,
-    "text": "Nvidia: HOLD (about $137, nearly flat Fri after +11.8% Thu). No add, no panic sell",
-    "done": false
-   },
-   {
-    "id": "f18lab",
-    "time": "19:00",
-    "text": "Lab: no trade today. Novo, Micron, Carnival and a Navan re-entry were checked and rejected",
     "done": false
    }
   ]
@@ -209,24 +191,24 @@
  ],
  "agenda": [
   {
-   "date": "Fri 18",
-   "event": "Quad witching; UMich sentiment (19:00 Dubai); Fed's Bowman; Carnival; Siemens restated figures"
-  },
-  {
    "date": "Mon 21",
-   "event": "Anthropic enters the Nasdaq-100; SPYM buy check"
+   "event": "Nasdaq-100 changes take effect (Anthropic in); SPYM and Microsoft checks after the close"
   },
   {
    "date": "Tue 22",
-   "event": "FDA decision on Mineralys (MLYS) lorundrostat; Paychex results"
+   "event": "FDA decision on Mineralys (MLYS); consumer confidence; Paychex and KB Home results"
   },
   {
    "date": "Wed 23",
-   "event": "US November PCE inflation, GDP and durable goods (17:30 Dubai)"
+   "event": "US November PCE inflation, Q3 GDP and durable goods (17:30 Dubai)"
   },
   {
    "date": "Thu 24",
-   "event": "Amsterdam court ruling on Meta smart glasses sales"
+   "event": "US early close (22:00 Dubai); Amsterdam ruling on Meta smart glasses"
+  },
+  {
+   "date": "Wed 30",
+   "event": "Fed minutes of the Dec 8-9 meeting (23:00 Dubai)"
   },
   {
    "date": "Tue 5 Jan",
