@@ -1,42 +1,42 @@
 {
- "updatedAt": "2026-12-21T05:51:09Z",
- "updatedLabel": "Sat 19 Dec, 01:45 Dubai",
+ "updatedAt": "2026-12-21T15:51:44Z",
+ "updatedLabel": "Mon 21 Dec, 18:45 Dubai",
  "regime": {
-  "score": 56,
+  "score": 58,
   "label": "Neutral",
-  "summary": "S&P 500 about 7,302 (+1.5%) at Fri close, three closes above 6,910. VIX about 17. 10-year 4.98% with a Fed hike priced for January. Holiday week ahead: early close Thu Dec 24, closed Fri Dec 25."
+  "summary": "S&P 500 7,301 at Fri close, above 6,910 for three closes; futures about +0.5% Mon. VIX 17.4. 10-year about 5.0% with a January Fed hike about 83% priced. Brent about $90.65. Holiday week: early close Thu Dec 24, closed Fri Dec 25."
  },
- "brief": "US stocks closed Friday up about 1.5% for a third gain in a row, and the VIX fell near 17. Nothing to buy over the weekend: hold Nvidia, sell Navan Monday if not yet sold, and Monday after the close the Radar checks the SPYM and Microsoft triggers.",
+ "brief": "AI stocks lead a firm pre-market on Monday, but the move is sector-wide and chip ETFs are still below their 50-day averages. No lab trade and no rocket today; hold Nvidia, and the Radar decides on SPYM and Microsoft after tonight's close.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,302",
+   "value": "7,301",
    "change": 1.46
   },
   {
    "name": "Stoxx 600",
-   "value": "644",
-   "change": 1.13
+   "value": "645",
+   "change": 0.19
   },
   {
    "name": "VIX (fear)",
-   "value": "17.3",
-   "change": -15,
+   "value": "17.4",
+   "change": -14.7,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,656",
-   "change": -0.9
+   "value": "$3,627",
+   "change": -0.74
   },
   {
    "name": "Brent oil",
-   "value": "$90.3",
-   "change": 1.1
+   "value": "$90.7",
+   "change": 0.69
   },
   {
    "name": "US 10y",
-   "value": "4.98%",
+   "value": "5.01%",
    "change": null,
    "invert": true
   }
@@ -48,7 +48,7 @@
    {
     "id": "m21open",
     "time": "18:15",
-    "text": "Open the Radar: the 9:00 ET run posts today's lab trades or says none",
+    "text": "No lab trade and no rocket today: AI rally is sector-wide, do not chase the open",
     "done": false
    },
    {
@@ -66,7 +66,7 @@
    {
     "id": "m21nv",
     "time": null,
-    "text": "Nvidia: HOLD (Fri close $141.22). No add, no panic sell",
+    "text": "Nvidia: HOLD (Fri close $141.22, up pre-market). No add, no panic sell",
     "done": false
    },
    {
@@ -83,7 +83,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Richemont (Cartier) \u00b7 Zurich",
-   "trigger": "WAIT. Hermes and LVMH made new lows. After the US tariff deadline (Jan 5): BUY only if CFR closes at or below CHF 170, no new US tariff on Swiss goods, and Hermes closes above EUR 1,228.",
+   "trigger": "WAIT. No buy before Q3 sales (Thu Jan 14). From Mon Jan 18: BUY only if jewellery grows 10%+, CFR closes at or below CHF 170, and no US tariff hike on Swiss goods.",
    "story": "Net profit +39% while luxury peers grow 1-2%. Q2 slowed to +13%; analyst average target about CHF 210."
   },
   {
@@ -91,7 +91,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Eaton",
-   "trigger": "WATCH. No order; cancel any ETN limit. No clear positive Texas outcome is confirmed. Reconsider 2 sessions after the Q4 report (early Feb 2027) only if data-center orders still grow.",
+   "trigger": "WATCH. No order; cancel any ETN limit. Texas outcome not confirmed. Reconsider 2 sessions after the Q4 report (early Feb 2027) only if data-center orders still grow.",
    "story": "Sales +28% (organic +19%), full-year guide raised. About 29% below its high at about 22x next year's profit, under its 5-year average."
   },
   {
@@ -107,7 +107,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Infineon \u00b7 Xetra",
-   "trigger": "WATCH. No order before the Q1 report (early Feb 2027). Then BUY only if revenue meets the guide, cash flow is on pace, and IFX closes at or below EUR 44; red team first.",
+   "trigger": "WATCH. No order before the Q1 report (Wed Feb 3). Earliest buy Fri Feb 5, only if revenue meets the guide, IFX closes at or below EUR 44 and SMH is back above its 50-day.",
    "story": "Guides next year +22% on data-center power chips, but the cash flow guide is below hopes. Recent drops follow the chip selloff, not Infineon news."
   },
   {
@@ -123,7 +123,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Microsoft",
-   "trigger": "WAIT. No order. A Fri close above $440 is close 1 of 3. Next look: 3 closes in a row above $440 (earliest Tue Dec 22); red team first.",
+   "trigger": "WAIT. No order. Fri was close 1 of 3 above $440. After the Tue Dec 22 close: BUY 1 only after 3 closes above $440 and XLK above its 50-day twice; red team first.",
    "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower, near the 200-day average."
   },
   {
@@ -131,7 +131,7 @@
    "call": "wait",
    "why": "core",
    "name": "S&P 500 ETF (SPYM)",
-   "trigger": "WAIT. $81 was hit but the red team said wait. From the Mon Dec 21 close: BUY 7 at the lower of $80.70 and the close, only if the S&P 500 closed above 6,910 twice, no new Nvidia low, VIX under 30.",
+   "trigger": "WAIT. From the Mon Dec 21 close: BUY 7 at the lower of $80.70 and the close, only if the S&P 500 closed above 6,910 twice, no new Nvidia low, VIX under 30.",
    "story": "The 500 biggest US companies for 0.02% a year. About 3.5% below its high after a -3% month."
   },
   {
@@ -139,7 +139,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Schneider Electric \u00b7 Paris",
-   "trigger": "WATCH. No order: the Dec 18-21 buy plan is cancelled. Reconsider 2 sessions after full-year results (Feb 2027) only if data-center orders still grow and the guide holds.",
+   "trigger": "WATCH. No order. Full-year results Thu Feb 18, 2027. Reconsider from Mon Feb 22 only if data-center orders still grow and the 2027 guide holds; red team first.",
    "story": "Organic growth +16.9%, guidance raised. Fell on the PTC deal financing, not slower demand."
   },
   {
@@ -147,16 +147,8 @@
    "call": "wait",
    "why": "mixed",
    "name": "TSMC",
-   "trigger": "WAIT. BUY 1 only 2 sessions after the Q4 report (mid-Jan), if the 2027 guide shows growth and TSM closes above $385; limit at that close or $395, whichever is lower.",
+   "trigger": "WAIT. BUY 1 only 2 sessions after the Q4 report (mid-Jan), if the 2027 guide shows growth, TSM closes above $385 and SMH is above its 50-day twice; limit max $395.",
    "story": "October sales +59.7%, Jan-Oct +43.3%. The drop is chip-sector mood, not TSMC news."
-  },
-  {
-   "ticker": "SAP",
-   "call": "wait",
-   "why": "mixed",
-   "name": "SAP",
-   "trigger": "WAIT. First buy only if SAP closes at or below EUR 170 on or after Mon Dec 28; red team first. Delay if Q4 cloud backlog growth is below 25%.",
-   "story": "Cloud backlog still grows 26%, but cloud margin fell three quarters in a row. About 22x 2027 earnings: fair, not cheap."
   },
   {
    "ticker": "BC",
@@ -167,20 +159,36 @@
    "story": "Q3 sales +13.5% and the 2026 guide raised to about +12%. About 32x 2026 profit: cheap vs its history, not vs peers."
   },
   {
+   "ticker": "ORCL",
+   "call": "watch",
+   "why": "event",
+   "name": "EVENT: AI pre-market rally",
+   "trigger": "WATCH. No chase, no lab trade: the move is sector-wide, not company news. Oracle is up 24% in 5 sessions. Revisit only if SMH closes above its 50-day (about $488) twice.",
+   "story": "A broad mood lift, not new company figures. Chip and software ETFs are still below their 50-day averages."
+  },
+  {
    "ticker": "SIE",
    "call": "watch",
    "why": "mixed",
    "name": "Siemens",
-   "trigger": "WATCH. No order. Restated figures due Fri Dec 18. Reconsider 2 sessions later only if SIE closes above EUR 262 twice and core orders hold up; red team first.",
+   "trigger": "WATCH. No order. Restated figures not found yet. Reconsider 2 sessions after they are out, only if SIE closes above EUR 262 twice and core orders hold up; red team first.",
    "story": "Group orders +22%, but core Digital Industries only +14%. About 24x the FY27 profit guide, above its 5-year average of about 18x."
   },
   {
-   "ticker": "EXPE",
+   "ticker": "MTX",
    "call": "watch",
-   "why": "mixed",
-   "name": "Expedia",
-   "trigger": "WATCH. No buy. Reconsider 2 sessions after the Q4 report (Feb 2027), only if consumer bookings grow faster than +7% and the 2027 guide holds.",
-   "story": "The core is slowing: Q4 revenue guide only +4-6% vs +12% in Q3, and consumer bookings grew 7% vs 19% for business."
+   "why": "business",
+   "name": "MTU Aero Engines",
+   "trigger": "WATCH. No buy. MTU must say by Fri Jan 15 if it bids for Melrose. Reconsider after full-year results only if the rating holds and the 2027 margin guide tops 15%.",
+   "story": "A Melrose deal worth about EUR 12bn would weigh on the balance sheet. 9-month revenue +13% but adjusted EBIT only +5%."
+  },
+  {
+   "ticker": "MC",
+   "call": "watch",
+   "why": "business",
+   "name": "LVMH \u00b7 Paris",
+   "trigger": "WATCH. No buy. Reconsider 2 sessions after full-year results (late Jan 2027), only if Fashion and Leather Goods grows in Q4 alone; red team first.",
+   "story": "Q3 organic growth only +1% and Fashion and Leather Goods fell 5%. 44% below its high, but cheap is not enough."
   },
   {
    "ticker": "TKMS",
@@ -195,16 +203,8 @@
    "call": "watch",
    "why": "mixed",
    "name": "Burberry \u00b7 London",
-   "trigger": "WATCH. No buy. Reconsider from Mon Jan 25, after the Q3 update (Jan 21), only if comparable sales stay at +4% or better and Hermes stops making new lows; red team first.",
+   "trigger": "WATCH. No buy. Reconsider 2 sessions after the Q3 update (about Jan 21), only if comparable sales stay at +4% or better and Hermes stops making new lows; red team first.",
    "story": "Recovering: H1 revenue +6%, comparable sales +4%, Americas +12%. But Europe still shrinks and China slowed to +5% in Q2."
-  },
-  {
-   "ticker": "KER",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Kering (Gucci) \u00b7 Paris",
-   "trigger": "WATCH. No buy. Reconsider 2 sessions after full-year results (Feb 2027), only if Gucci comparable sales stop falling and Hermes stops making new lows; red team first.",
-   "story": "Part sector mood, but the core still shrinks: Q3 comparable sales -1% and Gucci -6%. Not cheap enough for a business going backwards."
   }
  ],
  "agenda": [
@@ -225,6 +225,10 @@
    "event": "US early close (22:00 Dubai); Amsterdam ruling on Meta smart glasses"
   },
   {
+   "date": "Mon 28",
+   "event": "SAP buy check opens (WAIT, only at or below EUR 170)"
+  },
+  {
    "date": "Wed 30",
    "event": "Fed minutes of the Dec 8-9 meeting (23:00 Dubai)"
   },
@@ -235,10 +239,6 @@
   {
    "date": "Mon 11 Jan",
    "event": "Brunello Cucinelli preliminary 2026 sales"
-  },
-  {
-   "date": "Tue 19 Jan",
-   "event": "Goldman Sachs and Netflix Q4 results"
   }
  ]
 }
