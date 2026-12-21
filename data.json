@@ -1,60 +1,60 @@
 {
- "updatedAt": "2026-12-21T15:51:44Z",
- "updatedLabel": "Mon 21 Dec, 18:45 Dubai",
+ "updatedAt": "2026-12-21T16:51:30Z",
+ "updatedLabel": "Mon 21 Dec, 20:45 Dubai",
  "regime": {
-  "score": 58,
+  "score": 56,
   "label": "Neutral",
-  "summary": "S&P 500 7,301 at Fri close, above 6,910 for three closes; futures about +0.5% Mon. VIX 17.4. 10-year about 5.0% with a January Fed hike about 83% priced. Brent about $90.65. Holiday week: early close Thu Dec 24, closed Fri Dec 25."
+  "summary": "S&P 500 up about 0.5-0.8% Mon, well above 6,910. VIX about 17.3. 10-year 5.03%, back above 5% with a January Fed hike about 83% priced. Brent about $90. PCE inflation Wed. Holiday week: early close Thu Dec 24, closed Fri Dec 25."
  },
- "brief": "AI stocks lead a firm pre-market on Monday, but the move is sector-wide and chip ETFs are still below their 50-day averages. No lab trade and no rocket today; hold Nvidia, and the Radar decides on SPYM and Microsoft after tonight's close.",
+ "brief": "Stocks are firmer on Monday, led by Alphabet and the AI names, but chip ETFs stay below their 50-day averages and the House votes on chip export bills tonight. No buy, no lab trade, no rocket; the Radar decides on SPYM and Microsoft after the close.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,301",
-   "change": 1.46
+   "value": "7,340",
+   "change": 0.5
   },
   {
    "name": "Stoxx 600",
-   "value": "645",
-   "change": 0.19
+   "value": "647",
+   "change": 0.5
   },
   {
    "name": "VIX (fear)",
-   "value": "17.4",
-   "change": -14.7,
+   "value": "17.3",
+   "change": -0.7,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,627",
-   "change": -0.74
+   "value": "$3,630",
+   "change": -0.7
   },
   {
    "name": "Brent oil",
-   "value": "$90.7",
-   "change": 0.69
+   "value": "$90.2",
+   "change": 0.2
   },
   {
    "name": "US 10y",
-   "value": "5.01%",
+   "value": "5.03%",
    "change": null,
    "invert": true
   }
  ],
  "todo": {
   "date": "2026-12-21",
-  "focus": "Quiet start to a holiday week. Sell Navan if not yet sold; the Radar checks SPYM and Microsoft after the close.",
+  "focus": "Quiet start to a holiday week. Sell Navan if still held; the Radar checks SPYM and Microsoft after the close.",
   "items": [
    {
     "id": "m21open",
     "time": "18:15",
-    "text": "No lab trade and no rocket today: AI rally is sector-wide, do not chase the open",
+    "text": "No lab trade and no rocket today: AI rally is sector-wide; Vistra failed the stop rule",
     "done": false
    },
    {
     "id": "m21nav",
     "time": "19:00",
-    "text": "Navan: stop was hit Thu. Sell today if not yet sold (Fri close $34.04)",
+    "text": "Navan: stop was hit Thu. Sell today if not yet sold (about $32.20 now)",
     "done": false
    },
    {
@@ -66,7 +66,7 @@
    {
     "id": "m21nv",
     "time": null,
-    "text": "Nvidia: HOLD (Fri close $141.22, up pre-market). No add, no panic sell",
+    "text": "Nvidia: HOLD (about $142.80). House votes on chip bills tonight: no add, no panic sell",
     "done": false
    },
    {
@@ -91,7 +91,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Eaton",
-   "trigger": "WATCH. No order; cancel any ETN limit. Texas outcome not confirmed. Reconsider 2 sessions after the Q4 report (early Feb 2027) only if data-center orders still grow.",
+   "trigger": "WATCH. No order. Texas grid-cost outcome not confirmed. Reconsider 2 sessions after the Q4 report (early Feb 2027) only if data-center orders still grow.",
    "story": "Sales +28% (organic +19%), full-year guide raised. About 29% below its high at about 22x next year's profit, under its 5-year average."
   },
   {
@@ -162,25 +162,25 @@
    "ticker": "ORCL",
    "call": "watch",
    "why": "event",
-   "name": "EVENT: AI pre-market rally",
+   "name": "EVENT: AI rally",
    "trigger": "WATCH. No chase, no lab trade: the move is sector-wide, not company news. Oracle is up 24% in 5 sessions. Revisit only if SMH closes above its 50-day (about $488) twice.",
    "story": "A broad mood lift, not new company figures. Chip and software ETFs are still below their 50-day averages."
   },
   {
-   "ticker": "SIE",
+   "ticker": "MU",
    "call": "watch",
    "why": "mixed",
-   "name": "Siemens",
-   "trigger": "WATCH. No order. Restated figures not found yet. Reconsider 2 sessions after they are out, only if SIE closes above EUR 262 twice and core orders hold up; red team first.",
-   "story": "Group orders +22%, but core Digital Industries only +14%. About 24x the FY27 profit guide, above its 5-year average of about 18x."
+   "name": "Micron",
+   "trigger": "WATCH. No buy: adds AI-chip exposure and SMH is below its 50-day. Reconsider 2 sessions after the late-March report, if the margin guide rises and SMH holds its 50-day.",
+   "story": "Record quarter, but the market prices a memory cycle near its peak: flat margin guide and fewer smartphones in H1 2027."
   },
   {
-   "ticker": "MTX",
+   "ticker": "LOG",
    "call": "watch",
-   "why": "business",
-   "name": "MTU Aero Engines",
-   "trigger": "WATCH. No buy. MTU must say by Fri Jan 15 if it bids for Melrose. Reconsider after full-year results only if the rating holds and the 2027 margin guide tops 15%.",
-   "story": "A Melrose deal worth about EUR 12bn would weigh on the balance sheet. 9-month revenue +13% but adjusted EBIT only +5%."
+   "why": "mixed",
+   "name": "Logista \u00b7 Madrid",
+   "trigger": "WATCH. No buy: a sale of about 20% of the shares is likely. Reconsider after that sale price is known and Altria's Imperial deadline (Thu Dec 24); red team first.",
+   "story": "Steady but slow: adjusted EBIT +3.3%. Part of profit comes from cash lent to Imperial, which may be renegotiated."
   },
   {
    "ticker": "MC",
@@ -191,12 +191,12 @@
    "story": "Q3 organic growth only +1% and Fashion and Leather Goods fell 5%. 44% below its high, but cheap is not enough."
   },
   {
-   "ticker": "TKMS",
+   "ticker": "MTX",
    "call": "watch",
-   "why": "mixed",
-   "name": "TKMS (submarines) \u00b7 Xetra",
-   "trigger": "WATCH. No buy. Reconsider only if new submarine or frigate orders (Canada, India, F127) are signed and the growth guide is raised; red team first.",
-   "story": "Revenue +24% and a record EUR 24.6B backlog, but next year is guided at only +2-5% growth with capex rising."
+   "why": "business",
+   "name": "MTU Aero Engines",
+   "trigger": "WATCH. No buy. MTU must say by Fri Jan 15 if it bids for Melrose. Reconsider after full-year results only if the rating holds and the 2027 margin guide tops 15%.",
+   "story": "A Melrose deal worth about EUR 12bn would weigh on the balance sheet. 9-month revenue +13% but adjusted EBIT only +5%."
   },
   {
    "ticker": "BRBY",
@@ -210,7 +210,7 @@
  "agenda": [
   {
    "date": "Mon 21",
-   "event": "Nasdaq-100 changes take effect (Anthropic in); SPYM and Microsoft checks after the close"
+   "event": "House vote on chip export bills; SPYM and Microsoft checks after the close"
   },
   {
    "date": "Tue 22",
@@ -222,7 +222,7 @@
   },
   {
    "date": "Thu 24",
-   "event": "US early close (22:00 Dubai); Amsterdam ruling on Meta smart glasses"
+   "event": "US early close (22:00 Dubai); Meta glasses ruling; Altria deadline for Imperial"
   },
   {
    "date": "Mon 28",
