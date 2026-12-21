@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T21:51:00Z",
+ "updatedAt": "2026-12-21T05:51:09Z",
  "updatedLabel": "Sat 19 Dec, 01:45 Dubai",
  "regime": {
   "score": 56,
@@ -42,19 +42,37 @@
   }
  ],
  "todo": {
-  "date": "2026-12-18",
-  "focus": "Navan hit its stop: make sure it is sold. No buy; quad witching and BoJ make Friday choppy.",
+  "date": "2026-12-21",
+  "focus": "Quiet start to a holiday week. Sell Navan if not yet sold; the Radar checks SPYM and Microsoft after the close.",
   "items": [
    {
-    "id": "f18etn",
-    "time": null,
-    "text": "Eaton is now WATCH until its Q4 report: no order; cancel any ETN limit if placed",
+    "id": "m21open",
+    "time": "18:15",
+    "text": "Open the Radar: the 9:00 ET run posts today's lab trades or says none",
     "done": false
    },
    {
-    "id": "f18pos",
+    "id": "m21nav",
+    "time": "19:00",
+    "text": "Navan: stop was hit Thu. Sell today if not yet sold (Fri close $34.04)",
+    "done": false
+   },
+   {
+    "id": "m21lab",
+    "time": "19:00",
+    "text": "Lab rules: respect the loss limits, buy after 19:00 Dubai, stop order right after",
+    "done": false
+   },
+   {
+    "id": "m21nv",
     "time": null,
-    "text": "Update the Radar with any filled orders (NAVN, GOOGL); mark CBRS sold",
+    "text": "Nvidia: HOLD (Fri close $141.22). No add, no panic sell",
+    "done": false
+   },
+   {
+    "id": "m21chk",
+    "time": "01:00",
+    "text": "After the close: Radar decides on SPYM (BUY 7 limit $80.70) and MSFT close 2 of 3. No order before",
     "done": false
    }
   ]
