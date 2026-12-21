@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-21T20:51:00Z",
- "updatedLabel": "Tue 22 Dec, 00:15 Dubai",
+ "updatedAt": "2026-12-21T21:51:00Z",
+ "updatedLabel": "Tue 22 Dec, 01:45 Dubai",
  "regime": {
   "score": 57,
   "label": "Neutral",
-  "summary": "S&P 500 up about 0.5% Mon at 7,339, well above 6,910. VIX about 17.2. 10-year 5.02%, January Fed hike priced. Chip stocks weak before the House chip vote. PCE Wed. Holiday week: early close Thu Dec 24, closed Fri Dec 25."
+  "summary": "S&P 500 about 7,342 at 3:50 PM ET (+0.56%), well above 6,910. VIX about 17. 10-year 5.01%, a January Fed hike is priced. Chip stocks weak on the export bill. PCE Wed. Early close Thu Dec 24, closed Fri Dec 25."
  },
- "brief": "Stocks hold a 0.5% gain, but chip-equipment makers fall 4-5% before tonight's House vote on the chip export bill (about 01:00 Dubai). No buy, no lab trade, no rocket; hold Nvidia, and the Radar decides on SPYM and Microsoft after the close.",
+ "brief": "US stocks rose for a fourth day (S&P 500 about +0.6%), but chip-equipment names fell about 5% before the House vote on the chip export bill, whose result is not confirmed yet. No order tonight: SPYM waits for Wednesday's PCE inflation, Microsoft waits for Tuesday's close, hold Nvidia.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,339",
-   "change": 0.5
+   "value": "7,343",
+   "change": 0.6
   },
   {
    "name": "Stoxx 600",
@@ -20,23 +20,23 @@
   },
   {
    "name": "VIX (fear)",
-   "value": "17.2",
-   "change": -1.2,
+   "value": "17.0",
+   "change": -2.1,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,619",
-   "change": -0.9
+   "value": "$3,633",
+   "change": -1.2
   },
   {
    "name": "Brent oil",
-   "value": "$90.5",
-   "change": 0.6
+   "value": "$90.0",
+   "change": 0.0
   },
   {
    "name": "US 10y",
-   "value": "5.02%",
+   "value": "5.01%",
    "change": null,
    "invert": true
   }
@@ -66,13 +66,19 @@
    {
     "id": "m21nv",
     "time": null,
-    "text": "Nvidia: HOLD (about $141 at 00:10 Dubai). House chip vote pending: no add, no panic sell",
+    "text": "Nvidia: HOLD (about $141). House chip vote result not confirmed yet: no add, no panic sell",
     "done": false
    },
    {
     "id": "m21chk",
     "time": "01:00",
-    "text": "After the close: Radar decides on SPYM (BUY 7 limit $80.70) and MSFT close 2 of 3. No order before",
+    "text": "SPYM: no order tonight (red team scrapped the $80.70 limit). Next check after Wed close",
+    "done": false
+   },
+   {
+    "id": "m21ms",
+    "time": "01:00",
+    "text": "Microsoft stays WAIT: Mon close not confirmed. Earliest BUY 1 after the Tue Dec 22 close",
     "done": false
    }
   ]
@@ -113,17 +119,17 @@
   {
    "ticker": "ISRG",
    "call": "wait",
-   "why": "mixed",
+   "why": "business",
    "name": "Intuitive Surgical (da Vinci)",
-   "trigger": "WATCH. No order. After the Q4 report (late Jan 2027): only if US procedures stop slowing and the 2027 guide stays well above the 3-5% price cut. $415 is a ceiling.",
-   "story": "Revenue +22%, procedures about +15%, operating margin about 42%. About 28% below its high."
+   "trigger": "WATCH. No order. After the Q4 report (late Jan 2027): only if US procedure growth stops slowing (Q3: 10%) and the 2027 guide stays above about 12%. Below that, AVOID.",
+   "story": "Revenue +22%, procedures about +15%, operating margin about 42%. About 28% below its high, but US growth is slowing."
   },
   {
    "ticker": "MSFT",
    "call": "wait",
    "why": "mixed",
    "name": "Microsoft",
-   "trigger": "WAIT. No order. Fri was close 1 of 3 above $440. After the Tue Dec 22 close: BUY 1 only after 3 closes above $440 and XLK above its 50-day twice; red team first.",
+   "trigger": "WAIT. No order. Fri was close 1 of 3 above $440; Mon close not confirmed. BUY 1 only after 3 closes above $440 and XLK above its 50-day twice, never in the 5 sessions before the late-Jan report.",
    "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower, near the 200-day average."
   },
   {
@@ -131,7 +137,7 @@
    "call": "wait",
    "why": "core",
    "name": "S&P 500 ETF (SPYM)",
-   "trigger": "WAIT. From the Mon Dec 21 close: BUY 7 at the lower of $80.70 and the close, only if the S&P 500 closed above 6,910 twice, no new Nvidia low, VIX under 30.",
+   "trigger": "WAIT. No resting order. After the Wed Dec 23 close: BUY 6 at or below that close, only if the S&P 500 closes above 7,000 and VIX is below 25. Valid to Thu Dec 24 only.",
    "story": "The 500 biggest US companies for 0.02% a year. About 3.5% below its high after a -3% month."
   },
   {
@@ -159,20 +165,20 @@
    "story": "Q3 sales +13.5% and the 2026 guide raised to about +12%. About 32x 2026 profit: cheap vs its history, not vs peers."
   },
   {
-   "ticker": "ORCL",
-   "call": "watch",
-   "why": "event",
-   "name": "EVENT: AI rally",
-   "trigger": "WATCH. No chase, no lab trade: the move is sector-wide, not company news. Oracle is up 24% in 5 sessions. Revisit only if SMH closes above its 50-day (about $488) twice.",
-   "story": "A broad mood lift, not new company figures. Chip and software ETFs are still below their 50-day averages."
-  },
-  {
    "ticker": "KLAC",
    "call": "watch",
    "why": "mixed",
    "name": "Chip equipment (KLA, Lam, Applied)",
-   "trigger": "WATCH. No buy while SMH is below its 50-day. Revisit KLA after the House vote result and 2 sessions after its next report, if China sales hold near the high-20s% guide.",
-   "story": "Fell 4-5% before the House chip export vote. KLA revenue +29%, but China was 34.5% of sales and services grew only 14%."
+   "trigger": "WATCH. No buy while SMH is below its 50-day. Check the House result Tue. Revisit KLA 2 sessions after its next report, if China sales hold near the high-20s% guide.",
+   "story": "Fell about 5% before the House chip export vote. KLA revenue +29%, but China was 34.5% of sales and services grew only 14%."
+  },
+  {
+   "ticker": "EL",
+   "call": "watch",
+   "why": "mixed",
+   "name": "EssilorLuxottica \u00b7 Paris",
+   "trigger": "WATCH. No buy. Meta glasses court ruling by Thu Dec 24: a ban turns it to AVOID. Reconsider 2 sessions after full-year results, only if Q4 sales grow at constant currency.",
+   "story": "The core is slowing (Q3 sales +7.2%, wholesale +3.4%) and smart glasses may fall in Q4. Cheap vs its past, but no sign sales stop slowing."
   },
   {
    "ticker": "MU",
@@ -209,16 +215,12 @@
  ],
  "agenda": [
   {
-   "date": "Mon 21",
-   "event": "House vote on chip export bills; SPYM and Microsoft checks after the close"
-  },
-  {
    "date": "Tue 22",
-   "event": "FDA decision on Mineralys (MLYS); consumer confidence; Paychex and KB Home results"
+   "event": "House chip bill result; consumer confidence (19:00 Dubai); Paychex, KB Home; FDA on Mineralys"
   },
   {
    "date": "Wed 23",
-   "event": "US November PCE inflation, Q3 GDP and durable goods (17:30 Dubai)"
+   "event": "US November PCE inflation, Q3 GDP and durable goods (17:30 Dubai); SPYM check after the close"
   },
   {
    "date": "Thu 24",
@@ -239,6 +241,10 @@
   {
    "date": "Mon 11 Jan",
    "event": "Brunello Cucinelli preliminary 2026 sales"
+  },
+  {
+   "date": "Fri 15 Jan",
+   "event": "MTU must say whether it bids for Melrose"
   }
  ]
 }
