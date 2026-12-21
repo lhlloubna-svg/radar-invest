@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-21T19:51:21Z",
- "updatedLabel": "Mon 21 Dec, 23:18 Dubai",
+ "updatedAt": "2026-12-21T20:51:00Z",
+ "updatedLabel": "Tue 22 Dec, 00:15 Dubai",
  "regime": {
   "score": 57,
   "label": "Neutral",
@@ -66,7 +66,7 @@
    {
     "id": "m21nv",
     "time": null,
-    "text": "Nvidia: HOLD (about $142.80). House chip vote about 01:00 Dubai: no add, no panic sell",
+    "text": "Nvidia: HOLD (about $141 at 00:10 Dubai). House chip vote pending: no add, no panic sell",
     "done": false
    },
    {
