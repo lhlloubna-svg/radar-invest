@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-21T16:51:30Z",
- "updatedLabel": "Mon 21 Dec, 20:45 Dubai",
+ "updatedAt": "2026-12-21T19:51:21Z",
+ "updatedLabel": "Mon 21 Dec, 23:18 Dubai",
  "regime": {
-  "score": 56,
+  "score": 57,
   "label": "Neutral",
-  "summary": "S&P 500 up about 0.5-0.8% Mon, well above 6,910. VIX about 17.3. 10-year 5.03%, back above 5% with a January Fed hike about 83% priced. Brent about $90. PCE inflation Wed. Holiday week: early close Thu Dec 24, closed Fri Dec 25."
+  "summary": "S&P 500 up about 0.5% Mon at 7,339, well above 6,910. VIX about 17.2. 10-year 5.02%, January Fed hike priced. Chip stocks weak before the House chip vote. PCE Wed. Holiday week: early close Thu Dec 24, closed Fri Dec 25."
  },
- "brief": "Stocks are firmer on Monday, led by Alphabet and the AI names, but chip ETFs stay below their 50-day averages and the House votes on chip export bills tonight. No buy, no lab trade, no rocket; the Radar decides on SPYM and Microsoft after the close.",
+ "brief": "Stocks hold a 0.5% gain, but chip-equipment makers fall 4-5% before tonight's House vote on the chip export bill (about 01:00 Dubai). No buy, no lab trade, no rocket; hold Nvidia, and the Radar decides on SPYM and Microsoft after the close.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,340",
+   "value": "7,339",
    "change": 0.5
   },
   {
@@ -20,23 +20,23 @@
   },
   {
    "name": "VIX (fear)",
-   "value": "17.3",
-   "change": -0.7,
+   "value": "17.2",
+   "change": -1.2,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,630",
-   "change": -0.7
+   "value": "$3,619",
+   "change": -0.9
   },
   {
    "name": "Brent oil",
-   "value": "$90.2",
-   "change": 0.2
+   "value": "$90.5",
+   "change": 0.6
   },
   {
    "name": "US 10y",
-   "value": "5.03%",
+   "value": "5.02%",
    "change": null,
    "invert": true
   }
@@ -66,7 +66,7 @@
    {
     "id": "m21nv",
     "time": null,
-    "text": "Nvidia: HOLD (about $142.80). House votes on chip bills tonight: no add, no panic sell",
+    "text": "Nvidia: HOLD (about $142.80). House chip vote about 01:00 Dubai: no add, no panic sell",
     "done": false
    },
    {
@@ -167,6 +167,14 @@
    "story": "A broad mood lift, not new company figures. Chip and software ETFs are still below their 50-day averages."
   },
   {
+   "ticker": "KLAC",
+   "call": "watch",
+   "why": "mixed",
+   "name": "Chip equipment (KLA, Lam, Applied)",
+   "trigger": "WATCH. No buy while SMH is below its 50-day. Revisit KLA after the House vote result and 2 sessions after its next report, if China sales hold near the high-20s% guide.",
+   "story": "Fell 4-5% before the House chip export vote. KLA revenue +29%, but China was 34.5% of sales and services grew only 14%."
+  },
+  {
    "ticker": "MU",
    "call": "watch",
    "why": "mixed",
@@ -197,14 +205,6 @@
    "name": "MTU Aero Engines",
    "trigger": "WATCH. No buy. MTU must say by Fri Jan 15 if it bids for Melrose. Reconsider after full-year results only if the rating holds and the 2027 margin guide tops 15%.",
    "story": "A Melrose deal worth about EUR 12bn would weigh on the balance sheet. 9-month revenue +13% but adjusted EBIT only +5%."
-  },
-  {
-   "ticker": "BRBY",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Burberry \u00b7 London",
-   "trigger": "WATCH. No buy. Reconsider 2 sessions after the Q3 update (about Jan 21), only if comparable sales stay at +4% or better and Hermes stops making new lows; red team first.",
-   "story": "Recovering: H1 revenue +6%, comparable sales +4%, Americas +12%. But Europe still shrinks and China slowed to +5% in Q2."
   }
  ],
  "agenda": [
