@@ -1,33 +1,33 @@
 {
- "updatedAt": "2026-12-22T15:51:43Z",
- "updatedLabel": "Tue 22 Dec, 20:10 Dubai",
+ "updatedAt": "2026-12-22T17:51:06Z",
+ "updatedLabel": "Tue 22 Dec, 21:30 Dubai",
  "regime": {
   "score": 40,
   "label": "Cautious",
   "summary": "S&P 500 about 7,320 (-0.5%), still above 7,000; VIX about 17.7. SMH about -5% and below its 50-day; the 10-year is at 5.0% and consumer confidence fell to 92.2. PCE Wed, half day Thu, closed Fri."
  },
- "brief": "Chips and AI hardware fall 4-14% on the unsigned export bill, and consumer confidence missed badly (92.2 vs 102). Today: hold Nvidia, no buy, no lab trade and no rocket.",
+ "brief": "Chips keep falling on the unsigned export bill (Nvidia about -4.5%) and consumer confidence missed badly, while the S&P 500 is only about -0.75%. Today: hold Nvidia, no buy, no lab trade, no rocket.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,320",
-   "change": -0.5
+   "value": "7,294",
+   "change": -0.75
   },
   {
    "name": "Stoxx 600",
    "value": "651",
-   "change": 0.6
+   "change": 0.7
   },
   {
    "name": "VIX (fear)",
-   "value": "17.7",
-   "change": null,
+   "value": "17.5",
+   "change": 3.1,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,579",
-   "change": -1.0
+   "value": "$3,618",
+   "change": -0.5
   },
   {
    "name": "Brent oil",
@@ -36,7 +36,7 @@
   },
   {
    "name": "US 10y",
-   "value": "5.01%",
+   "value": "5.02%",
    "change": null,
    "invert": true
   }
@@ -54,7 +54,7 @@
    {
     "id": "d22nvda",
     "time": "18:30",
-    "text": "Nvidia is about -4% at $136 on the unsigned chip bill: HOLD, no add, no panic sell",
+    "text": "Nvidia is about -4.5% at $135 on the unsigned chip bill: HOLD, no add, no panic sell",
     "done": false
    },
    {
@@ -163,7 +163,7 @@
    "call": "watch",
    "why": "mixed",
    "name": "AI hardware (Vertiv, Dell, Coherent)",
-   "trigger": "WATCH. No buy: adds AI exposure and a new rule can limit sales. Revisit Vertiv or Dell only after Trump signs or vetoes the chip bill and SMH holds its 50-day.",
+   "trigger": "WATCH. No buy: more AI exposure and a new rule can limit sales. Revisit Vertiv or Dell only after Trump acts on the chip bill and SMH closes 2 days above its 50-day.",
    "story": "Vertiv sales +61% and Dell raised its guide, but Vertiv will stop sharing orders and Coherent and Fabrinet burn cash."
   },
   {
