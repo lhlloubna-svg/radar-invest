@@ -1,84 +1,78 @@
 {
- "updatedAt": "2026-12-21T21:51:00Z",
- "updatedLabel": "Tue 22 Dec, 01:45 Dubai",
+ "updatedAt": "2026-12-22T14:51:49Z",
+ "updatedLabel": "Tue 22 Dec, 18:50 Dubai",
  "regime": {
-  "score": 57,
-  "label": "Neutral",
-  "summary": "S&P 500 about 7,342 at 3:50 PM ET (+0.56%), well above 6,910. VIX about 17. 10-year 5.01%, a January Fed hike is priced. Chip stocks weak on the export bill. PCE Wed. Early close Thu Dec 24, closed Fri Dec 25."
+  "score": 45,
+  "label": "Cautious",
+  "summary": "S&P 500 closed Mon at 7,349, well above 6,910, VIX about 17.6. But chips drop about 5% pre-market on the export bill, SMH and XLK are below their 50-day averages and the 10-year is above 5%. PCE Wed, half day Thu, closed Fri."
  },
- "brief": "US stocks rose for a fourth day (S&P 500 about +0.6%), but chip-equipment names fell about 5% before the House vote on the chip export bill, whose result is not confirmed yet. No order tonight: SPYM waits for Wednesday's PCE inflation, Microsoft waits for Tuesday's close, hold Nvidia.",
+ "brief": "Chips fall about 5% before the US open after Congress approved the export bill, while the rest of the market is near flat. Today: hold Nvidia, no buy, no lab trade and no rocket.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,343",
-   "change": 0.6
+   "value": "7,349",
+   "change": 0.7
   },
   {
    "name": "Stoxx 600",
-   "value": "647",
-   "change": 0.5
+   "value": "652",
+   "change": 0.7
   },
   {
    "name": "VIX (fear)",
-   "value": "17.0",
-   "change": -2.1,
+   "value": "17.6",
+   "change": 3.4,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,633",
-   "change": -1.2
+   "value": "$3,592",
+   "change": -0.7
   },
   {
    "name": "Brent oil",
-   "value": "$90.0",
-   "change": 0.0
+   "value": "$93.3",
+   "change": 3.0
   },
   {
    "name": "US 10y",
-   "value": "5.01%",
+   "value": "5.03%",
    "change": null,
    "invert": true
   }
  ],
  "todo": {
-  "date": "2026-12-21",
-  "focus": "Quiet start to a holiday week. Sell Navan if still held; the Radar checks SPYM and Microsoft after the close.",
+  "date": "2026-12-22",
+  "focus": "Chips drop on the export bill: hold Nvidia, no buy, no lab trade today.",
   "items": [
    {
-    "id": "m21open",
+    "id": "d22open",
     "time": "18:15",
-    "text": "No lab trade and no rocket today: AI rally is sector-wide; Vistra failed the stop rule",
+    "text": "No lab trade and no rocket today: chips sell off on the bill; Gilead swing failed the red team",
     "done": false
    },
    {
-    "id": "m21nav",
+    "id": "d22nvda",
+    "time": "18:30",
+    "text": "Nvidia may open about 5% lower on the chip bill: HOLD, no add, no panic sell",
+    "done": false
+   },
+   {
+    "id": "d22nav",
     "time": "19:00",
-    "text": "Navan: stop was hit Thu. Sell today if not yet sold (about $32.20 now)",
+    "text": "Navan: stop was hit Thu Dec 17. Sell if not yet sold",
     "done": false
    },
    {
-    "id": "m21lab",
+    "id": "d22lab",
     "time": "19:00",
     "text": "Lab rules: respect the loss limits, buy after 19:00 Dubai, stop order right after",
     "done": false
    },
    {
-    "id": "m21nv",
-    "time": null,
-    "text": "Nvidia: HOLD (about $141). House chip vote result not confirmed yet: no add, no panic sell",
-    "done": false
-   },
-   {
-    "id": "m21chk",
+    "id": "d22ms",
     "time": "01:00",
-    "text": "SPYM: no order tonight (red team scrapped the $80.70 limit). Next check after Wed close",
-    "done": false
-   },
-   {
-    "id": "m21ms",
-    "time": "01:00",
-    "text": "Microsoft stays WAIT: Mon close not confirmed. Earliest BUY 1 after the Tue Dec 22 close",
+    "text": "Microsoft stays WAIT even if it closes above $440 tonight: XLK is still under its 50-day",
     "done": false
    }
   ]
@@ -129,7 +123,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Microsoft",
-   "trigger": "WAIT. No order. Fri was close 1 of 3 above $440; Mon close not confirmed. BUY 1 only after 3 closes above $440 and XLK above its 50-day twice, never in the 5 sessions before the late-Jan report.",
+   "trigger": "WAIT. Fri and Mon closed above $440 (2 of 3). BUY 1 only after a third close above $440 and XLK above its 50-day twice, never in the 5 sessions before the late-Jan report.",
    "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower, near the 200-day average."
   },
   {
@@ -165,12 +159,28 @@
    "story": "Q3 sales +13.5% and the 2026 guide raised to about +12%. About 32x 2026 profit: cheap vs its history, not vs peers."
   },
   {
+   "ticker": "CRM",
+   "call": "watch",
+   "why": "mixed",
+   "name": "Software (Salesforce, ServiceNow)",
+   "trigger": "WATCH. No buy. ServiceNow: 2 sessions after its Q4 report (about Jan 27) only if cRPO grows 18.5%+. Salesforce: only after its late-Feb report if cRPO is back at 10%+.",
+   "story": "Both look cheap vs their 5-year averages, but core growth is slowing. Salesforce is a business drop, ServiceNow mixed."
+  },
+  {
+   "ticker": "HAS",
+   "call": "watch",
+   "why": "mixed",
+   "name": "Hasbro",
+   "trigger": "WATCH. No buy. Reconsider 2 sessions after the Q4 report (Feb 2027), only if Magic still grows and the 2027 EPS guide shows growth; red team first.",
+   "story": "Q3 revenue +15% and Magic +34%, but Magic is about 80% of operating profit and 2027 EPS is seen almost flat."
+  },
+  {
    "ticker": "KLAC",
    "call": "watch",
    "why": "mixed",
    "name": "Chip equipment (KLA, Lam, Applied)",
-   "trigger": "WATCH. No buy while SMH is below its 50-day. Check the House result Tue. Revisit KLA 2 sessions after its next report, if China sales hold near the high-20s% guide.",
-   "story": "Fell about 5% before the House chip export vote. KLA revenue +29%, but China was 34.5% of sales and services grew only 14%."
+   "trigger": "WATCH. No buy while SMH is below its 50-day. Watch for Trump's decision on the export bill. Revisit KLA or ASML 2 sessions after their Q4 reports, if China sales hold.",
+   "story": "China was 34.5% of KLA's sales. KLA revenue +29%, but services grew only 14% and China is guided down."
   },
   {
    "ticker": "EL",
@@ -181,14 +191,6 @@
    "story": "The core is slowing (Q3 sales +7.2%, wholesale +3.4%) and smart glasses may fall in Q4. Cheap vs its past, but no sign sales stop slowing."
   },
   {
-   "ticker": "MU",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Micron",
-   "trigger": "WATCH. No buy: adds AI-chip exposure and SMH is below its 50-day. Reconsider 2 sessions after the late-March report, if the margin guide rises and SMH holds its 50-day.",
-   "story": "Record quarter, but the market prices a memory cycle near its peak: flat margin guide and fewer smartphones in H1 2027."
-  },
-  {
    "ticker": "LOG",
    "call": "watch",
    "why": "mixed",
@@ -197,26 +199,18 @@
    "story": "Steady but slow: adjusted EBIT +3.3%. Part of profit comes from cash lent to Imperial, which may be renegotiated."
   },
   {
-   "ticker": "MC",
+   "ticker": "MU",
    "call": "watch",
-   "why": "business",
-   "name": "LVMH \u00b7 Paris",
-   "trigger": "WATCH. No buy. Reconsider 2 sessions after full-year results (late Jan 2027), only if Fashion and Leather Goods grows in Q4 alone; red team first.",
-   "story": "Q3 organic growth only +1% and Fashion and Leather Goods fell 5%. 44% below its high, but cheap is not enough."
-  },
-  {
-   "ticker": "MTX",
-   "call": "watch",
-   "why": "business",
-   "name": "MTU Aero Engines",
-   "trigger": "WATCH. No buy. MTU must say by Fri Jan 15 if it bids for Melrose. Reconsider after full-year results only if the rating holds and the 2027 margin guide tops 15%.",
-   "story": "A Melrose deal worth about EUR 12bn would weigh on the balance sheet. 9-month revenue +13% but adjusted EBIT only +5%."
+   "why": "mixed",
+   "name": "Micron",
+   "trigger": "WATCH. No buy: adds AI-chip exposure and SMH is below its 50-day. Reconsider 2 sessions after the late-March report, if the margin guide rises and SMH holds its 50-day.",
+   "story": "Record quarter, but the market prices a memory cycle near its peak: flat margin guide and fewer smartphones in H1 2027."
   }
  ],
  "agenda": [
   {
    "date": "Tue 22",
-   "event": "House chip bill result; consumer confidence (19:00 Dubai); Paychex, KB Home; FDA on Mineralys"
+   "event": "Chip export bill waits for Trump; consumer confidence (19:00 Dubai); KB Home after the close"
   },
   {
    "date": "Wed 23",
