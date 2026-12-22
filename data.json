@@ -1,42 +1,42 @@
 {
- "updatedAt": "2026-12-22T14:51:49Z",
- "updatedLabel": "Tue 22 Dec, 18:50 Dubai",
+ "updatedAt": "2026-12-22T15:51:43Z",
+ "updatedLabel": "Tue 22 Dec, 20:10 Dubai",
  "regime": {
-  "score": 45,
+  "score": 40,
   "label": "Cautious",
-  "summary": "S&P 500 closed Mon at 7,349, well above 6,910, VIX about 17.6. But chips drop about 5% pre-market on the export bill, SMH and XLK are below their 50-day averages and the 10-year is above 5%. PCE Wed, half day Thu, closed Fri."
+  "summary": "S&P 500 about 7,320 (-0.5%), still above 7,000; VIX about 17.7. SMH about -5% and below its 50-day; the 10-year is at 5.0% and consumer confidence fell to 92.2. PCE Wed, half day Thu, closed Fri."
  },
- "brief": "Chips fall about 5% before the US open after Congress approved the export bill, while the rest of the market is near flat. Today: hold Nvidia, no buy, no lab trade and no rocket.",
+ "brief": "Chips and AI hardware fall 4-14% on the unsigned export bill, and consumer confidence missed badly (92.2 vs 102). Today: hold Nvidia, no buy, no lab trade and no rocket.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,349",
-   "change": 0.7
+   "value": "7,320",
+   "change": -0.5
   },
   {
    "name": "Stoxx 600",
-   "value": "652",
-   "change": 0.7
+   "value": "651",
+   "change": 0.6
   },
   {
    "name": "VIX (fear)",
-   "value": "17.6",
-   "change": 3.4,
+   "value": "17.7",
+   "change": null,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,592",
-   "change": -0.7
+   "value": "$3,579",
+   "change": -1.0
   },
   {
    "name": "Brent oil",
-   "value": "$93.3",
+   "value": "$93",
    "change": 3.0
   },
   {
    "name": "US 10y",
-   "value": "5.03%",
+   "value": "5.01%",
    "change": null,
    "invert": true
   }
@@ -54,7 +54,7 @@
    {
     "id": "d22nvda",
     "time": "18:30",
-    "text": "Nvidia may open about 5% lower on the chip bill: HOLD, no add, no panic sell",
+    "text": "Nvidia is about -4% at $136 on the unsigned chip bill: HOLD, no add, no panic sell",
     "done": false
    },
    {
@@ -72,7 +72,7 @@
    {
     "id": "d22ms",
     "time": "01:00",
-    "text": "Microsoft stays WAIT even if it closes above $440 tonight: XLK is still under its 50-day",
+    "text": "Microsoft stays WAIT even if it closes above $440 tonight: XLK's 50-day is not confirmed",
     "done": false
    }
   ]
@@ -123,7 +123,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Microsoft",
-   "trigger": "WAIT. Fri and Mon closed above $440 (2 of 3). BUY 1 only after a third close above $440 and XLK above its 50-day twice, never in the 5 sessions before the late-Jan report.",
+   "trigger": "WAIT. Fri and Mon closed above $440 (2 of 3). BUY 1 only after a third close above $440 and XLK above its 50-day twice; not in the 5 sessions before the Jan report.",
    "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower, near the 200-day average."
   },
   {
@@ -159,12 +159,28 @@
    "story": "Q3 sales +13.5% and the 2026 guide raised to about +12%. About 32x 2026 profit: cheap vs its history, not vs peers."
   },
   {
+   "ticker": "VRT",
+   "call": "watch",
+   "why": "mixed",
+   "name": "AI hardware (Vertiv, Dell, Coherent)",
+   "trigger": "WATCH. No buy: adds AI exposure and a new rule can limit sales. Revisit Vertiv or Dell only after Trump signs or vetoes the chip bill and SMH holds its 50-day.",
+   "story": "Vertiv sales +61% and Dell raised its guide, but Vertiv will stop sharing orders and Coherent and Fabrinet burn cash."
+  },
+  {
    "ticker": "CRM",
    "call": "watch",
    "why": "mixed",
    "name": "Software (Salesforce, ServiceNow)",
    "trigger": "WATCH. No buy. ServiceNow: 2 sessions after its Q4 report (about Jan 27) only if cRPO grows 18.5%+. Salesforce: only after its late-Feb report if cRPO is back at 10%+.",
    "story": "Both look cheap vs their 5-year averages, but core growth is slowing. Salesforce is a business drop, ServiceNow mixed."
+  },
+  {
+   "ticker": "EL",
+   "call": "watch",
+   "why": "mixed",
+   "name": "EssilorLuxottica \u00b7 Paris",
+   "trigger": "WATCH. No buy. Meta glasses court ruling by Thu Dec 24: a ban turns it to AVOID. Reconsider 2 sessions after full-year results, only if Q4 sales grow at constant currency.",
+   "story": "The core is slowing (Q3 sales +7.2%, wholesale +3.4%) and smart glasses may fall in Q4. Cheap vs its past, but no sign sales stop slowing."
   },
   {
    "ticker": "HAS",
@@ -183,28 +199,12 @@
    "story": "China was 34.5% of KLA's sales. KLA revenue +29%, but services grew only 14% and China is guided down."
   },
   {
-   "ticker": "EL",
-   "call": "watch",
-   "why": "mixed",
-   "name": "EssilorLuxottica \u00b7 Paris",
-   "trigger": "WATCH. No buy. Meta glasses court ruling by Thu Dec 24: a ban turns it to AVOID. Reconsider 2 sessions after full-year results, only if Q4 sales grow at constant currency.",
-   "story": "The core is slowing (Q3 sales +7.2%, wholesale +3.4%) and smart glasses may fall in Q4. Cheap vs its past, but no sign sales stop slowing."
-  },
-  {
    "ticker": "LOG",
    "call": "watch",
    "why": "mixed",
    "name": "Logista \u00b7 Madrid",
    "trigger": "WATCH. No buy: a sale of about 20% of the shares is likely. Reconsider after that sale price is known and Altria's Imperial deadline (Thu Dec 24); red team first.",
    "story": "Steady but slow: adjusted EBIT +3.3%. Part of profit comes from cash lent to Imperial, which may be renegotiated."
-  },
-  {
-   "ticker": "MU",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Micron",
-   "trigger": "WATCH. No buy: adds AI-chip exposure and SMH is below its 50-day. Reconsider 2 sessions after the late-March report, if the margin guide rises and SMH holds its 50-day.",
-   "story": "Record quarter, but the market prices a memory cycle near its peak: flat margin guide and fewer smartphones in H1 2027."
   }
  ],
  "agenda": [
