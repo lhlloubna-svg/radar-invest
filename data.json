@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-23T20:51:23Z",
- "updatedLabel": "Thu 24 Dec, 00:15 Dubai",
+ "updatedAt": "2026-12-23T21:51:34Z",
+ "updatedLabel": "Thu 24 Dec, 01:55 Dubai",
  "regime": {
-  "score": 42,
+  "score": 45,
   "label": "Cautious",
-  "summary": "S&P 500 up about 0.3-0.6% near 7,340-7,360 (sources differ). VIX about 16.3, 10-year 5.03%, Brent about $90 (-3.8%). Chip bill unsigned. Half day Thu, closed Fri."
+  "summary": "S&P 500 closed 7,378 (+0.8%), Nasdaq +1.1%, VIX 15.8, 10-year 5.03%. Core inflation 3.4% keeps a January hike priced. Chip bill unsigned. Half day Thu, closed Fri."
  },
- "brief": "Stocks up a little, VIX near 16, chip bill still unsigned with no decision time confirmed. No buy, no lab trade, no rocket; after the close the Radar checks SPYM (BUY 6).",
+ "brief": "Stocks closed higher (S&P 500 +0.8%, VIX 15.8) and the chip bill is still unsigned. Thursday: place one limit order, BUY 6 SPYM at $86.40, valid only until the 22:00 Dubai early close.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,358",
-   "change": 0.55
+   "value": "7,378",
+   "change": 0.82
   },
   {
    "name": "Stoxx 600",
@@ -20,14 +20,14 @@
   },
   {
    "name": "VIX (fear)",
-   "value": "16.3",
-   "change": -5.88,
+   "value": "15.8",
+   "change": -9.09,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,615",
-   "change": 0.21
+   "value": "$3,636",
+   "change": 0.79
   },
   {
    "name": "Brent oil",
@@ -58,26 +58,22 @@
     "done": false
    },
    {
-    "id": "c23lab",
-    "time": "18:30",
-    "text": "No lab trade and no rocket today: nothing passed the risk rules before the holiday",
-    "done": false
-   },
-   {
     "id": "c23nvda",
     "time": "18:30",
     "text": "Nvidia: HOLD, no add while chips (SMH) stay below their 50-day average",
-    "done": false
-   },
-   {
-    "id": "w23spy",
-    "time": "01:00",
-    "text": "After the close: Radar checks SPYM BUY 6 (S&P above 7,000, VIX below 25), order valid to Thu",
     "done": false
    }
   ]
  },
  "cards": [
+  {
+   "ticker": "SPYM",
+   "call": "buy",
+   "why": "core",
+   "name": "S&P 500 ETF (SPYM)",
+   "trigger": "BUY 6 SPYM with a limit at $86.40 (Wed close $86.42). Place it Thu; valid only until the early close (13:00 ET, 22:00 Dubai). Not filled: cancel, re-check Mon Dec 28.",
+   "story": "The 500 biggest US companies for 0.02% a year. 6% below its high, at 16.9x forward profit vs a 19.1x 10-year average."
+  },
   {
    "ticker": "CFR",
    "call": "wait",
@@ -99,7 +95,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Alphabet",
-   "trigger": "HOLD. No new order until 2 sessions after the Q4 report (early Feb), and only if Search growth is back at 12% or more. Under 10% turns a new buy to AVOID.",
+   "trigger": "HOLD. No second share until 2 sessions after the Q4 report (early Feb), and only if Search growth is back at 12% or more. Under 10%: AVOID.",
    "story": "Cloud sales doubled (+103% to $30.7B) and search still grew 12%. The Oct 29 profit miss was partly an $8.7B one-off investment loss."
   },
   {
@@ -133,14 +129,6 @@
    "name": "SAP",
    "trigger": "WAIT. No order before full-year results (Thu Jan 28). From Mon Feb 1: BUY up to 2 below $205 only if the cloud backlog guide shows 20%+ and XLK is above its 50-day twice.",
    "story": "Q3 cloud revenue +26%, cloud backlog +28%. About 21% below its high after the software fall; about 23x forward profit, not cheap vs peers."
-  },
-  {
-   "ticker": "SPYM",
-   "call": "wait",
-   "why": "core",
-   "name": "S&P 500 ETF (SPYM)",
-   "trigger": "WAIT. No resting order. After the Wed Dec 23 close: BUY 6 at or below that close, only if the S&P 500 closes above 7,000 and VIX is below 25. Valid to Thu Dec 24 only.",
-   "story": "The 500 biggest US companies for 0.02% a year. About 3.5% below its high after a -3% month."
   },
   {
    "ticker": "SU",
