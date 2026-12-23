@@ -1,54 +1,72 @@
 {
- "updatedAt": "2026-12-23T05:51:08Z",
- "updatedLabel": "Wed 23 Dec, 01:35 Dubai",
+ "updatedAt": "2026-12-23T16:51:45Z",
+ "updatedLabel": "Wed 23 Dec, 20:15 Dubai",
  "regime": {
   "score": 40,
   "label": "Cautious",
-  "summary": "S&P 500 closed -0.4%, its first loss in 5 days, still above 7,000; VIX about 17.6 earlier. Chips weak on the bill; 10-year at about 5.0%. PCE Wed, half day Thu, closed Fri."
+  "summary": "S&P 500 flat near 7,317. VIX about 16.7, 10-year 5.03%, Brent about $91 (-3%). Chip bill unsigned. Half day Thu, closed Fri."
  },
- "brief": "US stocks closed lower: S&P 500 -0.4%, Nasdaq -1.1%, as chips fell on the unsigned export bill; Europe rose a fourth day. Nothing to do tonight: hold Nvidia, no buy, no lab trade; PCE comes Wed at 17:30 Dubai.",
+ "brief": "Stocks are flat, VIX near 16.7, Brent down 3% and the chip export bill is still unsigned. No buy, no lab trade, no rocket now; the Radar checks SPYM (BUY 6) after the close.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,302",
-   "change": -0.4
+   "value": "7,317",
+   "change": null
   },
   {
    "name": "Stoxx 600",
-   "value": "651",
-   "change": 0.53
+   "value": "657",
+   "change": 1.06
   },
   {
    "name": "VIX (fear)",
-   "value": "17.6",
-   "change": 3.2,
+   "value": "16.7",
+   "change": -3.63,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,593",
-   "change": -0.6
+   "value": "$3,580",
+   "change": -0.51
   },
   {
    "name": "Brent oil",
-   "value": "$94",
-   "change": 3.3
+   "value": "$91",
+   "change": -3.32
   },
   {
    "name": "US 10y",
-   "value": "5.01%",
+   "value": "5.03%",
    "change": null,
    "invert": true
   }
  ],
  "todo": {
   "date": "2026-12-23",
-  "focus": "PCE inflation day. SPYM may become a BUY after the close.",
+  "focus": "Core inflation 3.4%, no lab trade or rocket. Only SPYM may become a BUY after the close.",
   "items": [
    {
-    "id": "w23pce",
-    "time": "17:30",
-    "text": "US PCE inflation at 17:30 Dubai: expect swings, no new order before it",
+    "id": "c23brk",
+    "time": "18:15",
+    "text": "Check the broker: cancel any old ETN, MSFT, SIE, EL, SU or HOOD order still open",
+    "done": false
+   },
+   {
+    "id": "c23pos",
+    "time": "18:15",
+    "text": "Update the positions log with today's fills",
+    "done": false
+   },
+   {
+    "id": "c23lab",
+    "time": "18:30",
+    "text": "No lab trade and no rocket today: nothing passed the risk rules before the holiday",
+    "done": false
+   },
+   {
+    "id": "c23nvda",
+    "time": "18:30",
+    "text": "Nvidia: HOLD, no add while chips (SMH) stay below their 50-day average",
     "done": false
    },
    {
@@ -105,8 +123,16 @@
    "call": "wait",
    "why": "mixed",
    "name": "Microsoft",
-   "trigger": "WAIT. Fri and Mon closed above $440 (2 of 3). BUY 1 only after a third close above $440 and XLK above its 50-day twice; not in the 5 sessions before the Jan report.",
+   "trigger": "WAIT. No order. The 3 closes above $440 are done. BUY 1 only once XLK closes above its 50-day (about $170) 2 sessions in a row; never on an earnings day.",
    "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower, near the 200-day average."
+  },
+  {
+   "ticker": "SAP",
+   "call": "wait",
+   "why": "mixed",
+   "name": "SAP",
+   "trigger": "WAIT. No order before full-year results (Thu Jan 28). From Mon Feb 1: BUY up to 2 below $205 only if the cloud backlog guide shows 20%+ and XLK is above its 50-day twice.",
+   "story": "Q3 cloud revenue +26%, cloud backlog +28%. About 21% below its high after the software fall; about 23x forward profit, not cheap vs peers."
   },
   {
    "ticker": "SPYM",
@@ -141,20 +167,20 @@
    "story": "Q3 sales +13.5% and the 2026 guide raised to about +12%. About 32x 2026 profit: cheap vs its history, not vs peers."
   },
   {
-   "ticker": "VRT",
+   "ticker": "CDNS",
    "call": "watch",
    "why": "mixed",
-   "name": "AI hardware (Vertiv, Dell, Coherent)",
-   "trigger": "WATCH. No buy: more AI exposure and a new rule can limit sales. Revisit Vertiv or Dell only after Trump acts on the chip bill and SMH closes 2 days above its 50-day.",
-   "story": "Vertiv sales +61% and Dell raised its guide, but Vertiv will stop sharing orders and Coherent and Fabrinet burn cash."
+   "name": "Chip design software (Cadence, Synopsys)",
+   "trigger": "WATCH. No buy. Revisit only after Trump acts on the chip bill, SMH closes 2 days above its 50-day, and late-Feb reports show recurring growth no longer slowing.",
+   "story": "Cadence -13.9% and Synopsys -10.7% on the export bill and AI fears. Partly mood, but Cadence recurring growth slowed to 18% and its margin fell."
   },
   {
-   "ticker": "CRM",
+   "ticker": "TGT",
    "call": "watch",
    "why": "mixed",
-   "name": "Software (Salesforce, ServiceNow)",
-   "trigger": "WATCH. No buy. ServiceNow: 2 sessions after its Q4 report (about Jan 27) only if cRPO grows 18.5%+. Salesforce: only after its late-Feb report if cRPO is back at 10%+.",
-   "story": "Both look cheap vs their 5-year averages, but core growth is slowing. Salesforce is a business drop, ServiceNow mixed."
+   "name": "US retail (Target, Best Buy, Ulta)",
+   "trigger": "WATCH. No buy before Target's Q4 report and 2027 guide (early March). Reconsider only if the 2027 EPS guide holds up without tariff refunds; red team first.",
+   "story": "Looks like mood, but part of Target's profit came from tariff refunds, apparel sales fell 3.8%, and Goldman rates it Sell."
   },
   {
    "ticker": "EL",
@@ -165,42 +191,30 @@
    "story": "The core is slowing (Q3 sales +7.2%, wholesale +3.4%) and smart glasses may fall in Q4. Cheap vs its past, but no sign sales stop slowing."
   },
   {
-   "ticker": "HAS",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Hasbro",
-   "trigger": "WATCH. No buy. Reconsider 2 sessions after the Q4 report (Feb 2027), only if Magic still grows and the 2027 EPS guide shows growth; red team first.",
-   "story": "Q3 revenue +15% and Magic +34%, but Magic is about 80% of operating profit and 2027 EPS is seen almost flat."
-  },
-  {
-   "ticker": "KLAC",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Chip equipment (KLA, Lam, Applied)",
-   "trigger": "WATCH. No buy while SMH is below its 50-day. Watch for Trump's decision on the export bill. Revisit KLA or ASML 2 sessions after their Q4 reports, if China sales hold.",
-   "story": "China was 34.5% of KLA's sales. KLA revenue +29%, but services grew only 14% and China is guided down."
-  },
-  {
    "ticker": "LOG",
    "call": "watch",
    "why": "mixed",
    "name": "Logista \u00b7 Madrid",
    "trigger": "WATCH. No buy: a sale of about 20% of the shares is likely. Reconsider after that sale price is known and Altria's Imperial deadline (Thu Dec 24); red team first.",
    "story": "Steady but slow: adjusted EBIT +3.3%. Part of profit comes from cash lent to Imperial, which may be renegotiated."
+  },
+  {
+   "ticker": "VRT",
+   "call": "watch",
+   "why": "mixed",
+   "name": "AI hardware (Vertiv, Dell, Coherent)",
+   "trigger": "WATCH. No buy: more AI exposure and a new rule can limit sales. Revisit Vertiv or Dell only after Trump acts on the chip bill and SMH closes 2 days above its 50-day.",
+   "story": "Vertiv sales +61% and Dell raised its guide, but Vertiv will stop sharing orders and Coherent and Fabrinet burn cash."
   }
  ],
  "agenda": [
   {
    "date": "Wed 23",
-   "event": "US November PCE inflation, Q3 GDP and durable goods (17:30 Dubai); SPYM check after the close"
+   "event": "US November PCE: core 3.4% a year, highest since Nov 2023; SPYM check after the close"
   },
   {
    "date": "Thu 24",
    "event": "US early close (22:00 Dubai); Meta glasses ruling; Altria deadline for Imperial"
-  },
-  {
-   "date": "Mon 28",
-   "event": "SAP buy check opens (WAIT, only at or below EUR 170)"
   },
   {
    "date": "Wed 30",
@@ -217,6 +231,10 @@
   {
    "date": "Fri 15 Jan",
    "event": "MTU must say whether it bids for Melrose"
+  },
+  {
+   "date": "Tue 19 Jan",
+   "event": "Goldman Sachs Q4 results; Netflix Q4 (not confirmed)"
   },
   {
    "date": "Thu 21 Jan",
