@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-22T20:51:07Z",
- "updatedLabel": "Wed 23 Dec, 00:20 Dubai",
+ "updatedAt": "2026-12-23T05:51:08Z",
+ "updatedLabel": "Wed 23 Dec, 01:35 Dubai",
  "regime": {
   "score": 40,
   "label": "Cautious",
-  "summary": "S&P 500 about 7,302 (-0.6%), still above 7,000; VIX about 17.6. SMH is -5% on the chip bill; the 10-year is at 5.0%. PCE Wed, half day Thu, closed Fri."
+  "summary": "S&P 500 closed -0.4%, its first loss in 5 days, still above 7,000; VIX about 17.6 earlier. Chips weak on the bill; 10-year at about 5.0%. PCE Wed, half day Thu, closed Fri."
  },
- "brief": "Chips are still down on the chip export bill (SMH -5.0%, Nvidia -4.5%) while the S&P 500 is only -0.6%. Nothing to do today: hold Nvidia, no buy, no lab trade; PCE comes Wed at 17:30 Dubai.",
+ "brief": "US stocks closed lower: S&P 500 -0.4%, Nasdaq -1.1%, as chips fell on the unsigned export bill; Europe rose a fourth day. Nothing to do tonight: hold Nvidia, no buy, no lab trade; PCE comes Wed at 17:30 Dubai.",
  "pulse": [
   {
    "name": "S&P 500",
    "value": "7,302",
-   "change": -0.64
+   "change": -0.4
   },
   {
    "name": "Stoxx 600",
@@ -32,47 +32,29 @@
   {
    "name": "Brent oil",
    "value": "$94",
-   "change": 3.43
+   "change": 3.3
   },
   {
    "name": "US 10y",
-   "value": "5.02%",
+   "value": "5.01%",
    "change": null,
    "invert": true
   }
  ],
  "todo": {
-  "date": "2026-12-22",
-  "focus": "Chips drop on the export bill: hold Nvidia, no buy, no lab trade today.",
+  "date": "2026-12-23",
+  "focus": "PCE inflation day. SPYM may become a BUY after the close.",
   "items": [
    {
-    "id": "d22open",
-    "time": "18:15",
-    "text": "No lab trade and no rocket today: chips sell off on the bill; Gilead swing failed the red team",
+    "id": "w23pce",
+    "time": "17:30",
+    "text": "US PCE inflation at 17:30 Dubai: expect swings, no new order before it",
     "done": false
    },
    {
-    "id": "d22nvda",
-    "time": "18:30",
-    "text": "Nvidia is about -4.5% at $135 on the unsigned chip bill: HOLD, no add, no panic sell",
-    "done": false
-   },
-   {
-    "id": "d22nav",
-    "time": "19:00",
-    "text": "Navan: stop was hit Thu Dec 17. Sell if not yet sold",
-    "done": false
-   },
-   {
-    "id": "d22lab",
-    "time": "19:00",
-    "text": "Lab rules: respect the loss limits, buy after 19:00 Dubai, stop order right after",
-    "done": false
-   },
-   {
-    "id": "d22ms",
+    "id": "w23spy",
     "time": "01:00",
-    "text": "Microsoft stays WAIT even if it closes above $440 tonight: XLK's 50-day is not confirmed",
+    "text": "After the close: Radar checks SPYM BUY 6 (S&P above 7,000, VIX below 25), order valid to Thu",
     "done": false
    }
   ]
@@ -209,10 +191,6 @@
  ],
  "agenda": [
   {
-   "date": "Tue 22",
-   "event": "Chip export bill waits for Trump; consumer confidence (19:00 Dubai); KB Home after the close"
-  },
-  {
    "date": "Wed 23",
    "event": "US November PCE inflation, Q3 GDP and durable goods (17:30 Dubai); SPYM check after the close"
   },
@@ -239,6 +217,10 @@
   {
    "date": "Fri 15 Jan",
    "event": "MTU must say whether it bids for Melrose"
+  },
+  {
+   "date": "Thu 21 Jan",
+   "event": "Burberry Q3 trading update; Currys peak trading update"
   }
  ]
 }
