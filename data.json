@@ -1,38 +1,38 @@
 {
- "updatedAt": "2026-12-23T16:51:45Z",
- "updatedLabel": "Wed 23 Dec, 20:15 Dubai",
+ "updatedAt": "2026-12-23T20:51:23Z",
+ "updatedLabel": "Thu 24 Dec, 00:15 Dubai",
  "regime": {
-  "score": 40,
+  "score": 42,
   "label": "Cautious",
-  "summary": "S&P 500 flat near 7,317. VIX about 16.7, 10-year 5.03%, Brent about $91 (-3%). Chip bill unsigned. Half day Thu, closed Fri."
+  "summary": "S&P 500 up about 0.3-0.6% near 7,340-7,360 (sources differ). VIX about 16.3, 10-year 5.03%, Brent about $90 (-3.8%). Chip bill unsigned. Half day Thu, closed Fri."
  },
- "brief": "Stocks are flat, VIX near 16.7, Brent down 3% and the chip export bill is still unsigned. No buy, no lab trade, no rocket now; the Radar checks SPYM (BUY 6) after the close.",
+ "brief": "Stocks up a little, VIX near 16, chip bill still unsigned with no decision time confirmed. No buy, no lab trade, no rocket; after the close the Radar checks SPYM (BUY 6).",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,317",
-   "change": null
+   "value": "7,358",
+   "change": 0.55
   },
   {
    "name": "Stoxx 600",
    "value": "657",
-   "change": 1.06
+   "change": 1.0
   },
   {
    "name": "VIX (fear)",
-   "value": "16.7",
-   "change": -3.63,
+   "value": "16.3",
+   "change": -5.88,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,580",
-   "change": -0.51
+   "value": "$3,615",
+   "change": 0.21
   },
   {
    "name": "Brent oil",
-   "value": "$91",
-   "change": -3.32
+   "value": "$90",
+   "change": -3.78
   },
   {
    "name": "US 10y",
@@ -159,14 +159,6 @@
    "story": "October sales +59.7%, Jan-Oct +43.3%. The drop is chip-sector mood, not TSMC news."
   },
   {
-   "ticker": "BC",
-   "call": "wait",
-   "why": "mixed",
-   "name": "Brunello Cucinelli \u00b7 Milan",
-   "trigger": "WAIT. No buy now. Mon Jan 11 (2026 sales): BUY up to 7 only if Q4 growth is at least +12% at constant currency and the stock holds above EUR 69.02; red team first.",
-   "story": "Q3 sales +13.5% and the 2026 guide raised to about +12%. About 32x 2026 profit: cheap vs its history, not vs peers."
-  },
-  {
    "ticker": "CDNS",
    "call": "watch",
    "why": "mixed",
@@ -196,7 +188,7 @@
    "why": "mixed",
    "name": "Logista \u00b7 Madrid",
    "trigger": "WATCH. No buy: a sale of about 20% of the shares is likely. Reconsider after that sale price is known and Altria's Imperial deadline (Thu Dec 24); red team first.",
-   "story": "Steady but slow: adjusted EBIT +3.3%. Part of profit comes from cash lent to Imperial, which may be renegotiated."
+   "story": "Steady but slow: adjusted EBIT +3.3%. Part of profit comes from cash lent to Imperial; Altria and JT made a 'best and final' proposal for Imperial on Dec 23."
   },
   {
    "ticker": "VRT",
@@ -205,13 +197,17 @@
    "name": "AI hardware (Vertiv, Dell, Coherent)",
    "trigger": "WATCH. No buy: more AI exposure and a new rule can limit sales. Revisit Vertiv or Dell only after Trump acts on the chip bill and SMH closes 2 days above its 50-day.",
    "story": "Vertiv sales +61% and Dell raised its guide, but Vertiv will stop sharing orders and Coherent and Fabrinet burn cash."
+  },
+  {
+   "ticker": "RKT",
+   "call": "watch",
+   "why": "mixed",
+   "name": "Reckitt \u00b7 London",
+   "trigger": "WATCH. No buy: a sales guide line was cut twice. Reconsider 2 sessions after full-year results, only if the 2027 core growth guide is 3%+ and China stops falling.",
+   "story": "Profit guide held (margin 24.9-25.6%), but China Q4 sales should fall by a mid-teens percentage, the second cut since October."
   }
  ],
  "agenda": [
-  {
-   "date": "Wed 23",
-   "event": "US November PCE: core 3.4% a year, highest since Nov 2023; SPYM check after the close"
-  },
   {
    "date": "Thu 24",
    "event": "US early close (22:00 Dubai); Meta glasses ruling; Altria deadline for Imperial"
@@ -239,6 +235,10 @@
   {
    "date": "Thu 21 Jan",
    "event": "Burberry Q3 trading update; Currys peak trading update"
+  },
+  {
+   "date": "Wed 27 Jan",
+   "event": "ASML Q4 results and 2027 outlook"
   }
  ]
 }
