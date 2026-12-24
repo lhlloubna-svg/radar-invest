@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24T15:51:43Z",
- "updatedLabel": "Thu 24 Dec, 19:25 Dubai",
+ "updatedAt": "2026-12-24T17:51:15Z",
+ "updatedLabel": "Thu 24 Dec, 21:20 Dubai",
  "regime": {
   "score": 50,
   "label": "Cautious",
@@ -20,8 +20,8 @@
   },
   {
    "name": "VIX (fear)",
-   "value": "15.4",
-   "change": -0.3,
+   "value": "14.9",
+   "change": -4.72,
    "invert": true
   },
   {
