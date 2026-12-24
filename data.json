@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-24T17:51:15Z",
- "updatedLabel": "Thu 24 Dec, 21:20 Dubai",
+ "updatedAt": "2026-12-24T18:51:14Z",
+ "updatedLabel": "Thu 24 Dec, 22:12 Dubai",
  "regime": {
   "score": 50,
   "label": "Cautious",
   "summary": "S&P 500 about 7,426 (+0.65%) Thu morning, near a 5-week high. VIX 15.4, 10-year 5.03%. Core inflation 3.4% keeps a January hike priced. Chip bill unsigned. Half day Thu, closed Fri."
  },
- "brief": "Quiet half day: US stocks close at 22:00 Dubai and are closed Friday. No BUY, no lab trade and no rocket today; Hasbro and Brunello Cucinelli join the WATCH list after their drops proved part real.",
+ "brief": "US stocks closed higher on the half day (S&P 500 +0.7%) and are shut Friday. Nothing to buy or sell: next check is Monday Dec 28 at 18:15 Dubai.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,426",
-   "change": 0.65
+   "value": "7,432",
+   "change": 0.72
   },
   {
    "name": "Stoxx 600",
@@ -43,18 +43,12 @@
  ],
  "todo": {
   "date": "2026-12-24",
-  "focus": "Half day (US closes 22:00 Dubai). SPYM is WAIT: no order today. No lab trade.",
+  "focus": "US closed higher on the half day and is shut Friday. Nothing to buy. Next session Mon Dec 28.",
   "items": [
    {
     "id": "d24spywait",
     "time": "18:15",
     "text": "SPYM is now WAIT: if you placed the $86.40 order, cancel it",
-    "done": false
-   },
-   {
-    "id": "d24lab",
-    "time": "18:30",
-    "text": "No lab trade or rocket on the half day: thin trading",
     "done": false
    },
    {
@@ -197,10 +191,6 @@
  ],
  "agenda": [
   {
-   "date": "Thu 24",
-   "event": "US early close (22:00 Dubai); Xetra, SIX and Milan closed; all closed Fri"
-  },
-  {
    "date": "Wed 30",
    "event": "Fed minutes of the Dec 8-9 meeting (23:00 Dubai)"
   },
@@ -227,6 +217,10 @@
   {
    "date": "Wed 27 Jan",
    "event": "ASML Q4 results and 2027 outlook"
+  },
+  {
+   "date": "Thu 28 Jan",
+   "event": "SAP full-year results and 2027 cloud backlog guide (not confirmed)"
   }
  ]
 }
