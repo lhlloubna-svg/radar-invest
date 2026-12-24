@@ -1,38 +1,38 @@
 {
- "updatedAt": "2026-12-23T21:51:34Z",
- "updatedLabel": "Thu 24 Dec, 01:55 Dubai",
+ "updatedAt": "2026-12-24T15:51:43Z",
+ "updatedLabel": "Thu 24 Dec, 19:25 Dubai",
  "regime": {
-  "score": 45,
+  "score": 50,
   "label": "Cautious",
-  "summary": "S&P 500 closed 7,378 (+0.8%), Nasdaq +1.1%, VIX 15.8, 10-year 5.03%. Core inflation 3.4% keeps a January hike priced. Chip bill unsigned. Half day Thu, closed Fri."
+  "summary": "S&P 500 about 7,426 (+0.65%) Thu morning, near a 5-week high. VIX 15.4, 10-year 5.03%. Core inflation 3.4% keeps a January hike priced. Chip bill unsigned. Half day Thu, closed Fri."
  },
- "brief": "Stocks closed higher (S&P 500 +0.8%, VIX 15.8) and the chip bill is still unsigned. Thursday: place one limit order, BUY 6 SPYM at $86.40, valid only until the 22:00 Dubai early close.",
+ "brief": "Quiet half day: US stocks close at 22:00 Dubai and are closed Friday. No BUY, no lab trade and no rocket today; Hasbro and Brunello Cucinelli join the WATCH list after their drops proved part real.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,378",
-   "change": 0.82
+   "value": "7,426",
+   "change": 0.65
   },
   {
    "name": "Stoxx 600",
    "value": "657",
-   "change": 1.0
+   "change": 0.0
   },
   {
    "name": "VIX (fear)",
-   "value": "15.8",
-   "change": -9.09,
+   "value": "15.4",
+   "change": -0.3,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,636",
-   "change": 0.79
+   "value": "$3,648",
+   "change": 0.64
   },
   {
    "name": "Brent oil",
    "value": "$90",
-   "change": -3.78
+   "change": -0.83
   },
   {
    "name": "US 10y",
@@ -42,25 +42,25 @@
   }
  ],
  "todo": {
-  "date": "2026-12-23",
-  "focus": "Core inflation 3.4%, no lab trade or rocket. Only SPYM may become a BUY after the close.",
+  "date": "2026-12-24",
+  "focus": "Half day (US closes 22:00 Dubai). SPYM is WAIT: no order today. No lab trade.",
   "items": [
    {
-    "id": "c23brk",
+    "id": "d24spywait",
     "time": "18:15",
-    "text": "Check the broker: cancel any old ETN, MSFT, SIE, EL, SU or HOOD order still open",
+    "text": "SPYM is now WAIT: if you placed the $86.40 order, cancel it",
     "done": false
    },
    {
-    "id": "c23pos",
-    "time": "18:15",
-    "text": "Update the positions log with today's fills",
-    "done": false
-   },
-   {
-    "id": "c23nvda",
+    "id": "d24lab",
     "time": "18:30",
-    "text": "Nvidia: HOLD, no add while chips (SMH) stay below their 50-day average",
+    "text": "No lab trade or rocket on the half day: thin trading",
+    "done": false
+   },
+   {
+    "id": "d24el",
+    "time": "19:00",
+    "text": "EssilorLuxottica is AVOID after the Meta glasses ban ruling: no EL order",
     "done": false
    }
   ]
@@ -68,11 +68,11 @@
  "cards": [
   {
    "ticker": "SPYM",
-   "call": "buy",
+   "call": "wait",
    "why": "core",
    "name": "S&P 500 ETF (SPYM)",
-   "trigger": "BUY 6 SPYM with a limit at $86.40 (Wed close $86.42). Place it Thu; valid only until the early close (13:00 ET, 22:00 Dubai). Not filled: cancel, re-check Mon Dec 28.",
-   "story": "The 500 biggest US companies for 0.02% a year. 6% below its high, at 16.9x forward profit vs a 19.1x 10-year average."
+   "trigger": "WAIT. Do not place the $86.40 order; cancel it if placed. BUY 6 only if SPYM closes at or below $84.70 with VIX below 25. Re-check Mon Dec 28.",
+   "story": "The 500 biggest US companies for 0.02% a year. Up 5.6% in 7 sessions, so no chase; 16.9x forward profit vs a 19.1x 10-year average."
   },
   {
    "ticker": "CFR",
@@ -128,7 +128,7 @@
    "why": "mixed",
    "name": "SAP",
    "trigger": "WAIT. No order before full-year results (Thu Jan 28). From Mon Feb 1: BUY up to 2 below $205 only if the cloud backlog guide shows 20%+ and XLK is above its 50-day twice.",
-   "story": "Q3 cloud revenue +26%, cloud backlog +28%. About 21% below its high after the software fall; about 23x forward profit, not cheap vs peers."
+   "story": "Q3 cloud revenue +26%, cloud backlog +28%. About 23x forward profit, not cheap vs peers, so wait for the 2027 guide."
   },
   {
    "ticker": "SU",
@@ -147,6 +147,22 @@
    "story": "October sales +59.7%, Jan-Oct +43.3%. The drop is chip-sector mood, not TSMC news."
   },
   {
+   "ticker": "HAS",
+   "call": "watch",
+   "why": "mixed",
+   "name": "Hasbro",
+   "trigger": "WATCH. No buy. Reconsider 2 sessions after the Q4 report (about Tue Feb 9, not confirmed), only if Magic sell-through holds and the 2027 guide shows growth.",
+   "story": "Q3 revenue +15%, but it included tariff refunds and Magic sales pulled from Q4. The guide implies Q4 sales down about 5-11%."
+  },
+  {
+   "ticker": "BC",
+   "call": "watch",
+   "why": "mixed",
+   "name": "Brunello Cucinelli \u00b7 Milan",
+   "trigger": "WATCH. No order before full-year sales (Mon Jan 11). From Wed Jan 13: only if Q4 sales grow 10%+ at constant FX and BC closes below EUR 75; red team first.",
+   "story": "9-month sales +13.3%, but the +12% full-year guide implies Q4 of only about +8.6%. At about 27x next year's profit, little room for a miss."
+  },
+  {
    "ticker": "CDNS",
    "call": "watch",
    "why": "mixed",
@@ -163,42 +179,26 @@
    "story": "Looks like mood, but part of Target's profit came from tariff refunds, apparel sales fell 3.8%, and Goldman rates it Sell."
   },
   {
-   "ticker": "EL",
-   "call": "watch",
-   "why": "mixed",
-   "name": "EssilorLuxottica \u00b7 Paris",
-   "trigger": "WATCH. No buy. Meta glasses court ruling by Thu Dec 24: a ban turns it to AVOID. Reconsider 2 sessions after full-year results, only if Q4 sales grow at constant currency.",
-   "story": "The core is slowing (Q3 sales +7.2%, wholesale +3.4%) and smart glasses may fall in Q4. Cheap vs its past, but no sign sales stop slowing."
-  },
-  {
-   "ticker": "LOG",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Logista \u00b7 Madrid",
-   "trigger": "WATCH. No buy: a sale of about 20% of the shares is likely. Reconsider after that sale price is known and Altria's Imperial deadline (Thu Dec 24); red team first.",
-   "story": "Steady but slow: adjusted EBIT +3.3%. Part of profit comes from cash lent to Imperial; Altria and JT made a 'best and final' proposal for Imperial on Dec 23."
-  },
-  {
-   "ticker": "VRT",
-   "call": "watch",
-   "why": "mixed",
-   "name": "AI hardware (Vertiv, Dell, Coherent)",
-   "trigger": "WATCH. No buy: more AI exposure and a new rule can limit sales. Revisit Vertiv or Dell only after Trump acts on the chip bill and SMH closes 2 days above its 50-day.",
-   "story": "Vertiv sales +61% and Dell raised its guide, but Vertiv will stop sharing orders and Coherent and Fabrinet burn cash."
-  },
-  {
    "ticker": "RKT",
    "call": "watch",
    "why": "mixed",
    "name": "Reckitt \u00b7 London",
    "trigger": "WATCH. No buy: a sales guide line was cut twice. Reconsider 2 sessions after full-year results, only if the 2027 core growth guide is 3%+ and China stops falling.",
    "story": "Profit guide held (margin 24.9-25.6%), but China Q4 sales should fall by a mid-teens percentage, the second cut since October."
+  },
+  {
+   "ticker": "LOG",
+   "call": "watch",
+   "why": "mixed",
+   "name": "Logista \u00b7 Madrid",
+   "trigger": "WATCH. No buy: a sale of about 20% of the shares is likely. Imperial deadline moved to Thu Jan 15. Reconsider after a firm offer and the stake sale price; red team first.",
+   "story": "Steady but slow: adjusted EBIT +3.3%. Part of profit comes from cash lent to Imperial; Altria and JT made a 'best and final' proposal on Dec 23."
   }
  ],
  "agenda": [
   {
    "date": "Thu 24",
-   "event": "US early close (22:00 Dubai); Meta glasses ruling; Altria deadline for Imperial"
+   "event": "US early close (22:00 Dubai); Xetra, SIX and Milan closed; all closed Fri"
   },
   {
    "date": "Wed 30",
@@ -214,7 +214,7 @@
   },
   {
    "date": "Fri 15 Jan",
-   "event": "MTU must say whether it bids for Melrose"
+   "event": "Imperial firm-offer deadline; MTU must say whether it bids for Melrose"
   },
   {
    "date": "Tue 19 Jan",
