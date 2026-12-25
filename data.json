@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24T18:51:14Z",
- "updatedLabel": "Thu 24 Dec, 22:12 Dubai",
+ "updatedAt": "2026-12-25T05:51:45Z",
+ "updatedLabel": "Fri 25 Dec, 01:15 Dubai",
  "regime": {
   "score": 50,
   "label": "Cautious",
@@ -10,8 +10,8 @@
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,432",
-   "change": 0.72
+   "value": "7,431",
+   "change": 0.71
   },
   {
    "name": "Stoxx 600",
@@ -21,7 +21,7 @@
   {
    "name": "VIX (fear)",
    "value": "14.9",
-   "change": -4.72,
+   "change": -5.23,
    "invert": true
   },
   {
@@ -48,7 +48,7 @@
    {
     "id": "d24spywait",
     "time": "18:15",
-    "text": "SPYM is now WAIT: if you placed the $86.40 order, cancel it",
+    "text": "SPYM is WAIT. If a $86.40 SPYM order is still open, cancel it",
     "done": false
    },
    {
