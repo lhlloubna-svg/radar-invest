@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-25T05:51:45Z",
- "updatedLabel": "Fri 25 Dec, 01:15 Dubai",
+ "updatedAt": "2026-12-25T14:51:17Z",
+ "updatedLabel": "Fri 25 Dec, 18:15 Dubai",
  "regime": {
   "score": 50,
   "label": "Cautious",
   "summary": "S&P 500 about 7,426 (+0.65%) Thu morning, near a 5-week high. VIX 15.4, 10-year 5.03%. Core inflation 3.4% keeps a January hike priced. Chip bill unsigned. Half day Thu, closed Fri."
  },
- "brief": "US stocks closed higher on the half day (S&P 500 +0.7%) and are shut Friday. Nothing to buy or sell: next check is Monday Dec 28 at 18:15 Dubai.",
+ "brief": "US and European markets are closed for Christmas, so no price moved since Thursday's half day. Nothing to buy or sell today. The chip bill is still unsigned (veto deadline about Jan 1). Next check is Monday Dec 28.",
  "pulse": [
   {
    "name": "S&P 500",
@@ -42,22 +42,9 @@
   }
  ],
  "todo": {
-  "date": "2026-12-24",
-  "focus": "US closed higher on the half day and is shut Friday. Nothing to buy. Next session Mon Dec 28.",
-  "items": [
-   {
-    "id": "d24spywait",
-    "time": "18:15",
-    "text": "SPYM is WAIT. If a $86.40 SPYM order is still open, cancel it",
-    "done": false
-   },
-   {
-    "id": "d24el",
-    "time": "19:00",
-    "text": "EssilorLuxottica is AVOID after the Meta glasses ban ruling: no EL order",
-    "done": false
-   }
-  ]
+  "date": "2026-12-25",
+  "focus": "Christmas: US and Europe closed. Nothing to buy or sell. Next session Mon Dec 28.",
+  "items": []
  },
  "cards": [
   {
