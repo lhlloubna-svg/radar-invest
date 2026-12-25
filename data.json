@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-25T18:51:00Z",
- "updatedLabel": "Fri 25 Dec, 22:10 Dubai",
+ "updatedAt": "2026-12-25T21:52:00Z",
+ "updatedLabel": "Sat 26 Dec, 01:15 Dubai",
  "regime": {
   "score": 50,
   "label": "Cautious",
@@ -42,9 +42,22 @@
   }
  ],
  "todo": {
-  "date": "2026-12-25",
-  "focus": "Christmas: US and Europe closed. Nothing to buy or sell. Next session Mon Dec 28.",
-  "items": []
+  "date": "2026-12-24",
+  "focus": "US closed higher on the half day and is shut Friday. Nothing to buy. Next session Mon Dec 28.",
+  "items": [
+   {
+    "id": "d24spywait",
+    "time": "18:15",
+    "text": "SPYM is WAIT. If a $86.40 SPYM order is still open, cancel it",
+    "done": false
+   },
+   {
+    "id": "d24el",
+    "time": "19:00",
+    "text": "EssilorLuxottica is AVOID after the Meta glasses ban ruling: no EL order",
+    "done": false
+   }
+  ]
  },
  "cards": [
   {
