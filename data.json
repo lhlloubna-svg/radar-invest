@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-28T16:51:36Z",
- "updatedLabel": "Mon 28 Dec, 20:35 Dubai",
+ "updatedAt": "2026-12-28T17:51:04Z",
+ "updatedLabel": "Mon 28 Dec, 21:20 Dubai",
  "regime": {
   "score": 42,
   "label": "Cautious",
@@ -91,7 +91,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Richemont (Cartier) \u00b7 Zurich",
-   "trigger": "WAIT. No buy before Q3 sales (Thu Jan 14). From Mon Jan 18: BUY only if jewellery grows 10%+, CFR closes at or below CHF 170, and Hermes stops making new lows.",
+   "trigger": "WAIT until Q3 sales (Thu Jan 14). From Jan 18: BUY only if jewellery grows 10%+, CFR closes at or below CHF 170, Swiss tariff is 15% or less and Hermes stops new lows.",
    "story": "Net profit +39% while luxury peers grow 1-2%. Q2 slowed to +13%; analyst average target about CHF 210."
   },
   {
