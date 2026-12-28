@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T21:52:00Z",
+ "updatedAt": "2026-12-28T05:51:01Z",
  "updatedLabel": "Sat 26 Dec, 01:15 Dubai",
  "regime": {
   "score": 50,
@@ -42,19 +42,31 @@
   }
  ],
  "todo": {
-  "date": "2026-12-24",
-  "focus": "US closed higher on the half day and is shut Friday. Nothing to buy. Next session Mon Dec 28.",
+  "date": "2026-12-28",
+  "focus": "First session after Christmas. Nothing pre-planned to buy; SPYM is a BUY only on a close at or below $84.70.",
   "items": [
    {
-    "id": "d24spywait",
+    "id": "m28open",
     "time": "18:15",
-    "text": "SPYM is WAIT. If a $86.40 SPYM order is still open, cancel it",
+    "text": "Open the Radar and read the brief before the 18:30 Dubai open",
     "done": false
    },
    {
-    "id": "d24el",
-    "time": "19:00",
-    "text": "EssilorLuxottica is AVOID after the Meta glasses ban ruling: no EL order",
+    "id": "m28lab",
+    "time": "18:15",
+    "text": "Review the lab rules before any lab trade; no entry before 19:00",
+    "done": false
+   },
+   {
+    "id": "m28labopen",
+    "time": "18:20",
+    "text": "Place a hard stop right after any new lab buy",
+    "done": false
+   },
+   {
+    "id": "m28nvda",
+    "time": "18:30",
+    "text": "Nvidia: HOLD. Re-check if Trump signs, vetoes or lets the chip bill lapse",
     "done": false
    }
   ]
