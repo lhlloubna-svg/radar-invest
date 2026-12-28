@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-28T05:51:01Z",
- "updatedLabel": "Sat 26 Dec, 01:15 Dubai",
+ "updatedAt": "2026-12-28T14:52:30Z",
+ "updatedLabel": "Mon 28 Dec, 18:50 Dubai",
  "regime": {
-  "score": 50,
+  "score": 42,
   "label": "Cautious",
-  "summary": "S&P 500 about 7,426 (+0.65%) Thu morning, near a 5-week high. VIX 15.4, 10-year 5.03%. Core inflation 3.4% keeps a January hike priced. Chip bill unsigned. Half day Thu, closed Fri."
+  "summary": "S&P 500 closed 7,430.93 Thu near a 5-week high, futures about -0.5% Mon. VIX 14.8. 10-year above 5%. Chip law starts Jan 1, Cuba strikes, thin holiday volume. Fed minutes Wed 23:00 Dubai."
  },
- "brief": "US and European markets are closed for Christmas, so no price moved since Thursday's half day. Nothing to buy or sell today. The chip bill is still unsigned (veto deadline about Jan 1). Next check is Monday Dec 28.",
+ "brief": "US futures are about -0.5% (Nasdaq about -1%) as the chip export law is set to start Jan 1 and the US struck targets in Cuba; Europe is flat. Nothing to buy and no lab trade or rocket today: hold Nvidia, SPYM stays WAIT until a close at or below $84.70.",
  "pulse": [
   {
    "name": "S&P 500",
@@ -15,24 +15,24 @@
   },
   {
    "name": "Stoxx 600",
-   "value": "657",
-   "change": 0.0
+   "value": "659",
+   "change": 0.1
   },
   {
    "name": "VIX (fear)",
-   "value": "14.9",
-   "change": -5.23,
+   "value": "14.8",
+   "change": -5.5,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,648",
-   "change": 0.64
+   "value": "$3,602",
+   "change": -1.0
   },
   {
    "name": "Brent oil",
-   "value": "$90",
-   "change": -0.83
+   "value": "$88",
+   "change": null
   },
   {
    "name": "US 10y",
@@ -43,12 +43,18 @@
  ],
  "todo": {
   "date": "2026-12-28",
-  "focus": "First session after Christmas. Nothing pre-planned to buy; SPYM is a BUY only on a close at or below $84.70.",
+  "focus": "Futures lower on the chip law and Cuba strikes. Nothing to buy, no lab trade or rocket today. Hold Nvidia.",
   "items": [
    {
     "id": "m28open",
     "time": "18:15",
     "text": "Open the Radar and read the brief before the 18:30 Dubai open",
+    "done": false
+   },
+   {
+    "id": "m28wio",
+    "time": "18:15",
+    "text": "Check the broker: cancel any old SPYM $86.40, EL, ETN, MSFT, SIE, SU or HOOD order still open",
     "done": false
    },
    {
@@ -60,13 +66,13 @@
    {
     "id": "m28labopen",
     "time": "18:20",
-    "text": "Place a hard stop right after any new lab buy",
+    "text": "No lab trade or rocket today: nothing passed the rules on thin holiday volume",
     "done": false
    },
    {
     "id": "m28nvda",
     "time": "18:30",
-    "text": "Nvidia: HOLD. Re-check if Trump signs, vetoes or lets the chip bill lapse",
+    "text": "Nvidia: HOLD, no add. Chip law starts Jan 1; a lower open is not a reason to sell",
     "done": false
    }
   ]
@@ -77,15 +83,15 @@
    "call": "wait",
    "why": "core",
    "name": "S&P 500 ETF (SPYM)",
-   "trigger": "WAIT. Do not place the $86.40 order; cancel it if placed. BUY 6 only if SPYM closes at or below $84.70 with VIX below 25. Re-check Mon Dec 28.",
-   "story": "The 500 biggest US companies for 0.02% a year. Up 5.6% in 7 sessions, so no chase; 16.9x forward profit vs a 19.1x 10-year average."
+   "trigger": "WAIT. No order. BUY 6 only if SPYM closes at or below $84.70 with VIX below 25. Thu close $87.07 is 2.7% above that line; futures about -0.5% Mon.",
+   "story": "The 500 biggest US companies for 0.02% a year. 6% below its high, at 16.9x forward profit vs a 19.1x 10-year average."
   },
   {
    "ticker": "CFR",
    "call": "wait",
    "why": "mixed",
    "name": "Richemont (Cartier) \u00b7 Zurich",
-   "trigger": "WAIT. No buy before Q3 sales (Thu Jan 14). From Mon Jan 18: BUY only if jewellery grows 10%+, CFR closes at or below CHF 170, and no US tariff hike on Swiss goods.",
+   "trigger": "WAIT. No buy before Q3 sales (Thu Jan 14). From Mon Jan 18: BUY only if jewellery grows 10%+, CFR closes at or below CHF 170, and Hermes stops making new lows.",
    "story": "Net profit +39% while luxury peers grow 1-2%. Q2 slowed to +13%; analyst average target about CHF 210."
   },
   {
@@ -109,7 +115,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Infineon \u00b7 Xetra",
-   "trigger": "WATCH. No order before the Q1 report (Wed Feb 3). Earliest buy Fri Feb 5, only if revenue meets the guide, IFX closes at or below EUR 44 and SMH is back above its 50-day.",
+   "trigger": "WATCH. No order before the Q1 report (Wed Feb 3). Earliest buy Fri Feb 5, only if revenue is about EUR 4.6bn+, IFX closes at or below EUR 44 and SMH is above its 50-day twice.",
    "story": "Guides next year +22% on data-center power chips, but the cash flow guide is below hopes. Recent drops follow the chip selloff, not Infineon news."
   },
   {
@@ -125,7 +131,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Microsoft",
-   "trigger": "WAIT. No order. The 3 closes above $440 are done. BUY 1 only once XLK closes above its 50-day (about $170) 2 sessions in a row; never on an earnings day.",
+   "trigger": "WAIT. No order. BUY 1 only once XLK closes above its 50-day (about $169; Thu close $167.56) 2 sessions in a row; never on an earnings day.",
    "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower, near the 200-day average."
   },
   {
@@ -133,7 +139,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "SAP",
-   "trigger": "WAIT. No order before full-year results (Thu Jan 28). From Mon Feb 1: BUY up to 2 below $205 only if the cloud backlog guide shows 20%+ and XLK is above its 50-day twice.",
+   "trigger": "WAIT. No order before full-year results (Thu Jan 28). 2 sessions later: BUY up to 2 below $205 only if cloud backlog grows 25%+ and XLK is above its 50-day twice.",
    "story": "Q3 cloud revenue +26%, cloud backlog +28%. About 23x forward profit, not cheap vs peers, so wait for the 2027 guide."
   },
   {
@@ -153,12 +159,20 @@
    "story": "October sales +59.7%, Jan-Oct +43.3%. The drop is chip-sector mood, not TSMC news."
   },
   {
-   "ticker": "HAS",
+   "ticker": "CRM",
    "call": "watch",
    "why": "mixed",
-   "name": "Hasbro",
-   "trigger": "WATCH. No buy. Reconsider 2 sessions after the Q4 report (about Tue Feb 9, not confirmed), only if Magic sell-through holds and the 2027 guide shows growth.",
-   "story": "Q3 revenue +15%, but it included tariff refunds and Magic sales pulled from Q4. The guide implies Q4 sales down about 5-11%."
+   "name": "Software slump (Salesforce, Adobe)",
+   "trigger": "WATCH Salesforce, AVOID Adobe. No buy while XLK is below its 50-day. Reconsider Salesforce 2 sessions after its next report, only if cRPO growth stops slowing.",
+   "story": "Salesforce looks cheap (forward P/E about 10) but contracted revenue growth is slowing. Adobe's growth guide collapsed: a business problem."
+  },
+  {
+   "ticker": "MTX",
+   "call": "watch",
+   "why": "mixed",
+   "name": "MTU Aero Engines \u00b7 Xetra",
+   "trigger": "WATCH. No buy before MTU makes a firm Melrose offer or walks away (Thu Jan 15, 17:00 London). If it walks away and closes below EUR 330, reconsider 2 sessions later.",
+   "story": "-8.8% on the cost and risk of a big deal, not demand. But profit grows slower than sales (adjusted EBIT +5% vs revenue +13%)."
   },
   {
    "ticker": "BC",
@@ -173,16 +187,8 @@
    "call": "watch",
    "why": "mixed",
    "name": "Chip design software (Cadence, Synopsys)",
-   "trigger": "WATCH. No buy. Revisit only after Trump acts on the chip bill, SMH closes 2 days above its 50-day, and late-Feb reports show recurring growth no longer slowing.",
-   "story": "Cadence -13.9% and Synopsys -10.7% on the export bill and AI fears. Partly mood, but Cadence recurring growth slowed to 18% and its margin fell."
-  },
-  {
-   "ticker": "TGT",
-   "call": "watch",
-   "why": "mixed",
-   "name": "US retail (Target, Best Buy, Ulta)",
-   "trigger": "WATCH. No buy before Target's Q4 report and 2027 guide (early March). Reconsider only if the 2027 EPS guide holds up without tariff refunds; red team first.",
-   "story": "Looks like mood, but part of Target's profit came from tariff refunds, apparel sales fell 3.8%, and Goldman rates it Sell."
+   "trigger": "WATCH. No buy. Revisit only after the chip law is settled, SMH closes 2 days above its 50-day, and late-Feb reports show recurring growth no longer slowing.",
+   "story": "Cadence -13.9% and Synopsys -10.7% on the export bill. Partly mood, but Cadence recurring growth slowed to 18% and its margin fell."
   },
   {
    "ticker": "RKT",
@@ -193,18 +199,22 @@
    "story": "Profit guide held (margin 24.9-25.6%), but China Q4 sales should fall by a mid-teens percentage, the second cut since October."
   },
   {
-   "ticker": "LOG",
+   "ticker": "KLAC",
    "call": "watch",
    "why": "mixed",
-   "name": "Logista \u00b7 Madrid",
-   "trigger": "WATCH. No buy: a sale of about 20% of the shares is likely. Imperial deadline moved to Thu Jan 15. Reconsider after a firm offer and the stake sale price; red team first.",
-   "story": "Steady but slow: adjusted EBIT +3.3%. Part of profit comes from cash lent to Imperial; Altria and JT made a 'best and final' proposal on Dec 23."
+   "name": "Chip equipment (KLA, Lam, ASML)",
+   "trigger": "WATCH. No buy: the chip law takes effect Jan 1 and SMH is below its 50-day. Revisit KLA or ASML 2 sessions after their Q4 reports (ASML Wed Jan 27), if China sales hold.",
+   "story": "China is about 35% of KLA and Lam revenue. KLA is strong (revenue +29%), but services grew only 14% and it guides China down."
   }
  ],
  "agenda": [
   {
    "date": "Wed 30",
    "event": "Fed minutes of the Dec 8-9 meeting (23:00 Dubai)"
+  },
+  {
+   "date": "Fri 1 Jan",
+   "event": "Chip export law takes effect without Trump's signature; US markets closed"
   },
   {
    "date": "Tue 5 Jan",
@@ -229,10 +239,6 @@
   {
    "date": "Wed 27 Jan",
    "event": "ASML Q4 results and 2027 outlook"
-  },
-  {
-   "date": "Thu 28 Jan",
-   "event": "SAP full-year results and 2027 cloud backlog guide (not confirmed)"
   }
  ]
 }
