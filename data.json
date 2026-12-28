@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-28T19:51:19Z",
- "updatedLabel": "Mon 28 Dec, 23:15 Dubai",
+ "updatedAt": "2026-12-28T21:51:18Z",
+ "updatedLabel": "Tue 29 Dec, 01:15 Dubai",
  "regime": {
   "score": 42,
   "label": "Cautious",
   "summary": "S&P 500 7,402 (-0.4%) at 12:52 ET Mon after a 5-week high Thu. VIX about 16. 10-year 5.04%. Chip law becomes law unsigned, Cuba strikes, thin holiday volume. Fed minutes Wed 23:00 Dubai."
  },
- "brief": "US stocks are slightly lower (S&P 500 -0.4%, Nasdaq-100 about -0.7%) on the chip law and the Cuba strikes, while VIX stays calm near 16. Nothing to buy and no lab trade today: hold Nvidia, SPYM stays WAIT until a close at or below $84.70.",
+ "brief": "US stocks ended slightly lower (S&P 500 about -0.2%) on the Cuba strikes and the chip law, with VIX calm near 16. Nothing to buy: hold Nvidia, all ideas stay WAIT or WATCH, no lab trade.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,402",
-   "change": -0.39
+   "value": "7,419",
+   "change": -0.19
   },
   {
    "name": "Stoxx 600",
@@ -20,23 +20,23 @@
   },
   {
    "name": "VIX (fear)",
-   "value": "15.9",
-   "change": 7.4,
+   "value": "15.8",
+   "change": 6.41,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,600",
-   "change": -1.29
+   "value": "$3,594",
+   "change": -1.24
   },
   {
    "name": "Brent oil",
    "value": "$88",
-   "change": null
+   "change": -0.4
   },
   {
    "name": "US 10y",
-   "value": "5.04%",
+   "value": "5.03%",
    "change": null,
    "invert": true
   }
@@ -45,12 +45,6 @@
   "date": "2026-12-28",
   "focus": "Futures lower on the chip law and Cuba strikes. Nothing to buy, no lab trade or rocket today. Hold Nvidia.",
   "items": [
-   {
-    "id": "m28open",
-    "time": "18:15",
-    "text": "Open the Radar and read the brief before the 18:30 Dubai open",
-    "done": false
-   },
    {
     "id": "m28broker",
     "time": "18:15",
