@@ -1,37 +1,37 @@
 {
- "updatedAt": "2026-12-28T15:51:00Z",
- "updatedLabel": "Mon 28 Dec, 19:20 Dubai",
+ "updatedAt": "2026-12-28T16:51:36Z",
+ "updatedLabel": "Mon 28 Dec, 20:35 Dubai",
  "regime": {
   "score": 42,
   "label": "Cautious",
-  "summary": "S&P 500 closed 7,430.93 Thu near a 5-week high, futures about -0.5% Mon. VIX 14.8. 10-year above 5%. Chip law starts Jan 1, Cuba strikes, thin holiday volume. Fed minutes Wed 23:00 Dubai."
+  "summary": "S&P 500 7,392 (-0.5%) at 11:20 ET Mon after a 5-week high Thu. VIX about 17. 10-year 5.02%. Chip law becomes law unsigned, Cuba strikes, record goods trade deficit, thin holiday volume. Fed minutes Wed 23:00 Dubai."
  },
- "brief": "US futures pointed lower before the open on the chip law (Jan 1) and the Cuba strikes, with VIX up to about 17 but still calm. Nothing to buy and no lab trade or rocket today: hold Nvidia, SPYM stays WAIT until a close at or below $84.70.",
+ "brief": "US stocks are lower (S&P 500 -0.5%, Nasdaq-100 about -1%) on the chip law and the Cuba strikes, but VIX stays calm near 17. Nothing to buy and no lab trade today: hold Nvidia, SPYM stays WAIT until a close at or below $84.70.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,431",
-   "change": 0.71
+   "value": "7,392",
+   "change": -0.53
   },
   {
    "name": "Stoxx 600",
-   "value": "659",
-   "change": 0.1
+   "value": "661",
+   "change": 0.4
   },
   {
    "name": "VIX (fear)",
-   "value": "17.3",
-   "change": 16.5,
+   "value": "16.9",
+   "change": 13.8,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,607",
-   "change": -1.1
+   "value": "$3,595",
+   "change": -1.2
   },
   {
    "name": "Brent oil",
-   "value": "$88",
+   "value": "$90",
    "change": null
   },
   {
@@ -183,20 +183,20 @@
    "story": "9-month sales +13.3%, but the +12% full-year guide implies Q4 of only about +8.6%. At about 27x next year's profit, little room for a miss."
   },
   {
-   "ticker": "CDNS",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Chip design software (Cadence, Synopsys)",
-   "trigger": "WATCH. No buy. Revisit only after the chip law is settled, SMH closes 2 days above its 50-day, and late-Feb reports show recurring growth no longer slowing.",
-   "story": "Cadence -13.9% and Synopsys -10.7% on the export bill. Partly mood, but Cadence recurring growth slowed to 18% and its margin fell."
-  },
-  {
    "ticker": "RKT",
    "call": "watch",
    "why": "mixed",
    "name": "Reckitt \u00b7 London",
    "trigger": "WATCH. No buy: a sales guide line was cut twice. Reconsider 2 sessions after full-year results, only if the 2027 core growth guide is 3%+ and China stops falling.",
    "story": "Profit guide held (margin 24.9-25.6%), but China Q4 sales should fall by a mid-teens percentage, the second cut since October."
+  },
+  {
+   "ticker": "SN",
+   "call": "watch",
+   "why": "mixed",
+   "name": "SharkNinja",
+   "trigger": "WATCH. No buy while the FDA review of its LED masks is open. Reconsider only if it ends without a recall and SN closes below $236; red team first.",
+   "story": "Strong business: Q3 sales +21.2%, 2026 guide raised. But an FDA review of its fast-growing masks is open and most of the dip is already gone."
   },
   {
    "ticker": "KLAC",
