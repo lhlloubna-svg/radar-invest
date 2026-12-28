@@ -1,42 +1,42 @@
 {
- "updatedAt": "2026-12-28T17:51:04Z",
- "updatedLabel": "Mon 28 Dec, 21:20 Dubai",
+ "updatedAt": "2026-12-28T19:51:19Z",
+ "updatedLabel": "Mon 28 Dec, 23:15 Dubai",
  "regime": {
   "score": 42,
   "label": "Cautious",
-  "summary": "S&P 500 7,392 (-0.5%) at 11:20 ET Mon after a 5-week high Thu. VIX about 17. 10-year 5.02%. Chip law becomes law unsigned, Cuba strikes, record goods trade deficit, thin holiday volume. Fed minutes Wed 23:00 Dubai."
+  "summary": "S&P 500 7,402 (-0.4%) at 12:52 ET Mon after a 5-week high Thu. VIX about 16. 10-year 5.04%. Chip law becomes law unsigned, Cuba strikes, thin holiday volume. Fed minutes Wed 23:00 Dubai."
  },
- "brief": "US stocks are lower (S&P 500 -0.5%, Nasdaq-100 about -1%) on the chip law and the Cuba strikes, but VIX stays calm near 17. Nothing to buy and no lab trade today: hold Nvidia, SPYM stays WAIT until a close at or below $84.70.",
+ "brief": "US stocks are slightly lower (S&P 500 -0.4%, Nasdaq-100 about -0.7%) on the chip law and the Cuba strikes, while VIX stays calm near 16. Nothing to buy and no lab trade today: hold Nvidia, SPYM stays WAIT until a close at or below $84.70.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,392",
-   "change": -0.53
+   "value": "7,402",
+   "change": -0.39
   },
   {
    "name": "Stoxx 600",
-   "value": "661",
-   "change": 0.4
+   "value": "662",
+   "change": 0.44
   },
   {
    "name": "VIX (fear)",
-   "value": "16.9",
-   "change": 13.8,
+   "value": "15.9",
+   "change": 7.4,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,595",
-   "change": -1.2
+   "value": "$3,600",
+   "change": -1.29
   },
   {
    "name": "Brent oil",
-   "value": "$90",
+   "value": "$88",
    "change": null
   },
   {
    "name": "US 10y",
-   "value": "5.02%",
+   "value": "5.04%",
    "change": null,
    "invert": true
   }
@@ -183,14 +183,6 @@
    "story": "9-month sales +13.3%, but the +12% full-year guide implies Q4 of only about +8.6%. At about 27x next year's profit, little room for a miss."
   },
   {
-   "ticker": "RKT",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Reckitt \u00b7 London",
-   "trigger": "WATCH. No buy: a sales guide line was cut twice. Reconsider 2 sessions after full-year results, only if the 2027 core growth guide is 3%+ and China stops falling.",
-   "story": "Profit guide held (margin 24.9-25.6%), but China Q4 sales should fall by a mid-teens percentage, the second cut since October."
-  },
-  {
    "ticker": "SN",
    "call": "watch",
    "why": "mixed",
@@ -199,12 +191,20 @@
    "story": "Strong business: Q3 sales +21.2%, 2026 guide raised. But an FDA review of its fast-growing masks is open and most of the dip is already gone."
   },
   {
-   "ticker": "KLAC",
+   "ticker": "DELL",
    "call": "watch",
    "why": "mixed",
-   "name": "Chip equipment (KLA, Lam, ASML)",
-   "trigger": "WATCH. No buy: the chip law takes effect Jan 1 and SMH is below its 50-day. Revisit KLA or ASML 2 sessions after their Q4 reports (ASML Wed Jan 27), if China sales hold.",
-   "story": "China is about 35% of KLA and Lam revenue. KLA is strong (revenue +29%), but services grew only 14% and it guides China down."
+   "name": "Dell",
+   "trigger": "WATCH. No buy: adds to AI exposure and carries real customer risk. Reconsider 2 sessions after the Q4 report (about Mar 4), only if inventory falls and Nscale exposure is clearer.",
+   "story": "AI server revenue +291%, full-year guide raised to $202B. But about 12% of next year's revenue is at risk from Nscale, and inventory jumped to $23.6B."
+  },
+  {
+   "ticker": "HAS",
+   "call": "watch",
+   "why": "mixed",
+   "name": "Hasbro",
+   "trigger": "WATCH. No buy: the downgrade is about the business. Reconsider 2 sessions after the Q4 report (Tue Feb 16), only if Magic still grows and the 2027 guide holds.",
+   "story": "Q3 revenue +15% and Magic +34%, but Magic profit included about $55M of one-time tariff refunds, and 2027 growth slows to single digits."
   }
  ],
  "agenda": [
