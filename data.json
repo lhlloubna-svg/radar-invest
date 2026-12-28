@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-28T14:52:30Z",
- "updatedLabel": "Mon 28 Dec, 18:50 Dubai",
+ "updatedAt": "2026-12-28T15:51:00Z",
+ "updatedLabel": "Mon 28 Dec, 19:20 Dubai",
  "regime": {
   "score": 42,
   "label": "Cautious",
   "summary": "S&P 500 closed 7,430.93 Thu near a 5-week high, futures about -0.5% Mon. VIX 14.8. 10-year above 5%. Chip law starts Jan 1, Cuba strikes, thin holiday volume. Fed minutes Wed 23:00 Dubai."
  },
- "brief": "US futures are about -0.5% (Nasdaq about -1%) as the chip export law is set to start Jan 1 and the US struck targets in Cuba; Europe is flat. Nothing to buy and no lab trade or rocket today: hold Nvidia, SPYM stays WAIT until a close at or below $84.70.",
+ "brief": "US futures pointed lower before the open on the chip law (Jan 1) and the Cuba strikes, with VIX up to about 17 but still calm. Nothing to buy and no lab trade or rocket today: hold Nvidia, SPYM stays WAIT until a close at or below $84.70.",
  "pulse": [
   {
    "name": "S&P 500",
@@ -20,14 +20,14 @@
   },
   {
    "name": "VIX (fear)",
-   "value": "14.8",
-   "change": -5.5,
+   "value": "17.3",
+   "change": 16.5,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,602",
-   "change": -1.0
+   "value": "$3,607",
+   "change": -1.1
   },
   {
    "name": "Brent oil",
@@ -36,7 +36,7 @@
   },
   {
    "name": "US 10y",
-   "value": "5.03%",
+   "value": "5.02%",
    "change": null,
    "invert": true
   }
@@ -52,7 +52,7 @@
     "done": false
    },
    {
-    "id": "m28wio",
+    "id": "m28broker",
     "time": "18:15",
     "text": "Check the broker: cancel any old SPYM $86.40, EL, ETN, MSFT, SIE, SU or HOOD order still open",
     "done": false
