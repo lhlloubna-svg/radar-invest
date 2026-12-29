@@ -1,70 +1,76 @@
 {
- "updatedAt": "2026-12-28T21:51:18Z",
- "updatedLabel": "Tue 29 Dec, 01:15 Dubai",
+ "updatedAt": "2026-12-29T14:51:24Z",
+ "updatedLabel": "Tue 29 Dec, 18:50 Dubai",
  "regime": {
   "score": 42,
   "label": "Cautious",
-  "summary": "S&P 500 7,402 (-0.4%) at 12:52 ET Mon after a 5-week high Thu. VIX about 16. 10-year 5.04%. Chip law becomes law unsigned, Cuba strikes, thin holiday volume. Fed minutes Wed 23:00 Dubai."
+  "summary": "S&P 500 closed 7,418.97 (-0.2%) Mon, futures about -0.2% Tue. VIX 15.4, calm. 10-year about 5.06% and rising. Chip export law takes effect Jan 1 unsigned. Fed minutes Wed 23:00 Dubai, US closed Fri Jan 1."
  },
- "brief": "US stocks ended slightly lower (S&P 500 about -0.2%) on the Cuba strikes and the chip law, with VIX calm near 16. Nothing to buy: hold Nvidia, all ideas stay WAIT or WATCH, no lab trade.",
+ "brief": "US futures are slightly lower in thin year-end trading, with the 10-year yield back above 5% and the chip law starting Jan 1. Nothing to buy today: no lab trade, no rocket, all ideas stay WAIT or WATCH, hold Nvidia.",
  "pulse": [
   {
    "name": "S&P 500",
    "value": "7,419",
-   "change": -0.19
+   "change": -0.16
   },
   {
    "name": "Stoxx 600",
-   "value": "662",
-   "change": 0.44
+   "value": "663",
+   "change": 0.2
   },
   {
    "name": "VIX (fear)",
-   "value": "15.8",
-   "change": 6.41,
+   "value": "15.4",
+   "change": 4.1,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,594",
-   "change": -1.24
+   "value": "$3,605",
+   "change": 0
   },
   {
    "name": "Brent oil",
-   "value": "$88",
-   "change": -0.4
+   "value": "$90",
+   "change": null
   },
   {
    "name": "US 10y",
-   "value": "5.03%",
+   "value": "5.06%",
    "change": null,
    "invert": true
   }
  ],
  "todo": {
-  "date": "2026-12-28",
-  "focus": "Futures lower on the chip law and Cuba strikes. Nothing to buy, no lab trade or rocket today. Hold Nvidia.",
+  "date": "2026-12-29",
+  "focus": "Thin year-end session, yields above 5%. Nothing to buy, no lab trade or rocket. Hold Nvidia.",
   "items": [
    {
-    "id": "m28broker",
+    "id": "t29pos",
+    "time": "18:15",
+    "text": "Update the positions list with the latest fills",
+    "done": false
+   },
+   {
+    "id": "t29wio",
     "time": "18:15",
     "text": "Check the broker: cancel any old SPYM $86.40, EL, ETN, MSFT, SIE, SU or HOOD order still open",
     "done": false
    },
    {
-    "id": "m28lab",
-    "time": "18:15",
+    "id": "t29lab",
+    "time": "18:20",
     "text": "Review the lab rules before any lab trade; no entry before 19:00",
     "done": false
    },
    {
-    "id": "m28labopen",
-    "time": "18:20",
-    "text": "No lab trade or rocket today: nothing passed the rules on thin holiday volume",
+    "id": "t29nolab",
+    "time": "18:25",
+    "text": "No lab trade or rocket today: IonQ index pop fails the 2x target; Rubrik has not pulled back",
     "done": false
    },
    {
-    "id": "m28nvda",
+    "id": "t29nvda",
     "time": "18:30",
     "text": "Nvidia: HOLD, no add. Chip law starts Jan 1; a lower open is not a reason to sell",
     "done": false
@@ -77,7 +83,7 @@
    "call": "wait",
    "why": "core",
    "name": "S&P 500 ETF (SPYM)",
-   "trigger": "WAIT. No order. BUY 6 only if SPYM closes at or below $84.70 with VIX below 25. Thu close $87.07 is 2.7% above that line; futures about -0.5% Mon.",
+   "trigger": "WAIT. No order. BUY 6 only if SPYM closes at or below $84.70 with VIX below 25. Mon close $86.89 is 2.6% above that line.",
    "story": "The 500 biggest US companies for 0.02% a year. 6% below its high, at 16.9x forward profit vs a 19.1x 10-year average."
   },
   {
@@ -125,7 +131,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Microsoft",
-   "trigger": "WAIT. No order. BUY 1 only once XLK closes above its 50-day (about $169; Thu close $167.56) 2 sessions in a row; never on an earnings day.",
+   "trigger": "WAIT. No order. BUY 1 only once XLK closes above its 50-day (about $168.8; Mon close $167.34) 2 sessions in a row; never on an earnings day.",
    "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower, near the 200-day average."
   },
   {
