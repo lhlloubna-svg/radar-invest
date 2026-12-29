@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-29T15:51:10Z",
- "updatedLabel": "Tue 29 Dec, 19:25 Dubai",
+ "updatedAt": "2026-12-29T16:51:30Z",
+ "updatedLabel": "Tue 29 Dec, 20:45 Dubai",
  "regime": {
   "score": 42,
   "label": "Cautious",
   "summary": "S&P 500 about 7,407 (flat) at 10:00 ET Tue. VIX 15.6, calm. 10-year 5.07% and rising. Chip export law takes effect Jan 1 unsigned. 7-year auction 22:00 Dubai Tue, Fed minutes Wed 23:00 Dubai, US closed Fri Jan 1."
  },
- "brief": "US stocks are flat in thin year-end trading, with the 10-year yield at 5.07% and chips soft before the export law starts Jan 1. Nothing to buy today: no lab trade, no rocket, all ideas stay WAIT or WATCH, hold Nvidia.",
+ "brief": "US stocks are still flat in thin year-end trading, with the 10-year yield back above 5.1% and chips soft before the export law starts Jan 1. Nothing to buy today: no lab trade, no rocket, all ideas stay WAIT or WATCH, hold Nvidia.",
  "pulse": [
   {
    "name": "S&P 500",
@@ -36,7 +36,7 @@
   },
   {
    "name": "US 10y",
-   "value": "5.07%",
+   "value": "5.10%",
    "change": null,
    "invert": true
   }
@@ -83,7 +83,7 @@
    "call": "wait",
    "why": "core",
    "name": "S&P 500 ETF (SPYM)",
-   "trigger": "WAIT. No order. BUY 6 only if SPYM closes at or below $84.70 with VIX below 25. Tue $86.79 is 2.5% above that line.",
+   "trigger": "WAIT. No order. BUY 6 only if SPYM closes at or below $84.70 with VIX below 25. Tue $86.64 is 2.3% above that line.",
    "story": "The 500 biggest US companies for 0.02% a year. 6% below its high, at 16.9x forward profit vs a 19.1x 10-year average."
   },
   {
@@ -131,7 +131,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Microsoft",
-   "trigger": "WAIT. No order. BUY 1 only once XLK closes above its 50-day (about $168.3; Tue $166.81) 2 sessions in a row; never on an earnings day.",
+   "trigger": "WAIT. No order. BUY 1 only once XLK closes above its 50-day (about $168.3; Tue $166.83) 2 sessions in a row; never on an earnings day.",
    "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower, near the 200-day average."
   },
   {
@@ -159,36 +159,12 @@
    "story": "October sales +59.7%, Jan-Oct +43.3%. The drop is chip-sector mood, not TSMC news."
   },
   {
-   "ticker": "CRM",
+   "ticker": "EBAY",
    "call": "watch",
    "why": "mixed",
-   "name": "Software slump (Salesforce, Adobe)",
-   "trigger": "WATCH Salesforce, AVOID Adobe. No buy while XLK is below its 50-day. Reconsider Salesforce 2 sessions after its next report, only if cRPO growth stops slowing.",
-   "story": "Salesforce looks cheap (forward P/E about 10) but contracted revenue growth is slowing. Adobe's growth guide collapsed: a business problem."
-  },
-  {
-   "ticker": "MTX",
-   "call": "watch",
-   "why": "mixed",
-   "name": "MTU Aero Engines \u00b7 Xetra",
-   "trigger": "WATCH. No buy before MTU makes a firm Melrose offer or walks away (Thu Jan 15, 17:00 London). If it walks away and closes below EUR 330, reconsider 2 sessions later.",
-   "story": "-8.8% on the cost and risk of a big deal, not demand. But profit grows slower than sales (adjusted EBIT +5% vs revenue +13%)."
-  },
-  {
-   "ticker": "BC",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Brunello Cucinelli \u00b7 Milan",
-   "trigger": "WATCH. No order before full-year sales (Mon Jan 11). From Wed Jan 13: only if Q4 sales grow 10%+ at constant FX and BC closes below EUR 75; red team first.",
-   "story": "9-month sales +13.3%, but the +12% full-year guide implies Q4 of only about +8.6%. At about 27x next year's profit, little room for a miss."
-  },
-  {
-   "ticker": "SN",
-   "call": "watch",
-   "why": "mixed",
-   "name": "SharkNinja",
-   "trigger": "WATCH. No buy while the FDA review of its LED masks is open. Reconsider only if it ends without a recall and SN closes below $236; red team first.",
-   "story": "Strong business: Q3 sales +21.2%, 2026 guide raised. But an FDA review of its fast-growing masks is open and most of the dip is already gone."
+   "name": "eBay",
+   "trigger": "WATCH. No buy: Q4 guide slows to 7-9%, about 2 points from Depop. Reconsider 2 sessions after the Q4 report, only if core growth holds near 7% without Depop.",
+   "story": "Down about 14% in a month on a GameStop stake overhang. Q3 grew 13%, but the Q4 guide is only 7-9%: not a clean mood drop."
   },
   {
    "ticker": "DELL",
@@ -205,6 +181,30 @@
    "name": "Hasbro",
    "trigger": "WATCH. No buy: the downgrade is about the business. Reconsider 2 sessions after the Q4 report (Tue Feb 16), only if Magic still grows and the 2027 guide holds.",
    "story": "Q3 revenue +15% and Magic +34%, but Magic profit included about $55M of one-time tariff refunds, and 2027 growth slows to single digits."
+  },
+  {
+   "ticker": "SN",
+   "call": "watch",
+   "why": "mixed",
+   "name": "SharkNinja",
+   "trigger": "WATCH. No buy while the FDA review of its LED masks is open. Reconsider only if it ends without a recall and SN closes below $236; red team first.",
+   "story": "Strong business: Q3 sales +21.2%, 2026 guide raised. But an FDA review of its fast-growing masks is open and most of the dip is already gone."
+  },
+  {
+   "ticker": "MTX",
+   "call": "watch",
+   "why": "mixed",
+   "name": "MTU Aero Engines \u00b7 Xetra",
+   "trigger": "WATCH. No buy before MTU makes a firm Melrose offer or walks away (Thu Jan 15, 17:00 London). If it walks away and closes below EUR 330, reconsider 2 sessions later.",
+   "story": "-8.8% on the cost and risk of a big deal, not demand. But profit grows slower than sales (adjusted EBIT +5% vs revenue +13%)."
+  },
+  {
+   "ticker": "CRM",
+   "call": "watch",
+   "why": "mixed",
+   "name": "Software slump (Salesforce, Adobe)",
+   "trigger": "WATCH Salesforce, AVOID Adobe. No buy while XLK is below its 50-day. Reconsider Salesforce 2 sessions after its next report, only if cRPO growth stops slowing.",
+   "story": "Salesforce looks cheap (forward P/E about 10) but contracted revenue growth is slowing. Adobe's growth guide collapsed: a business problem."
   }
  ],
  "agenda": [
