@@ -1,42 +1,42 @@
 {
- "updatedAt": "2026-12-29T16:51:30Z",
- "updatedLabel": "Tue 29 Dec, 20:45 Dubai",
+ "updatedAt": "2026-12-29T18:51:14Z",
+ "updatedLabel": "Tue 29 Dec, 22:20 Dubai",
  "regime": {
-  "score": 42,
+  "score": 40,
   "label": "Cautious",
-  "summary": "S&P 500 about 7,407 (flat) at 10:00 ET Tue. VIX 15.6, calm. 10-year 5.07% and rising. Chip export law takes effect Jan 1 unsigned. 7-year auction 22:00 Dubai Tue, Fed minutes Wed 23:00 Dubai, US closed Fri Jan 1."
+  "summary": "S&P 500 7,391 (-0.4%) at 13:10 ET Tue. VIX 15.7, calm. 10-year about 5.06%. Chips weak: SMH -1.4%. Chip export law takes effect Jan 1 unsigned. Fed minutes Wed, US closed Fri Jan 1."
  },
- "brief": "US stocks are still flat in thin year-end trading, with the 10-year yield back above 5.1% and chips soft before the export law starts Jan 1. Nothing to buy today: no lab trade, no rocket, all ideas stay WAIT or WATCH, hold Nvidia.",
+ "brief": "US stocks are slightly lower in thin year-end trading, led down by chips (SMH -1.4%), with the 10-year near 5.06%. Nothing to buy today: no lab trade, no rocket, all ideas stay WAIT or WATCH, hold Nvidia.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,407",
-   "change": -0.15
+   "value": "7,391",
+   "change": -0.38
   },
   {
    "name": "Stoxx 600",
    "value": "662",
-   "change": 0.02
+   "change": 0.07
   },
   {
    "name": "VIX (fear)",
-   "value": "15.6",
-   "change": 1,
+   "value": "15.7",
+   "change": 1.75,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,579",
-   "change": -0.4
+   "value": "$3,560",
+   "change": -1.0
   },
   {
    "name": "Brent oil",
-   "value": "$91",
-   "change": 0.5
+   "value": "$88-90",
+   "change": -0.12
   },
   {
    "name": "US 10y",
-   "value": "5.10%",
+   "value": "5.06%",
    "change": null,
    "invert": true
   }
@@ -52,7 +52,7 @@
     "done": false
    },
    {
-    "id": "t29wio",
+    "id": "t29brk",
     "time": "18:15",
     "text": "Check the broker: cancel any old SPYM $86.40, EL, ETN, MSFT, SIE, SU or HOOD order still open",
     "done": false
@@ -83,7 +83,7 @@
    "call": "wait",
    "why": "core",
    "name": "S&P 500 ETF (SPYM)",
-   "trigger": "WAIT. No order. BUY 6 only if SPYM closes at or below $84.70 with VIX below 25. Tue $86.64 is 2.3% above that line.",
+   "trigger": "WAIT. No order. BUY 6 only if SPYM closes at or below $84.70 with VIX below 25. Tue $86.58 is 2.2% above that line.",
    "story": "The 500 biggest US companies for 0.02% a year. 6% below its high, at 16.9x forward profit vs a 19.1x 10-year average."
   },
   {
