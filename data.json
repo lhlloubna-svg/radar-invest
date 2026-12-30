@@ -1,38 +1,38 @@
 {
- "updatedAt": "2026-12-30T19:51:00Z",
- "updatedLabel": "Wed 30 Dec, 23:12 Dubai",
+ "updatedAt": "2026-12-30T21:51:00Z",
+ "updatedLabel": "Thu 31 Dec, 01:20 Dubai",
  "regime": {
-  "score": 42,
+  "score": 40,
   "label": "Cautious",
-  "summary": "S&P 500 about 7,347 (-0.6%) Wed midday. VIX about 16.4, calm. 10-year about 5.06%, January hike about 85% priced. XLK and SMH below their 50-day. Fed minutes 14:00 ET; US open Thu, closed Fri Jan 1."
+  "summary": "S&P 500 7,331 at the close (-0.8% to -1.0%, sources differ) after the Fed minutes. VIX 16.9, calm. 10-year about 5.06%. XLK and SMH below their 50-day. US open Thu (jobless claims 08:30 ET), closed Fri Jan 1."
  },
- "brief": "The Fed minutes are hawkish: almost all officials see more rate hikes ahead and most say inflation progress has stalled. Nothing to buy, no lab trade or rocket: hold Nvidia and place no new order tonight.",
+ "brief": "Stocks closed lower for a third day after hawkish Fed minutes (S&P 500 about -0.8%), with Nvidia about -3% and cyber stocks up on the Gemini code theft. Nothing to buy, no lab trade: hold Nvidia and check the Radar Thursday after 18:15 Dubai.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,347",
-   "change": -0.63
+   "value": "7,331",
+   "change": -0.84
   },
   {
    "name": "Stoxx 600",
    "value": "663",
-   "change": 0.16
+   "change": 0.13
   },
   {
    "name": "VIX (fear)",
-   "value": "16.4",
-   "change": 5.9,
+   "value": "16.9",
+   "change": 8.6,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,536",
-   "change": -0.79
+   "value": "$3,521",
+   "change": -0.63
   },
   {
    "name": "Brent oil",
-   "value": "$87",
-   "change": -2.61
+   "value": "$84",
+   "change": -3.44
   },
   {
    "name": "US 10y",
@@ -64,21 +64,9 @@
     "done": false
    },
    {
-    "id": "t30nolab",
-    "time": "18:25",
-    "text": "No lab trade or rocket today: CrowdStrike needs a new high for 2x; Dyne FDA date Jan 21 is too far",
-    "done": false
-   },
-   {
     "id": "t30nvda",
     "time": "18:30",
     "text": "Nvidia: HOLD, no add. Chip law starts Jan 1; SMH is still about 7% below its 50-day",
-    "done": false
-   },
-   {
-    "id": "t30fed",
-    "time": "23:00",
-    "text": "Fed minutes at 23:00 Dubai: place no new order tonight, read the Radar on Thu",
     "done": false
    }
   ]
@@ -215,10 +203,6 @@
  ],
  "agenda": [
   {
-   "date": "Wed 30",
-   "event": "Fed minutes of the Dec 8-9 meeting (23:00 Dubai)"
-  },
-  {
    "date": "Fri 1 Jan",
    "event": "Chip export law takes effect without Trump's signature; US markets closed"
   },
@@ -245,6 +229,10 @@
   {
    "date": "Wed 27 Jan",
    "event": "ASML Q4 results and 2027 outlook (not confirmed)"
+  },
+  {
+   "date": "Thu 28 Jan",
+   "event": "SAP full-year results and 2027 cloud backlog guide (not confirmed)"
   }
  ]
 }
