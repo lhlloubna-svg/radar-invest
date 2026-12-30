@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-30T18:51:10Z",
- "updatedLabel": "Wed 30 Dec, 22:12 Dubai",
+ "updatedAt": "2026-12-30T19:51:00Z",
+ "updatedLabel": "Wed 30 Dec, 23:12 Dubai",
  "regime": {
   "score": 42,
   "label": "Cautious",
   "summary": "S&P 500 about 7,347 (-0.6%) Wed midday. VIX about 16.4, calm. 10-year about 5.06%, January hike about 85% priced. XLK and SMH below their 50-day. Fed minutes 14:00 ET; US open Thu, closed Fri Jan 1."
  },
- "brief": "US stocks stay slightly lower before the Fed minutes and chips keep slipping (Nvidia -2.4% at 12:54 ET). Nothing to buy, no lab trade or rocket: hold Nvidia and place no new order before the minutes at 23:00 Dubai.",
+ "brief": "The Fed minutes are hawkish: almost all officials see more rate hikes ahead and most say inflation progress has stalled. Nothing to buy, no lab trade or rocket: hold Nvidia and place no new order tonight.",
  "pulse": [
   {
    "name": "S&P 500",
