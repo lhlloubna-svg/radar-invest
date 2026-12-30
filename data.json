@@ -1,42 +1,42 @@
 {
- "updatedAt": "2026-12-30T14:51:54Z",
- "updatedLabel": "Wed 30 Dec, 19:00 Dubai",
+ "updatedAt": "2026-12-30T17:51:05Z",
+ "updatedLabel": "Wed 30 Dec, 21:15 Dubai",
  "regime": {
   "score": 42,
   "label": "Cautious",
-  "summary": "S&P 500 7,393 (-0.3%) Tue, futures flat Wed. VIX 15.6, calm. 10-year about 5.08%, January hike about 85% priced. XLK and SMH below their 50-day. Fed minutes 14:00 ET; US open Thu, closed Fri Jan 1."
+  "summary": "S&P 500 about 7,347 (-0.6%) Wed midday. VIX about 16.4, calm. 10-year about 5.06%, January hike about 85% priced. XLK and SMH below their 50-day. Fed minutes 14:00 ET; US open Thu, closed Fri Jan 1."
  },
- "brief": "US futures are flat before the Fed minutes tonight at 23:00 Dubai, with yields above 5% and chips still below their 50-day. Nothing to buy, no lab trade or rocket: hold Nvidia and place no new order.",
+ "brief": "US stocks dip slightly before the Fed minutes and chips stay soft. Nothing to buy, no lab trade or rocket: hold Nvidia and place no new order before the minutes at 23:00 Dubai.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,393",
-   "change": -0.34
+   "value": "7,347",
+   "change": -0.63
   },
   {
    "name": "Stoxx 600",
    "value": "663",
-   "change": 0.21
+   "change": 0.16
   },
   {
    "name": "VIX (fear)",
-   "value": "15.6",
-   "change": 0.32,
+   "value": "16.4",
+   "change": 5.9,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,542",
-   "change": -0.29
+   "value": "$3,536",
+   "change": -0.79
   },
   {
    "name": "Brent oil",
-   "value": "$91",
-   "change": null
+   "value": "$87",
+   "change": -2.61
   },
   {
    "name": "US 10y",
-   "value": "5.08%",
+   "value": "5.06%",
    "change": null,
    "invert": true
   }
