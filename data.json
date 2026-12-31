@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-31T18:51:19Z",
- "updatedLabel": "Thu 31 Dec, 22:20 Dubai",
+ "updatedAt": "2026-12-31T19:51:00Z",
+ "updatedLabel": "Thu 31 Dec, 23:12 Dubai",
  "regime": {
   "score": 27,
   "label": "Cautious",
-  "summary": "S&P 500 7,236 (-1.3%) at 13:00 ET, fifth loss in a row. Brent about $89.6 (+6%), 10-year 5.20%, Fed minutes point to hikes in 2027. VIX 19.2, far below panic. XLK and SMH still below their 50-day. US closed Fri Jan 1."
+  "summary": "S&P 500 7,236 (-1.3%) at 13:00 ET, fourth to fifth loss in a row. Brent about $89.6 (+6%), 10-year 5.20%, Fed minutes point to hikes in 2027. VIX 19.2, far below panic. XLK ($162.02) and SMH ($428.59) still below their 50-day. US closed Fri Jan 1."
  },
- "brief": "Last session of 2026: S&P 500 -1.3% at 13:00 ET as oil jumps 6% on Iran strike talk and the 10-year sits at 5.20%. Nothing to buy, no lab trade; SPYM is $84.68, just under its $84.70 line, but only the close counts, so place no order yet.",
+ "brief": "Last session of 2026: S&P 500 -1.2% at 13:30 ET as oil jumps about 6% on Iran strike talk and the 10-year sits at 5.20%. Nothing to buy, no lab trade; the SPYM $84.70 line is decided only at the close, so place no order yet.",
  "pulse": [
   {
    "name": "S&P 500",
-   "value": "7,236",
-   "change": -1.31
+   "value": "7,242",
+   "change": -1.23
   },
   {
    "name": "Stoxx 600",
@@ -20,8 +20,8 @@
   },
   {
    "name": "VIX (fear)",
-   "value": "19.2",
-   "change": 13.9,
+   "value": "19.3",
+   "change": 14.59,
    "invert": true
   },
   {
@@ -52,7 +52,7 @@
     "done": false
    },
    {
-    "id": "t31wio",
+    "id": "t31brk",
     "time": "18:15",
     "text": "Check the broker: cancel any old SPYM $86.40, EL, ETN, MSFT, SIE, SU or HOOD order still open",
     "done": false
