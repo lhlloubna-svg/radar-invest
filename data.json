@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-30T21:51:00Z",
- "updatedLabel": "Thu 31 Dec, 01:20 Dubai",
+ "updatedAt": "2026-12-31T14:51:00Z",
+ "updatedLabel": "Thu 31 Dec, 18:40 Dubai",
  "regime": {
-  "score": 40,
+  "score": 35,
   "label": "Cautious",
-  "summary": "S&P 500 7,331 at the close (-0.8% to -1.0%, sources differ) after the Fed minutes. VIX 16.9, calm. 10-year about 5.06%. XLK and SMH below their 50-day. US open Thu (jobless claims 08:30 ET), closed Fri Jan 1."
+  "summary": "S&P 500 7,331 (-0.84%) Wed, third loss in a row after hawkish Fed minutes (about 85% odds of a January hike). 10-year 5.07%, VIX about 17-18, oil +6% on Iran risk. XLK and SMH below their 50-day. US closed Fri Jan 1."
  },
- "brief": "Stocks closed lower for a third day after hawkish Fed minutes (S&P 500 about -0.8%), with Nvidia about -3% and cyber stocks up on the Gemini code theft. Nothing to buy, no lab trade: hold Nvidia and check the Radar Thursday after 18:15 Dubai.",
+ "brief": "Last session of 2026: futures about -0.4%, Brent +6% on Iran strike reports, copper miners jump on a new US copper tariff. Nothing to buy, no lab trade and no rocket today; hold Nvidia and place no new order before the long weekend.",
  "pulse": [
   {
    "name": "S&P 500",
@@ -16,57 +16,57 @@
   {
    "name": "Stoxx 600",
    "value": "663",
-   "change": 0.13
+   "change": 0.2
   },
   {
    "name": "VIX (fear)",
-   "value": "16.9",
-   "change": 8.6,
+   "value": "16.8",
+   "change": 8.2,
    "invert": true
   },
   {
    "name": "Gold",
-   "value": "$3,521",
-   "change": -0.63
+   "value": "$3,571",
+   "change": 1.3
   },
   {
    "name": "Brent oil",
-   "value": "$84",
-   "change": -3.44
+   "value": "$89",
+   "change": 6.1
   },
   {
    "name": "US 10y",
-   "value": "5.06%",
+   "value": "5.07%",
    "change": null,
    "invert": true
   }
  ],
  "todo": {
-  "date": "2026-12-30",
-  "focus": "Fed minutes tonight, yields above 5%. Nothing to buy, no lab trade or rocket. Hold Nvidia.",
+  "date": "2026-12-31",
+  "focus": "Last session of 2026, oil +6% on Iran risk. Nothing to buy, no lab trade or rocket. Hold Nvidia.",
   "items": [
    {
-    "id": "t30pos",
+    "id": "t31pos",
     "time": "18:15",
     "text": "Update the positions list with the latest fills",
     "done": false
    },
    {
-    "id": "t30wio",
+    "id": "t31wio",
     "time": "18:15",
     "text": "Check the broker: cancel any old SPYM $86.40, EL, ETN, MSFT, SIE, SU or HOOD order still open",
     "done": false
    },
    {
-    "id": "t30lab",
+    "id": "t31lab",
     "time": "18:20",
-    "text": "Review the lab rules before any lab trade; no entry before 19:00",
+    "text": "Lab: no trade today. Do not chase FCX's copper-tariff gap; no order over the long weekend",
     "done": false
    },
    {
-    "id": "t30nvda",
+    "id": "t31nvda",
     "time": "18:30",
-    "text": "Nvidia: HOLD, no add. Chip law starts Jan 1; SMH is still about 7% below its 50-day",
+    "text": "Nvidia: HOLD, no add. Chip law starts Jan 1; SMH is about 7% below its 50-day",
     "done": false
    }
   ]
@@ -77,7 +77,7 @@
    "call": "wait",
    "why": "core",
    "name": "S&P 500 ETF (SPYM)",
-   "trigger": "WAIT. No order. BUY 6 only if SPYM closes at or below $84.70 with VIX below 25. Tue close $86.57 is 2.2% above that line.",
+   "trigger": "WAIT. No order. BUY 6 only if SPYM closes at or below $84.70 with VIX below 25. Wed close $85.84 is 1.3% above that line.",
    "story": "The 500 biggest US companies for 0.02% a year. 6% below its high, at 16.9x forward profit vs a 19.1x 10-year average."
   },
   {
@@ -102,7 +102,7 @@
    "why": "mixed",
    "name": "Alphabet",
    "trigger": "HOLD. No add until 2 sessions after the Q4 report (early Feb), and only if Search growth is back at 12% or more. Under 10%: AVOID.",
-   "story": "Cloud sales doubled (+103% to $30.7B) and search still grew 12%. Tue -1.7% after Gemini model code was copied; no user data reached."
+   "story": "Cloud sales doubled (+103% to $30.7B) and search still grew 12%. The October drop came partly from an $8.7B one-off investment loss."
   },
   {
    "ticker": "IFX",
@@ -125,7 +125,7 @@
    "call": "wait",
    "why": "mixed",
    "name": "Microsoft",
-   "trigger": "WAIT. No order. BUY 1 only once XLK closes above its 50-day (about $168.8; Tue $166.30) 2 sessions in a row; never on an earnings day.",
+   "trigger": "WAIT. No order. BUY 1 only once XLK closes above its 50-day (about $168.1; Wed $165.25) 2 sessions in a row; never on an earnings day.",
    "story": "Revenue grows about 19% with Azure +48%. But bookings fell and capex is about $170B a year, so buy only lower, near the 200-day average."
   },
   {
@@ -153,36 +153,20 @@
    "story": "October sales +59.7%, Jan-Oct +43.3%. The drop is chip-sector mood, not TSMC news."
   },
   {
+   "ticker": "UNH",
+   "call": "wait",
+   "why": "mixed",
+   "name": "UnitedHealth",
+   "trigger": "WAIT. No buy before the Q4 report (Fri Jan 15, before the open). From Thu Jan 21: BUY 1 below $355 only if the 2027 EPS guide above $23.50 is kept.",
+   "story": "About 15x next year's profit, 24% below its high, 2027 EPS guided up about 13%. But the revenue guide is below forecast."
+  },
+  {
    "ticker": "ASML",
    "call": "watch",
    "why": "mixed",
    "name": "ASML (MATCH Act)",
-   "trigger": "WATCH. No buy: a new law limits China sales and it already rebounded. Reconsider 2 sessions after full-year results (late Jan), only if the 2027 outlook holds and SMH is above its 50-day twice.",
+   "trigger": "WATCH. No buy: a new law limits China sales. Reconsider 2 sessions after full-year results (late Jan), only if the 2027 outlook holds and SMH is above its 50-day twice.",
    "story": "China is about 20% of sales, about EUR 4.5B a year at risk. The rest is very strong: Q3 sales +55%, 2026 guide EUR 44-45B."
-  },
-  {
-   "ticker": "RCL",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Cruise lines (Royal Caribbean)",
-   "trigger": "WATCH. No buy: the move is small and Q3 net yields grew only 0.6%. Reconsider Royal Caribbean only if it closes below $290 with no route changes and no new strikes.",
-   "story": "Slipped after US strikes on Cuba. Q3 revenue +9% and guide raised, but about 57% of capacity is in the Caribbean."
-  },
-  {
-   "ticker": "ORCL",
-   "call": "watch",
-   "why": "mixed",
-   "name": "Oracle (OpenAI targets missed)",
-   "trigger": "WATCH. No buy: it adds AI exposure and OpenAI is about half of the order book. Reconsider 2 sessions after the next report, only if the order book (RPO) grows again.",
-   "story": "Cloud grows +146%, but the order book shrank from $664B to $638B and free cash flow was -$24.4B after OpenAI missed its Q4 targets."
-  },
-  {
-   "ticker": "EBAY",
-   "call": "watch",
-   "why": "mixed",
-   "name": "eBay",
-   "trigger": "WATCH. No buy: Q4 guide slows to 7-9%, about 2 points from Depop. Reconsider 2 sessions after the Q4 report, only if core growth holds near 7% without Depop.",
-   "story": "Down about 14% in a month on a GameStop stake overhang. Q3 grew 13%, but the Q4 guide is only 7-9%: not a clean mood drop."
   },
   {
    "ticker": "IONQ",
@@ -193,11 +177,27 @@
    "story": "Index funds must buy at the Dec 31 close, a short-term push. Rigetti and D-Wave rose in sympathy without news."
   },
   {
+   "ticker": "FCX",
+   "call": "watch",
+   "why": "event",
+   "name": "EVENT: US copper tariff lifts miners",
+   "trigger": "WATCH. No lab trade: FCX gapped about +11% while copper gave back most of its jump. Reconsider only if FCX holds above $55 by the Mon Jan 4 close.",
+   "story": "A 15% US tariff on refined copper from Jan 1 helps US producers. But a 2x lab target would need about +21% from Wednesday's close."
+  },
+  {
+   "ticker": "RCL",
+   "call": "watch",
+   "why": "event",
+   "name": "EVENT: Oil jumps 6% on Iran strike reports",
+   "trigger": "WATCH. No order before the long weekend. If Brent stays above $88 on Mon Jan 4, re-check cruise lines (RCL: close below $290) and Delta before its Jan 12 report.",
+   "story": "Higher fuel costs hurt airlines and cruise lines; refiners and oil producers gain. If no strike happens, the jump can fade fast."
+  },
+  {
    "ticker": "KER",
    "call": "avoid",
    "why": "business",
    "name": "Kering (Gucci)",
-   "trigger": "AVOID. No buy while Gucci sales keep shrinking. Reconsider 2 sessions after full-year results (mid-Feb), only if Gucci comparable sales stop falling and no new target cuts follow.",
+   "trigger": "AVOID while Gucci sales keep shrinking. Reconsider 2 sessions after full-year results (mid-Feb), only if Gucci comparable sales stop falling and no new target cuts follow.",
    "story": "10-year low after a leaked CEO video. Gucci sales fell 6% like-for-like in Q3 and group sales 1%: cheap can get cheaper."
   }
  ],
@@ -207,8 +207,12 @@
    "event": "Chip export law takes effect without Trump's signature; US markets closed"
   },
   {
+   "date": "Mon 4 Jan",
+   "event": "IonQ joins the S&P MidCap 400 before the open"
+  },
+  {
    "date": "Tue 5 Jan",
-   "event": "Comment deadline on the US Section 301 tariff plan"
+   "event": "Comment deadline on the US Section 301 tariff plan; first Anthropic lock-up expiry"
   },
   {
    "date": "Mon 11 Jan",
@@ -216,7 +220,7 @@
   },
   {
    "date": "Fri 15 Jan",
-   "event": "Firm-offer deadline for MTU (Melrose) and Altria/JT (Imperial)"
+   "event": "UnitedHealth Q4; firm-offer deadline for MTU (Melrose) and Altria/JT (Imperial)"
   },
   {
    "date": "Tue 19 Jan",
@@ -224,15 +228,11 @@
   },
   {
    "date": "Thu 21 Jan",
-   "event": "Burberry Q3 trading update; Currys peak trading update"
+   "event": "Dyne FDA decision; Burberry Q3 and Currys peak trading updates"
   },
   {
    "date": "Wed 27 Jan",
    "event": "ASML Q4 results and 2027 outlook (not confirmed)"
-  },
-  {
-   "date": "Thu 28 Jan",
-   "event": "SAP full-year results and 2027 cloud backlog guide (not confirmed)"
   }
  ]
 }
