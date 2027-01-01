@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-31T21:51:18Z",
- "updatedLabel": "Fri 1 Jan, 01:10 Dubai",
+ "updatedAt": "2027-01-01T14:51:19Z",
+ "updatedLabel": "Fri 1 Jan, 18:15 Dubai",
  "regime": {
   "score": 27,
   "label": "Cautious",
   "summary": "S&P 500 7,236 (-1.3%) at 13:00 ET, fourth to fifth loss in a row. Brent about $89.6 (+6%), 10-year 5.20%, Fed minutes point to hikes in 2027. VIX 19.2, far below panic. XLK ($162.02) and SMH ($428.59) still below their 50-day. Bond market closes 14:00 ET; US closed Fri Jan 1."
  },
- "brief": "2026 ends with the S&P 500 down about 1.1-1.2% on the last day, as oil jumps on Iran and the 10-year sits near 5.2%. Nothing to buy and no order over the long weekend; the US is closed Fri Jan 1 and the Radar decides on SPYM on Mon Jan 4.",
+ "brief": "Fri Jan 1: European and US markets are closed for New Year, so prices are unchanged from the Dec 31 close. Nothing to buy; the next checks are Mon Jan 4 (SPYM, FCX above $55, Brent above $88).",
  "pulse": [
   {
    "name": "S&P 500",
@@ -42,37 +42,13 @@
   }
  ],
  "todo": {
-  "date": "2026-12-31",
-  "focus": "Last session of 2026: S&P -1.2%, oil +6.7% on Iran. Nothing to buy, no lab trade. Hold Nvidia.",
+  "date": "2027-01-01",
+  "focus": "New Year: US and Europe closed. Nothing to buy or sell. Next session Mon Jan 4.",
   "items": [
    {
-    "id": "t31pos",
-    "time": "18:15",
-    "text": "Update the positions list with the latest fills",
-    "done": false
-   },
-   {
-    "id": "t31brk",
-    "time": "18:15",
-    "text": "Check the broker: cancel any old SPYM $86.40, EL, ETN, MSFT, SIE, SU or HOOD order still open",
-    "done": false
-   },
-   {
-    "id": "t31lab",
-    "time": "18:20",
-    "text": "Lab: no trade today. Do not chase FCX's copper-tariff gap; no order over the long weekend",
-    "done": false
-   },
-   {
-    "id": "t31nvda",
-    "time": "18:30",
-    "text": "Nvidia: HOLD, no add. Chip law starts Jan 1; SMH is still well below its 50-day",
-    "done": false
-   },
-   {
-    "id": "t31spym",
-    "time": "01:15",
-    "text": "SPYM: close not confirmed yet. Place no order over the long weekend; Radar decides Mon",
+    "id": "t0101rest",
+    "time": "",
+    "text": "Markets closed. Place no order over the weekend: SPYM and Nvidia calls come Mon Jan 4",
     "done": false
    }
   ]
